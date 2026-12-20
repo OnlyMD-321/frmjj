@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PublicShell } from "@/components/public-shell";
+import { PageHeader } from "@/components/page-header";
 import { prisma } from "@/lib/db";
 import type { AppLocale } from "@/i18n/routing";
 
@@ -54,13 +55,8 @@ export default async function LeaguePortalPage({
 
   return (
     <PublicShell>
-      <div className="mx-auto max-w-5xl px-4 py-12">
-        <h1 className="text-3xl font-bold text-frmjj-green">
-          {tr?.displayName ?? league.name}
-        </h1>
-        {tr?.description && (
-          <p className="mt-3 max-w-2xl text-neutral-600">{tr.description}</p>
-        )}
+      <PageHeader kicker="FRMJJ" title={tr?.displayName ?? league.name} subtitle={tr?.description} />
+      <div className="mx-auto max-w-5xl px-4 pb-12">
 
         <div className="mt-10 grid gap-10 md:grid-cols-3">
           <section className="md:col-span-2">

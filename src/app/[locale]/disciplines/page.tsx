@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PublicShell } from "@/components/public-shell";
+import { PageHeader } from "@/components/page-header";
 import { DISCIPLINES, AGE_DIVISIONS, AFFILIATIONS, type Discipline } from "@/config/federation";
 
 export async function generateMetadata({
@@ -35,9 +36,8 @@ export default async function DisciplinesPage({
 
   return (
     <PublicShell>
-      <div className="mx-auto max-w-5xl px-4 py-12">
-        <h1 className="text-3xl font-bold text-frmjj-green">{t("title")}</h1>
-        <p className="mt-2 max-w-3xl text-neutral-600">{t("intro")}</p>
+      <PageHeader kicker="JJIF" title={t("title")} subtitle={t("intro")} />
+      <div className="mx-auto max-w-5xl px-4 pb-12">
 
         {/* Disciplines */}
         <div className="mt-10 grid gap-6 md:grid-cols-2">

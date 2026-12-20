@@ -2,9 +2,17 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PublicShell } from "@/components/public-shell";
+import { PageHeader } from "@/components/page-header";
 import { prisma } from "@/lib/db";
 
 type Params = { locale: string; slug: string };
+
+const LEVEL_KEY = {
+  REGIONAL: "regional",
+  NATIONAL: "national",
+  THRONE_CUP: "throneCup",
+  INTERNATIONAL: "international",
+} as const;
 
 async function load(slug: string) {
   return prisma.tournament.findUnique({
@@ -29,7 +37,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const t = await load(slug);
-  return { title: t?.name };
+  if (!t || t.status === "DRAFT") return {};
+  return { title: t.name };
 }
 
 export default async function PublicTournamentPage({
@@ -41,7 +50,8 @@ export default async function PublicTournamentPage({
   setRequestLocale(locale);
   const t = await getTranslations("tournaments");
   const tournament = await load(slug);
-  if (!tournament) notFound();
+  // Drafts are not public (same rule as the competitions list and articles).
+  if (!tournament || tournament.status === "DRAFT") notFound();
 
   // Resolve athlete names across all matches in one query.
   const ids = [
@@ -65,17 +75,22 @@ export default async function PublicTournamentPage({
 
   return (
     <PublicShell>
-      <div className="mx-auto max-w-5xl px-4 py-12">
-        <span className="rounded bg-frmjj-green/10 px-2 py-1 text-xs text-frmjj-green">
-          {tournament.level}
-        </span>
-        <h1 className="mt-2 text-3xl font-bold text-frmjj-green">{tournament.name}</h1>
-        <p className="mt-1 text-neutral-500">
-          {[tournament.league?.name, tournament.city].filter(Boolean).join(" · ")} ·{" "}
-          {tournament.startDate.toLocaleDateString(tag)} – {tournament.endDate.toLocaleDateString(tag)}
-        </p>
+      <PageHeader
+        kicker={t(LEVEL_KEY[tournament.level])}
+        title={tournament.name}
+        subtitle={
+          <>
+            {[tournament.league?.name, tournament.city].filter(Boolean).join(" · ")}
+            {(tournament.league || tournament.city) && " · "}
+            {tournament.startDate.toLocaleDateString(tag)}
+            {tournament.endDate.getTime() !== tournament.startDate.getTime() &&
+              ` – ${tournament.endDate.toLocaleDateString(tag)}`}
+          </>
+        }
+      />
+      <div className="mx-auto max-w-5xl px-4 pb-12">
         {tournament.description && (
-          <p className="mt-4 max-w-2xl text-neutral-600">{tournament.description}</p>
+          <p className="max-w-2xl text-neutral-600">{tournament.description}</p>
         )}
 
         <h2 className="mt-10 text-xl font-semibold">{t("divisions")}</h2>

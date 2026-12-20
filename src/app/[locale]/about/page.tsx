@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PublicShell } from "@/components/public-shell";
+import { PageHeader } from "@/components/page-header";
 import { FEDERATION } from "@/config/federation";
 
 export async function generateMetadata({
@@ -24,11 +25,12 @@ export default async function AboutPage({
 
   return (
     <PublicShell>
-      <div className="mx-auto max-w-3xl px-4 py-12">
-        <h1 className="text-3xl font-bold text-frmjj-green">{t("title")}</h1>
-        <p className="mt-2 text-neutral-500">
-          {t("presidentLabel")}: <strong>{FEDERATION.president}</strong>
-        </p>
+      <PageHeader
+        kicker={FEDERATION.acronym}
+        title={t("title")}
+        subtitle={<>{t("presidentLabel")}: <strong className="font-medium text-white">{FEDERATION.president}</strong></>}
+      />
+      <div className="mx-auto max-w-3xl px-4 pb-12">
 
         <section className="mt-10">
           <h2 className="text-xl font-semibold">{t("missionTitle")}</h2>

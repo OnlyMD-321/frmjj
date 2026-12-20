@@ -101,9 +101,9 @@ export function DashboardShell({
     <div className="grid min-h-screen grid-cols-[248px_1fr] bg-sand">
       {/* Sidebar */}
       <aside className="relative flex flex-col bg-frmjj-greenink text-cream/85">
-        <div className="zellige-bg pointer-events-none absolute inset-0 opacity-[0.05]" aria-hidden />
-        <Link href="/" className="relative flex items-center gap-3 border-b border-white/10 px-5 py-4">
-          <Image src={LOGOS.federation.main} alt="FRMJJ" width={34} height={34} className="rounded bg-white/95 p-0.5" />
+        <div className="zellige-bg zellige-fade pointer-events-none absolute inset-0 opacity-[0.12]" aria-hidden />
+        <Link href="/" className="relative flex items-center gap-3 border-b border-frmjj-gold/30 px-5 py-4">
+          <Image src={LOGOS.federation.main} alt="FRMJJ" width={38} height={38} />
           <div className="leading-tight">
             <span className="block font-display font-bold text-white">{title}</span>
             <span className="block text-[10px] uppercase tracking-wider text-frmjj-gold">FRMJJ</span>
@@ -129,9 +129,9 @@ export function DashboardShell({
                       key={`${item.href}-${item.label}`}
                       href={item.href}
                       className={cn(
-                        "flex items-center gap-3 rounded-md px-3 py-2 text-sm transition-colors",
+                        "flex items-center gap-3 rounded-sm px-3 py-2 text-sm transition-colors",
                         active
-                          ? "bg-frmjj-gold font-semibold text-frmjj-greenink"
+                          ? "bg-frmjj-gold/15 font-medium text-white shadow-[inset_2px_0_0_var(--color-frmjj-gold)] rtl:shadow-[inset_-2px_0_0_var(--color-frmjj-gold)]"
                           : "hover:bg-white/10 hover:text-white",
                       )}
                     >
@@ -156,8 +156,8 @@ export function DashboardShell({
 
       {/* Main */}
       <div className="flex flex-col">
-        <header className="flex h-14 items-center justify-between border-b border-frmjj-gold/30 bg-cream px-6">
-          <span className="text-sm font-medium text-frmjj-greenink">{title}</span>
+        <header className="flex h-14 items-center justify-between border-b border-[#e8e4dc] bg-white px-6">
+          <span className="font-display text-lg text-ink">{title}</span>
           <span className="flex items-center gap-2 text-sm text-neutral-500">
             {user ? (
               <>

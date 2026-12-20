@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Inter, Amiri, Cairo } from "next/font/google";
+import { Inter, Marcellus, Reem_Kufi, Tajawal } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { Toaster } from "sonner";
@@ -8,10 +8,12 @@ import { routing, localeDirection, type AppLocale } from "@/i18n/routing";
 import { TRPCProvider } from "@/lib/trpc-client";
 import "../globals.css";
 
-// Body sans, Amiri display serif (Latin + Arabic) for headings, Cairo for Arabic body.
+// Identity (docs/design/identite-fusion.html): Marcellus for Latin titles, Inter for
+// Latin text, Reem Kufi for Arabic titles, Tajawal for Arabic text.
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const amiri = Amiri({ subsets: ["latin", "arabic"], weight: ["400", "700"], variable: "--font-amiri", display: "swap" });
-const cairo = Cairo({ subsets: ["arabic", "latin"], variable: "--font-cairo", display: "swap" });
+const marcellus = Marcellus({ subsets: ["latin"], weight: "400", variable: "--font-marcellus", display: "swap" });
+const reemKufi = Reem_Kufi({ subsets: ["arabic", "latin"], weight: ["500", "700"], variable: "--font-kufi", display: "swap" });
+const tajawal = Tajawal({ subsets: ["arabic", "latin"], weight: ["400", "500", "700"], variable: "--font-tajawal", display: "swap" });
 
 export const metadata: Metadata = {
   title: {
@@ -45,7 +47,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir={dir}
-      className={`${inter.variable} ${amiri.variable} ${cairo.variable}`}
+      className={`${inter.variable} ${marcellus.variable} ${reemKufi.variable} ${tajawal.variable}`}
       suppressHydrationWarning
     >
       <body className="min-h-screen antialiased" suppressHydrationWarning>

@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { PublicShell } from "@/components/public-shell";
+import { PageHeader } from "@/components/page-header";
 import { prisma } from "@/lib/db";
 
 export const revalidate = 60;
@@ -32,8 +33,8 @@ export default async function TournamentsPage({
 
   return (
     <PublicShell>
-      <div className="mx-auto max-w-5xl px-4 py-12">
-        <h1 className="mb-8 text-3xl font-bold text-frmjj-green">{t("title")}</h1>
+      <PageHeader kicker="FRMJJ" title={t("title")} />
+      <div className="mx-auto max-w-5xl px-4 pb-12">
 
         {tournaments.length === 0 && <p className="text-neutral-400">{t("noEvents")}</p>}
 

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Mail, Phone, MapPin, User } from "lucide-react";
 import { PublicShell } from "@/components/public-shell";
+import { PageHeader } from "@/components/page-header";
 import { FEDERATION } from "@/config/federation";
 
 export async function generateMetadata({
@@ -32,9 +33,8 @@ export default async function ContactPage({
 
   return (
     <PublicShell>
-      <div className="mx-auto max-w-2xl px-4 py-12">
-        <h1 className="text-3xl font-bold text-frmjj-green">{t("title")}</h1>
-        <p className="mt-2 text-neutral-500">{t("subtitle")}</p>
+      <PageHeader kicker={FEDERATION.acronym} title={t("title")} subtitle={t("subtitle")} />
+      <div className="mx-auto max-w-2xl px-4 pb-12">
 
         <dl className="mt-8 space-y-5">
           {rows.map(({ icon: Icon, label, value, href }) => (

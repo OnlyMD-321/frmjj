@@ -2,6 +2,7 @@ import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { PublicShell } from "@/components/public-shell";
+import { PageHeader } from "@/components/page-header";
 import { prisma } from "@/lib/db";
 import { pickTranslation } from "@/lib/i18n-content";
 
@@ -24,8 +25,8 @@ export default async function NewsPage({
 
   return (
     <PublicShell>
-      <div className="mx-auto max-w-5xl px-4 py-12">
-        <h1 className="mb-8 text-3xl font-bold text-frmjj-green">{t("title")}</h1>
+      <PageHeader kicker="FRMJJ" title={t("title")} />
+      <div className="mx-auto max-w-5xl px-4 pb-12">
         {posts.length === 0 && <p className="text-neutral-400">{t("empty")}</p>}
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {posts.map((p) => {
@@ -34,16 +35,20 @@ export default async function NewsPage({
               <Link
                 key={p.id}
                 href={`/news/${p.slug}`}
-                className="overflow-hidden rounded-lg border transition hover:shadow-md"
+                className="surface lift overflow-hidden"
               >
-                <div className="relative h-40 w-full bg-neutral-100">
-                  {p.coverUrl && <Image src={p.coverUrl} alt="" fill className="object-cover" />}
+                <div className="relative h-40 w-full overflow-hidden bg-frmjj-greenink">
+                  {p.coverUrl ? (
+                    <Image src={p.coverUrl} alt="" fill className="object-cover" />
+                  ) : (
+                    <div className="zellige-bg zellige-fade h-full w-full opacity-30" aria-hidden />
+                  )}
                 </div>
                 <div className="p-4">
                   {p.league && (
                     <span className="text-xs font-medium text-frmjj-red">{p.league.name}</span>
                   )}
-                  <h2 className="mt-1 font-medium">{tr?.title}</h2>
+                  <h2 className="mt-1 text-lg leading-snug text-ink">{tr?.title}</h2>
                   <p className="mt-1 line-clamp-2 text-sm text-neutral-500">{tr?.excerpt}</p>
                   {p.publishedAt && (
                     <p className="mt-2 text-xs text-neutral-400">

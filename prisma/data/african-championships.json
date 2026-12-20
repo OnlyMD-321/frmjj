@@ -1,0 +1,886 @@
+{
+ "source": "Sportdata — JJIF Ranking, official results per event (setopen.sportdata.org/jjifranking)",
+ "collectedOn": "2026-12-20",
+ "note": "Placings 1-3 of athletes with country MAR, names exactly as published (order and spelling as on Sportdata). Cities are not stated on Sportdata: Benguerir 2019 (Le Matin, 19/05/2019), Marrakech 2023 and 2024, Tunis 2025 (Raay Al Mouwatin, 18/09/2026).",
+ "events": [
+  {
+   "eventId": 19,
+   "url": "https://setopen.sportdata.org/jjifranking/ranking_event_results.php?eventid=19",
+   "name": "AFRICAN CHAMPIONSHIP",
+   "date": "2019-04-04",
+   "slug": "championnat-afrique-2019",
+   "city": "Benguerir",
+   "host": "MAR",
+   "medals": [
+    {
+     "rank": 2,
+     "name": "OUADID HIND",
+     "category": "ADULTS JIU-JITSU FEMALE +70 KG"
+    },
+    {
+     "rank": 1,
+     "name": "OUKSIR LAMIAA",
+     "category": "ADULTS JIU-JITSU FEMALE -48 KG"
+    },
+    {
+     "rank": 2,
+     "name": "KANINE KHADIJA",
+     "category": "ADULTS JIU-JITSU FEMALE -48 KG"
+    },
+    {
+     "rank": 1,
+     "name": "EL KADIRI HANANE",
+     "category": "ADULTS JIU-JITSU FEMALE -57 KG"
+    },
+    {
+     "rank": 3,
+     "name": "LATIF GHIZLANE",
+     "category": "ADULTS JIU-JITSU FEMALE -57 KG"
+    },
+    {
+     "rank": 1,
+     "name": "BALABAL FATIMA EZZAHRA",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG"
+    },
+    {
+     "rank": 3,
+     "name": "CHAFIK GHITA",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG"
+    },
+    {
+     "rank": 1,
+     "name": "HOUMINE SEIFEDDINE",
+     "category": "ADULTS JIU-JITSU MALE +94 KG"
+    },
+    {
+     "rank": 3,
+     "name": "LAGSSIR ZAKARIA",
+     "category": "ADULTS JIU-JITSU MALE -56 KG"
+    },
+    {
+     "rank": 1,
+     "name": "AZDAD BILAL",
+     "category": "ADULTS JIU-JITSU MALE -62 KG"
+    },
+    {
+     "rank": 3,
+     "name": "NNASSER AHMED",
+     "category": "ADULTS JIU-JITSU MALE -62 KG"
+    },
+    {
+     "rank": 1,
+     "name": "MOJAHED NAIM",
+     "category": "ADULTS JIU-JITSU MALE -69 KG"
+    },
+    {
+     "rank": 2,
+     "name": "EL MCADEM OMAR",
+     "category": "ADULTS JIU-JITSU MALE -69 KG"
+    },
+    {
+     "rank": 1,
+     "name": "BENLAMKADEM FARIS DEAN",
+     "category": "ADULTS JIU-JITSU MALE -77 KG"
+    },
+    {
+     "rank": 2,
+     "name": "EL BOUZAIDI CHEKHI SALIM",
+     "category": "ADULTS JIU-JITSU MALE -85 KG"
+    },
+    {
+     "rank": 3,
+     "name": "EL HAJJAJY ANISS",
+     "category": "ADULTS JIU-JITSU MALE -85 KG"
+    },
+    {
+     "rank": 3,
+     "name": "EL HAJJAJY MAROUANE",
+     "category": "ADULTS JIU-JITSU MALE -85 KG"
+    },
+    {
+     "rank": 1,
+     "name": "HAMZAOUI REDA",
+     "category": "ADULTS JIU-JITSU MALE -94 KG"
+    },
+    {
+     "rank": 2,
+     "name": "KARBAL JAOUAD",
+     "category": "ADULTS JIU-JITSU MALE -94 KG"
+    },
+    {
+     "rank": 2,
+     "name": "OUARANI KHADIJA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG"
+    },
+    {
+     "rank": 1,
+     "name": "CHAFIK GHITA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG"
+    },
+    {
+     "rank": 2,
+     "name": "NAJBAH ANAS",
+     "category": "ADULTS JU-JITSU FIGHTING MALE +94 KG"
+    },
+    {
+     "rank": 3,
+     "name": "ZOUHAIR CHAFIK",
+     "category": "ADULTS JU-JITSU FIGHTING MALE +94 KG"
+    },
+    {
+     "rank": 2,
+     "name": "IJMAA HATIM",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG"
+    },
+    {
+     "rank": 2,
+     "name": "MSAKSI NAJIB",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG"
+    },
+    {
+     "rank": 2,
+     "name": "ELASADY ACHRAF",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG"
+    },
+    {
+     "rank": 3,
+     "name": "HIMMI MOURAD",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG"
+    }
+   ]
+  },
+  {
+   "eventId": 79,
+   "url": "https://setopen.sportdata.org/jjifranking/ranking_event_results.php?eventid=79",
+   "name": "Adults African Championship 2023",
+   "date": "2023-11-17",
+   "slug": "championnat-afrique-2023",
+   "city": "Marrakech",
+   "host": "MAR",
+   "medals": [
+    {
+     "rank": 3,
+     "name": "RANIA BENMAD",
+     "category": "ADULTS JIU-JITSU FEMALE -63 KG"
+    },
+    {
+     "rank": 1,
+     "name": "BALABAL FATIMA EZZAHRA",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG"
+    },
+    {
+     "rank": 2,
+     "name": "JABBARI MONCEF",
+     "category": "ADULTS JIU-JITSU MALE +94 KG"
+    },
+    {
+     "rank": 3,
+     "name": "ABDELHAMID EL HALOUI",
+     "category": "ADULTS JIU-JITSU MALE +94 KG"
+    },
+    {
+     "rank": 2,
+     "name": "EL FATIMI YOUSSEF",
+     "category": "ADULTS JIU-JITSU MALE -56 KG"
+    },
+    {
+     "rank": 3,
+     "name": "LAHCEN BOUSKIF",
+     "category": "ADULTS JIU-JITSU MALE -62 KG"
+    },
+    {
+     "rank": 3,
+     "name": "KHALID BAKIR",
+     "category": "ADULTS JIU-JITSU MALE -69 KG"
+    },
+    {
+     "rank": 2,
+     "name": "EL MEHDI DOUNIA",
+     "category": "ADULTS JIU-JITSU MALE -77 KG"
+    },
+    {
+     "rank": 3,
+     "name": "YOUSSEF LAHLALI",
+     "category": "ADULTS JIU-JITSU MALE -77 KG"
+    },
+    {
+     "rank": 2,
+     "name": "OMAR EL MAMOUN",
+     "category": "ADULTS JIU-JITSU MALE -85 KG"
+    },
+    {
+     "rank": 1,
+     "name": "HAMZA ELFARIS",
+     "category": "ADULTS JIU-JITSU MALE -94 KG"
+    },
+    {
+     "rank": 3,
+     "name": "ISMAEL EL RHAZOUI",
+     "category": "ADULTS JIU-JITSU MALE -94 KG"
+    },
+    {
+     "rank": 1,
+     "name": "YOUSSEF ELHADI MOUHSSIN ZENGHER",
+     "category": "ADULTS JU-JITSU DUO MEN"
+    },
+    {
+     "rank": 2,
+     "name": "ABDELLAH EL ABDELLAOUI WALID MOUAAD",
+     "category": "ADULTS JU-JITSU DUO MEN"
+    },
+    {
+     "rank": 1,
+     "name": "EZZAHI ZINEB",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE +70 KG"
+    },
+    {
+     "rank": 2,
+     "name": "ITOUNI SARA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE +70 KG"
+    },
+    {
+     "rank": 2,
+     "name": "HAMARAS SAMIRA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -52 KG"
+    },
+    {
+     "rank": 1,
+     "name": "KANINE KHADIJA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -57 KG"
+    },
+    {
+     "rank": 2,
+     "name": "CHAFIK GHITA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG"
+    },
+    {
+     "rank": 3,
+     "name": "YOUSRA SABRI",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG"
+    },
+    {
+     "rank": 1,
+     "name": "MERYEM BENZEKRI",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG"
+    },
+    {
+     "rank": 3,
+     "name": "NAJBAH ANAS",
+     "category": "ADULTS JU-JITSU FIGHTING MALE +94 KG"
+    },
+    {
+     "rank": 1,
+     "name": "ABDELLAH MOGHANDEZ",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG"
+    },
+    {
+     "rank": 2,
+     "name": "SAAD CHKLITI",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG"
+    },
+    {
+     "rank": 1,
+     "name": "ILYAS KHATIBI",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG"
+    },
+    {
+     "rank": 2,
+     "name": "HAMZA EL GARWAOUI",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG"
+    },
+    {
+     "rank": 2,
+     "name": "HIMMI MOURAD",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG"
+    },
+    {
+     "rank": 2,
+     "name": "OUASMI OUSSAMA",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -85 KG"
+    }
+   ]
+  },
+  {
+   "eventId": 104,
+   "url": "https://setopen.sportdata.org/jjifranking/ranking_event_results.php?eventid=104",
+   "name": "2024 Adults African Championship",
+   "date": "2024-12-14",
+   "slug": "championnat-afrique-2024",
+   "city": "Marrakech",
+   "host": "MAR",
+   "medals": [
+    {
+     "rank": 1,
+     "name": "ARBIB YASSMINE",
+     "category": "ADULTS JIU-JITSU FEMALE +70 KG"
+    },
+    {
+     "rank": 3,
+     "name": "ELMLIH AFAF",
+     "category": "ADULTS JIU-JITSU FEMALE +70 KG"
+    },
+    {
+     "rank": 1,
+     "name": "ELALAMI IDRISSI MAROUA",
+     "category": "ADULTS JIU-JITSU FEMALE -52 KG"
+    },
+    {
+     "rank": 3,
+     "name": "HAMARAS SAMIRA",
+     "category": "ADULTS JIU-JITSU FEMALE -52 KG"
+    },
+    {
+     "rank": 3,
+     "name": "EL ANSARI HANAA",
+     "category": "ADULTS JIU-JITSU FEMALE -57 KG"
+    },
+    {
+     "rank": 2,
+     "name": "MERYEM BENZEKRI",
+     "category": "ADULTS JIU-JITSU FEMALE -63 KG"
+    },
+    {
+     "rank": 3,
+     "name": "ZIANE WISSAL",
+     "category": "ADULTS JIU-JITSU FEMALE -63 KG"
+    },
+    {
+     "rank": 1,
+     "name": "EL MAJDAOUI MERIEM",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG"
+    },
+    {
+     "rank": 3,
+     "name": "BENRAHMA OUMAIMA",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG"
+    },
+    {
+     "rank": 1,
+     "name": "JABBARI MONCEF",
+     "category": "ADULTS JIU-JITSU MALE +94 KG"
+    },
+    {
+     "rank": 2,
+     "name": "EL FATIMI YOUSSEF",
+     "category": "ADULTS JIU-JITSU MALE -56 KG"
+    },
+    {
+     "rank": 3,
+     "name": "KARMOUNE MOHAMED",
+     "category": "ADULTS JIU-JITSU MALE -56 KG"
+    },
+    {
+     "rank": 2,
+     "name": "LAHCEN BOUSKIF",
+     "category": "ADULTS JIU-JITSU MALE -62 KG"
+    },
+    {
+     "rank": 1,
+     "name": "ELHADI SAAD",
+     "category": "ADULTS JIU-JITSU MALE -69 KG"
+    },
+    {
+     "rank": 1,
+     "name": "YOUSSEF LAHLALI",
+     "category": "ADULTS JIU-JITSU MALE -77 KG"
+    },
+    {
+     "rank": 2,
+     "name": "ILYAS AASLI",
+     "category": "ADULTS JIU-JITSU MALE -77 KG"
+    },
+    {
+     "rank": 2,
+     "name": "BENRAHMA YOUSSEF",
+     "category": "ADULTS JIU-JITSU MALE -85 KG"
+    },
+    {
+     "rank": 3,
+     "name": "HAMZA ELFARIS",
+     "category": "ADULTS JIU-JITSU MALE -94 KG"
+    },
+    {
+     "rank": 1,
+     "name": "ARBIB YASSMINE",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE +70 KG"
+    },
+    {
+     "rank": 2,
+     "name": "CHAKIR AYA",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE +70 KG"
+    },
+    {
+     "rank": 1,
+     "name": "CHOUKI KHAWLA",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -57 KG"
+    },
+    {
+     "rank": 2,
+     "name": "RZAYK KAWTAR",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -57 KG"
+    },
+    {
+     "rank": 1,
+     "name": "BIOUH AHLAM",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -63 KG"
+    },
+    {
+     "rank": 2,
+     "name": "RABEH NOUR EL HOUDA",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -63 KG"
+    },
+    {
+     "rank": 1,
+     "name": "BENRAHMA OUMAIMA",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -70 KG"
+    },
+    {
+     "rank": 2,
+     "name": "LAHBI OUMYMA",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -70 KG"
+    },
+    {
+     "rank": 2,
+     "name": "TAYF ADIL",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE +94 KG"
+    },
+    {
+     "rank": 3,
+     "name": "BAYOUSSEF AHMED LOTFI",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE +94 KG"
+    },
+    {
+     "rank": 1,
+     "name": "AIT MOHAMED YAKOUB",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -56 KG"
+    },
+    {
+     "rank": 2,
+     "name": "LAKSSOUR MOAD",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -56 KG"
+    },
+    {
+     "rank": 1,
+     "name": "KHALID BAKIR",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -62 KG"
+    },
+    {
+     "rank": 1,
+     "name": "ISSMAIL LAZMANI",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -69 KG"
+    },
+    {
+     "rank": 2,
+     "name": "AARIF WAIL",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -69 KG"
+    },
+    {
+     "rank": 1,
+     "name": "HIMMI MOURAD",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -77 KG"
+    },
+    {
+     "rank": 3,
+     "name": "BAKKALI HATIM",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -77 KG"
+    },
+    {
+     "rank": 1,
+     "name": "OUASMI OUSSAMA",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -85 KG"
+    },
+    {
+     "rank": 2,
+     "name": "AZLHAD ISSAM",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -85 KG"
+    },
+    {
+     "rank": 2,
+     "name": "ELBAZ JAMAL",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -94 KG"
+    },
+    {
+     "rank": 3,
+     "name": "SAID GHOUDOUOU",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -94 KG"
+    },
+    {
+     "rank": 1,
+     "name": "ABDELLAH EL ABDELLAOUI WALID MOUAAD",
+     "category": "ADULTS JU-JITSU DUO MEN"
+    },
+    {
+     "rank": 2,
+     "name": "ABDESSADEK BOUTANNOURA ACHBANI IMAD",
+     "category": "ADULTS JU-JITSU DUO MEN"
+    },
+    {
+     "rank": 1,
+     "name": "ANNOUKA NADA YOUSSEF ELHADI",
+     "category": "ADULTS JU-JITSU DUO MIXED"
+    },
+    {
+     "rank": 2,
+     "name": "ANNOUKA NADA IDMBAREK ZINEB",
+     "category": "ADULTS JU-JITSU DUO WOMEN"
+    },
+    {
+     "rank": 1,
+     "name": "OURANI KHADIJA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE +70 KG"
+    },
+    {
+     "rank": 2,
+     "name": "HAMARAS SAMIRA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -52 KG"
+    },
+    {
+     "rank": 2,
+     "name": "EL ANSARI HANAA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -57 KG"
+    },
+    {
+     "rank": 2,
+     "name": "BIOUH AHLAM",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG"
+    },
+    {
+     "rank": 3,
+     "name": "MERYEM BENZEKRI",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG"
+    },
+    {
+     "rank": 2,
+     "name": "KANINE KHADIJA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG"
+    },
+    {
+     "rank": 3,
+     "name": "EL MAJDAOUI MERIEM",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG"
+    },
+    {
+     "rank": 1,
+     "name": "YOUSSEF ELHADI",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG"
+    },
+    {
+     "rank": 2,
+     "name": "EL FATIMI YOUSSEF",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG"
+    },
+    {
+     "rank": 1,
+     "name": "HAMZA EL GARWAOUI",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG"
+    },
+    {
+     "rank": 3,
+     "name": "AMRI HAMZA",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG"
+    },
+    {
+     "rank": 2,
+     "name": "ISSMAIL LAZMANI",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG"
+    },
+    {
+     "rank": 3,
+     "name": "BOUALI HICHAM",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG"
+    },
+    {
+     "rank": 2,
+     "name": "HIMMI MOURAD",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG"
+    },
+    {
+     "rank": 3,
+     "name": "MOUHSSIN ZENGHER",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG"
+    },
+    {
+     "rank": 1,
+     "name": "OUASMI OUSSAMA",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -85 KG"
+    },
+    {
+     "rank": 2,
+     "name": "ANAS GUEMRISS",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -85 KG"
+    },
+    {
+     "rank": 3,
+     "name": "EL AMRANI ABDESSALAM",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -94 KG"
+    },
+    {
+     "rank": 1,
+     "name": "BOUNOUHI HAMZA EL OUAFI MOHAMED",
+     "category": "ADULTS JU-JITSU SHOW MEN"
+    },
+    {
+     "rank": 2,
+     "name": "EL BOUBKIRI AMER MOSAMEH MOHAMMED",
+     "category": "ADULTS JU-JITSU SHOW MEN"
+    },
+    {
+     "rank": 1,
+     "name": "TAJJIOU RIHAME",
+     "category": "U18 JIU-JITSU FEMALE -57 KG"
+    },
+    {
+     "rank": 2,
+     "name": "LAHBAB ROKAYA",
+     "category": "U18 JIU-JITSU FEMALE -57 KG"
+    },
+    {
+     "rank": 1,
+     "name": "BOUFJOUA BADR",
+     "category": "U18 JIU-JITSU MALE -48 KG"
+    },
+    {
+     "rank": 2,
+     "name": "LAHBAB ABDELLAH",
+     "category": "U18 JIU-JITSU MALE -48 KG"
+    },
+    {
+     "rank": 1,
+     "name": "SAADI ILYASS",
+     "category": "U18 JIU-JITSU MALE -62 KG"
+    },
+    {
+     "rank": 2,
+     "name": "DAROUICH ISAAC",
+     "category": "U18 JIU-JITSU MALE -62 KG"
+    },
+    {
+     "rank": 1,
+     "name": "BANDEIRA DJIBRIL",
+     "category": "U18 JIU-JITSU MALE -69 KG"
+    },
+    {
+     "rank": 1,
+     "name": "EL OMARY KHALIL",
+     "category": "U18 JIU-JITSU MALE -85 KG"
+    },
+    {
+     "rank": 2,
+     "name": "BEYCH ANWAR",
+     "category": "U18 JIU-JITSU MALE -85 KG"
+    },
+    {
+     "rank": 1,
+     "name": "BAKIR HAJAR",
+     "category": "U18 JU-JITSU FIGHTING FEMALE +70 KG"
+    },
+    {
+     "rank": 2,
+     "name": "KHALIL SAMYA",
+     "category": "U18 JU-JITSU FIGHTING FEMALE +70 KG"
+    },
+    {
+     "rank": 1,
+     "name": "LAHBAB ROKAYA",
+     "category": "U18 JU-JITSU FIGHTING FEMALE -57 KG"
+    },
+    {
+     "rank": 2,
+     "name": "ELIBRAHIMI SABRINA",
+     "category": "U18 JU-JITSU FIGHTING FEMALE -57 KG"
+    },
+    {
+     "rank": 1,
+     "name": "LAHBAB ABDELLAH",
+     "category": "U18 JU-JITSU FIGHTING MALE -48 KG"
+    },
+    {
+     "rank": 2,
+     "name": "BOUFJOUA BADR",
+     "category": "U18 JU-JITSU FIGHTING MALE -48 KG"
+    },
+    {
+     "rank": 1,
+     "name": "EL AFIA SOHAIB",
+     "category": "U18 JU-JITSU FIGHTING MALE -56 KG"
+    },
+    {
+     "rank": 2,
+     "name": "EL KALKHA YASSINE",
+     "category": "U18 JU-JITSU FIGHTING MALE -56 KG"
+    },
+    {
+     "rank": 2,
+     "name": "MERKIZ MOHAMED",
+     "category": "U18 JU-JITSU FIGHTING MALE -62 KG"
+    },
+    {
+     "rank": 3,
+     "name": "BEN AYAD ACHRAF",
+     "category": "U18 JU-JITSU FIGHTING MALE -62 KG"
+    },
+    {
+     "rank": 2,
+     "name": "HARRAK ADAM",
+     "category": "U18 JU-JITSU FIGHTING MALE -85 KG"
+    }
+   ]
+  },
+  {
+   "eventId": 132,
+   "url": "https://setopen.sportdata.org/jjifranking/ranking_event_results.php?eventid=132",
+   "name": "2025 Adults African Championship",
+   "date": "2025-12-17",
+   "slug": "championnat-afrique-2025",
+   "city": "Tunis",
+   "host": "TUN",
+   "medals": [
+    {
+     "rank": 1,
+     "name": "ELALAMI IDRISSI MAROUA",
+     "category": "ADULTS JIU-JITSU FEMALE -52 KG"
+    },
+    {
+     "rank": 3,
+     "name": "BENRAHMA OUMAIMA",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG"
+    },
+    {
+     "rank": 3,
+     "name": "JABBARI MONCEF",
+     "category": "ADULTS JIU-JITSU MALE +94 KG"
+    },
+    {
+     "rank": 3,
+     "name": "ISSMAIL LAZMANI",
+     "category": "ADULTS JIU-JITSU MALE -69 KG"
+    },
+    {
+     "rank": 2,
+     "name": "DAKIR ABDELKHALEK",
+     "category": "ADULTS JIU-JITSU MALE -85 KG"
+    },
+    {
+     "rank": 1,
+     "name": "JABBARI MONCEF",
+     "category": "ADULTS JIU-JITSU NO-GI MALE +94 KG"
+    },
+    {
+     "rank": 2,
+     "name": "ISSMAIL LAZMANI",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -69 KG"
+    },
+    {
+     "rank": 1,
+     "name": "HIMMI MOURAD",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -77 KG"
+    },
+    {
+     "rank": 2,
+     "name": "ABDELLAH EL ABDELLAOUI WALID MOUAAD",
+     "category": "ADULTS JU-JITSU DUO MEN"
+    },
+    {
+     "rank": 3,
+     "name": "MOUHSSIN ZENGHER YOUSSEF ELHADI",
+     "category": "ADULTS JU-JITSU DUO MEN"
+    },
+    {
+     "rank": 1,
+     "name": "OURANI KHADIJA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE +70 KG"
+    },
+    {
+     "rank": 2,
+     "name": "KANINE KHADIJA",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG"
+    },
+    {
+     "rank": 3,
+     "name": "YOUSSEF ELHADI",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG"
+    },
+    {
+     "rank": 3,
+     "name": "MOUHSSIN ZENGHER",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG"
+    },
+    {
+     "rank": 1,
+     "name": "HIMMI MOURAD",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG"
+    },
+    {
+     "rank": 2,
+     "name": "ABDELLAH EL ABDELLAOUI WALID MOUAAD",
+     "category": "ADULTS JU-JITSU SHOW MEN"
+    },
+    {
+     "rank": 2,
+     "name": "RABEH NOUR EL HOUDA",
+     "category": "U21 JIU-JITSU FEMALE -63 KG"
+    },
+    {
+     "rank": 3,
+     "name": "KABDANI FAWZAN",
+     "category": "U21 JIU-JITSU MALE -62 KG"
+    },
+    {
+     "rank": 1,
+     "name": "TAIBI ADAM",
+     "category": "U21 JIU-JITSU MALE -69 KG"
+    },
+    {
+     "rank": 3,
+     "name": "EL BAAKILI OMAR",
+     "category": "U21 JIU-JITSU MALE -77 KG"
+    },
+    {
+     "rank": 1,
+     "name": "HADDADI ABDELRAHMAN",
+     "category": "U21 JIU-JITSU MALE -85 KG"
+    },
+    {
+     "rank": 1,
+     "name": "ABOUNAIT MARIAM",
+     "category": "U21 JU-JITSU FIGHTING FEMALE -57 KG"
+    },
+    {
+     "rank": 2,
+     "name": "LABTAH YOUSSEF",
+     "category": "U21 JU-JITSU FIGHTING MALE +94 KG"
+    },
+    {
+     "rank": 1,
+     "name": "DARRAZ AYMANE",
+     "category": "U21 JU-JITSU FIGHTING MALE -56 KG"
+    },
+    {
+     "rank": 2,
+     "name": "CHERKAOUI DEKKAKI ISMAIL",
+     "category": "U21 JU-JITSU FIGHTING MALE -62 KG"
+    },
+    {
+     "rank": 1,
+     "name": "TAIBI ADAM",
+     "category": "U21 JU-JITSU FIGHTING MALE -69 KG"
+    },
+    {
+     "rank": 2,
+     "name": "FALH BILAL",
+     "category": "U21 JU-JITSU FIGHTING MALE -69 KG"
+    },
+    {
+     "rank": 1,
+     "name": "EL AFFANE ALBARAE",
+     "category": "U21 JU-JITSU FIGHTING MALE -77 KG"
+    },
+    {
+     "rank": 1,
+     "name": "ANBI OUSSAMA",
+     "category": "U21 JU-JITSU FIGHTING MALE -94 KG"
+    }
+   ]
+  }
+ ]
+}

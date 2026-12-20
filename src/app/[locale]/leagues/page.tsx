@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { PublicShell } from "@/components/public-shell";
+import { PageHeader } from "@/components/page-header";
 import { prisma } from "@/lib/db";
 
 export const revalidate = 60;
@@ -21,9 +22,8 @@ export default async function LeaguesPage({
 
   return (
     <PublicShell>
-      <div className="mx-auto max-w-6xl px-4 py-12">
-        <h1 className="text-3xl font-bold text-frmjj-green">{t("title")}</h1>
-        <p className="mb-8 mt-1 text-neutral-500">{t("subtitle")}</p>
+      <PageHeader kicker="FRMJJ" title={t("title")} subtitle={t("subtitle")} />
+      <div className="mx-auto max-w-6xl px-4 pb-12">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {leagues.map((l) => (
             <Link

@@ -3,6 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { PublicShell } from "@/components/public-shell";
+import { PageHeader } from "@/components/page-header";
 import { prisma } from "@/lib/db";
 import { pickTranslation } from "@/lib/i18n-content";
 
@@ -39,18 +40,14 @@ export default async function ArticlePage({
 
   return (
     <PublicShell>
-      <article className="mx-auto max-w-3xl px-4 py-12">
-        {post.league && (
-          <span className="text-sm font-medium text-frmjj-red">{post.league.name}</span>
+      <PageHeader
+        kicker={post.league?.name ?? "FRMJJ"}
+        title={tr?.title}
+        subtitle={post.publishedAt?.toLocaleDateString(
+          locale === "ar" ? "ar-MA" : locale === "en" ? "en-GB" : "fr-MA",
         )}
-        <h1 className="mt-1 text-3xl font-bold text-frmjj-green">{tr?.title}</h1>
-        {post.publishedAt && (
-          <p className="mt-2 text-sm text-neutral-400">
-            {post.publishedAt.toLocaleDateString(
-              locale === "ar" ? "ar-MA" : locale === "en" ? "en-GB" : "fr-MA",
-            )}
-          </p>
-        )}
+      />
+      <article className="mx-auto max-w-3xl px-4 pb-12">
         {post.coverUrl && (
           <div className="relative mt-6 h-64 w-full overflow-hidden rounded-lg bg-neutral-100">
             <Image src={post.coverUrl} alt="" fill className="object-cover" />

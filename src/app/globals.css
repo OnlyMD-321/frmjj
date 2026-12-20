@@ -2,32 +2,35 @@
 @import "tw-animate-css";
 
 /* ============================================================================
-   FRMJJ design system — Moroccan identity
-   Warm sand canvas, deep-green + flag-red, ceremonial gold, zellige geometry.
+   FRMJJ design system — identity "fusion A × B" (docs/design/identite-fusion.html)
+   White base, royal green + flag red, black for text and strong moments,
+   gold only as fine lines and the zellige pattern on dark surfaces.
    ========================================================================== */
 @theme {
   /* Brand */
   --color-frmjj-red: #c1272d;
-  --color-frmjj-green: #00623b;
+  --color-frmjj-green: #006233;
   --color-frmjj-green-dark: #00402612;
-  --color-frmjj-greenink: #003d25;
-  --color-frmjj-gold: #c8a24a;
-  --color-frmjj-gold-soft: #e7d29a;
+  /* "greenink" is the dark ink of the identity: headings, footer, sidebars. */
+  --color-frmjj-greenink: #121212;
+  --color-frmjj-gold: #c9a24a;
+  --color-frmjj-gold-soft: #e3cf9c;
 
   /* Surfaces */
-  --color-sand: #f7f2e8;
-  --color-cream: #fffdf8;
-  --color-ink: #211c15;
+  --color-sand: #faf8f4;
+  --color-cream: #ffffff;
+  --color-ink: #121212;
 
   /* Fonts (wired via next/font in layout.tsx) */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-amiri), Georgia, "Times New Roman", serif;
-  --font-arabic: var(--font-cairo), "Segoe UI", sans-serif;
+  --font-display: var(--font-marcellus), Georgia, "Times New Roman", serif;
+  --font-arabic: var(--font-tajawal), "Segoe UI", sans-serif;
+  --font-arabic-display: var(--font-kufi), var(--font-tajawal), sans-serif;
 }
 
 :root {
-  --background: #f7f2e8;
-  --foreground: #211c15;
+  --background: #faf8f4;
+  --foreground: #121212;
 }
 
 html {
@@ -41,20 +44,35 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Marcellus has a single weight: never let utilities fake a bold version. */
 h1,
 h2,
 h3,
 .font-display {
   font-family: var(--font-display);
+  font-weight: 400;
   letter-spacing: 0.01em;
 }
 
-/* RTL (Arabic): switch body + headings to the Arabic stack. */
-[dir="rtl"] body,
+/* RTL (Arabic): Tajawal for text, Reem Kufi for titles. */
+[dir="rtl"] body {
+  font-family: var(--font-arabic);
+}
 [dir="rtl"] h1,
 [dir="rtl"] h2,
-[dir="rtl"] h3 {
-  font-family: var(--font-arabic);
+[dir="rtl"] h3,
+[dir="rtl"] .font-display,
+.font-kufi {
+  font-family: var(--font-arabic-display);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+/* Numbers stay in Inter: Marcellus draws old-style figures (0 looks like O). */
+.figure {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
 
 /* ---- Zellige decorative utilities --------------------------------------- */
@@ -73,22 +91,21 @@ h3,
   background-size: auto 14px;
 }
 
-/* Short centered gold rule for section headings. */
+/* Short centered gold hairline for section headings. */
 .gold-rule::after {
   content: "";
   display: block;
-  width: 56px;
-  height: 3px;
-  margin: 0.75rem auto 0;
-  border-radius: 9999px;
-  background: linear-gradient(90deg, transparent, var(--color-frmjj-gold), transparent);
+  width: 64px;
+  height: 1px;
+  margin: 0.9rem auto 0;
+  background: var(--color-frmjj-gold);
 }
 
 /* Card surface used across the site. */
 .surface {
   background: var(--color-cream);
-  border: 1px solid color-mix(in srgb, var(--color-frmjj-gold) 28%, transparent);
-  border-radius: 0.75rem;
+  border: 1px solid #e8e4dc;
+  border-radius: 0.375rem;
 }
 
 /* Subtle lift on interactive cards. */
@@ -98,4 +115,40 @@ h3,
 .lift:hover {
   transform: translateY(-2px);
   box-shadow: 0 12px 28px -12px color-mix(in srgb, var(--color-frmjj-greenink) 45%, transparent);
+}
+
+/* ---- Fades between sections --------------------------------------------- */
+
+/* Zellige that dissolves towards the bottom of a dark block. */
+.zellige-fade {
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 45%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 45%, transparent 100%);
+}
+
+/* Dark block melting into the page background below it. */
+.fade-to-page {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--background) 0%, transparent) 0%,
+    color-mix(in srgb, var(--background) 12%, transparent) 25%,
+    color-mix(in srgb, var(--background) 45%, transparent) 55%,
+    color-mix(in srgb, var(--background) 82%, transparent) 80%,
+    var(--background) 100%
+  );
+}
+
+/* Page background melting into a dark block below it (used above the footer). */
+.fade-to-ink {
+  background: linear-gradient(
+    180deg,
+    var(--background) 0%,
+    color-mix(in srgb, var(--color-frmjj-greenink) 18%, var(--background)) 45%,
+    color-mix(in srgb, var(--color-frmjj-greenink) 60%, var(--background)) 75%,
+    var(--color-frmjj-greenink) 100%
+  );
+}
+
+/* Soft band: page background → white → page background. */
+.band-soft {
+  background: linear-gradient(180deg, var(--background), #fff 18%, #fff 82%, var(--background));
 }

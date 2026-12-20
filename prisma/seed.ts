@@ -3,6 +3,7 @@ import { PrismaClient, type Belt, type Athlete, type League, type Season } from 
 import bcrypt from "bcryptjs";
 import { FEDERATION, REGIONS } from "../src/config/federation";
 import { createQrToken } from "../src/lib/qr";
+import { seedHistory } from "./seed-history";
 
 const prisma = new PrismaClient();
 
@@ -166,46 +167,10 @@ async function main() {
     });
   }
 
-  // ---- Dated news tied to those events (verified facts only) ---------------
-  const datedNews = [
-    {
-      slug: "maroc-hote-championnat-afrique-2023",
-      status: "DRAFT" as const, // dates to confirm before publishing
-      publishedAt: null,
-      fr: { title: "Marrakech, hôte du Championnat d'Afrique de Ju-Jitsu 2023", excerpt: "La 10e édition des Championnats d'Afrique de Ju-Jitsu s'est tenue à Marrakech.", body: "La 10e édition des Championnats d'Afrique de Ju-Jitsu s'est tenue à Marrakech en 2023. L'Angola a terminé meilleure nation.\n\n(Source : Wikipédia — Championnats d'Afrique de ju-jitsu.)" },
-      ar: { title: "مراكش تحتضن البطولة الإفريقية للجو جيتسو 2023", excerpt: "احتضنت مراكش الدورة العاشرة من البطولة الإفريقية للجو جيتسو.", body: "احتضنت مراكش سنة 2023 الدورة العاشرة من البطولة الإفريقية للجو جيتسو، وحلّت أنغولا في صدارة الدول.\n\n(المصدر: ويكيبيديا — البطولة الإفريقية للجو جيتسو.)" },
-      en: { title: "Marrakesh hosts the 2023 African Ju-Jitsu Championships", excerpt: "The 10th African Ju-Jitsu Championships were held in Marrakesh.", body: "The 10th African Ju-Jitsu Championships were held in Marrakesh in 2023. Angola finished as the top nation.\n\n(Source: Wikipedia — African Ju-Jitsu Championships.)" },
-    },
-    {
-      slug: "marrakech-championnat-afrique-2024",
-      status: "PUBLISHED" as const,
-      publishedAt: new Date("2024-12-15"),
-      fr: { title: "Marrakech, hôte du Championnat d'Afrique de Ju-Jitsu 2024", excerpt: "La 11e édition des Championnats d'Afrique de Ju-Jitsu s'est tenue à Marrakech du 10 au 15 décembre 2024.", body: "Le Maroc a accueilli la 11e édition des Championnats d'Afrique de Ju-Jitsu à Marrakech, du 10 au 15 décembre 2024. Selon la presse, la Tunisie a terminé en tête au nombre de médailles d'or (11 sur 18 médailles), et le Maroc a remporté 34 médailles, dont 9 en or.\n\n(Sources : Wikipédia ; Senegal7, Sersy Group, Sunuker, Wiwsport.)" },
-      ar: { title: "مراكش تحتضن البطولة الإفريقية للجو جيتسو 2024", excerpt: "احتضنت مراكش الدورة الحادية عشرة من البطولة الإفريقية للجو جيتسو من 10 إلى 15 دجنبر 2024.", body: "احتضن المغرب الدورة الحادية عشرة من البطولة الإفريقية للجو جيتسو بمراكش، من 10 إلى 15 دجنبر 2024. وحسب الصحافة، تصدّرت تونس الترتيب بعدد الميداليات الذهبية (11 من أصل 18 ميدالية)، فيما أحرز المغرب 34 ميدالية، منها 9 ذهبيات.\n\n(المصادر: ويكيبيديا؛ Senegal7، Sersy Group، Sunuker، Wiwsport.)" },
-      en: { title: "Marrakesh hosts the 2024 African Ju-Jitsu Championships", excerpt: "The 11th African Ju-Jitsu Championships were held in Marrakesh from 10 to 15 December 2024.", body: "Morocco hosted the 11th African Ju-Jitsu Championships in Marrakesh from 10 to 15 December 2024. According to press reports, Tunisia topped the table on gold medals (11 of 18 medals), and Morocco won 34 medals, 9 of them gold.\n\n(Sources: Wikipedia; Senegal7, Sersy Group, Sunuker, Wiwsport.)" },
-    },
-  ];
-  for (const p of datedNews) {
-    const translations = [
-      { locale: "FR" as const, ...p.fr },
-      { locale: "AR" as const, ...p.ar },
-      { locale: "EN" as const, ...p.en },
-    ];
-    await prisma.post.upsert({
-      where: { slug: p.slug },
-      update: {
-        status: p.status,
-        publishedAt: p.publishedAt,
-        translations: { deleteMany: {}, create: translations },
-      },
-      create: {
-        slug: p.slug,
-        status: p.status,
-        publishedAt: p.publishedAt,
-        translations: { create: translations },
-      },
-    });
-  }
+  // ---- Public history (Sportdata results, press, Wikipedia) ---------------
+  // The African Championship articles (2019, 2023, 2024, 2025) are generated
+  // from prisma/data/african-championships.json — see prisma/seed-history.ts.
+  const history = await seedHistory(prisma);
 
   // ---- Calendrier national 2026-2027 (document FRMJJ "Calendrier National
   //      2026-2027 V1") ---------------------------------------------------------
@@ -349,6 +314,7 @@ async function main() {
   console.info("Seed complete.");
   console.info(`  Federation: ${FEDERATION.acronym} (${FEDERATION.president})`);
   console.info(`  Leagues: ${leagues.length} · Continental events: 2024 published · 2023 kept as DRAFT (dates to confirm)`);
+  console.info(`  History: ${history.posts} sourced articles (Sportdata, press, Wikipedia) · Coupe du Trône 2023`);
   if (demo) {
     console.info(`  DEMO: ${demo.athletes} athletes · ${demo.posts} sample posts`);
     console.info("  Demo logins — admin@frmjj.ma / league@demo.ma / president@demo.ma  (all: ChangeMe!2026)");
