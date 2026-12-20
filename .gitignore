@@ -50,3 +50,6 @@ docker-data/
 # private business documents (never in the public repository)
 /docs/FRMJJ-Facture.pdf
 /docs/src/facture.html
+
+# private credentials (test accounts)
+/docs/private/
