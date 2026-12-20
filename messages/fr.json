@@ -1,0 +1,123 @@
+{
+  "common": {
+    "federationName": "Fédération Royale Marocaine de Ju-Jitsu",
+    "federationShort": "FRMJJ",
+    "loading": "Chargement…",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "search": "Rechercher",
+    "submit": "Soumettre",
+    "back": "Retour",
+    "readMore": "Lire la suite",
+    "viewAll": "Tout voir"
+  },
+  "nav": {
+    "home": "Accueil",
+    "news": "Actualités",
+    "leagues": "Ligues",
+    "athletes": "Athlètes",
+    "tournaments": "Compétitions",
+    "disciplines": "Disciplines",
+    "history": "La Fédération",
+    "contact": "Contact",
+    "login": "Connexion"
+  },
+  "home": {
+    "heroTitle": "La maison du Ju-Jitsu marocain",
+    "heroSubtitle": "Une fédération unie : ligues régionales, clubs, athlètes et compétitions nationales.",
+    "latestNews": "Dernières actualités",
+    "ourLeagues": "Nos ligues régionales",
+    "upcomingEvents": "Compétitions à venir",
+    "aboutTitle": "À propos de la Fédération",
+    "aboutText": "La Fédération Royale Marocaine de Ju-Jitsu (FRMJJ) est l'organe dirigeant du Ju-Jitsu au Maroc. Elle encadre le développement de la discipline à travers ses ligues régionales, ses clubs affiliés et ses athlètes, et représente le Royaume dans les compétitions continentales et internationales.",
+    "disciplinesTitle": "Nos disciplines",
+    "disciplinesText": "Compétition selon les systèmes reconnus par la Ju-Jitsu International Federation (JJIF).",
+    "disciplinesMore": "Découvrir toutes les disciplines",
+    "statClubs": "Clubs affiliés",
+    "statLeagues": "Ligues régionales",
+    "statAthletes": "Athlètes licenciés"
+  },
+  "leagues": {
+    "title": "Ligues régionales",
+    "subtitle": "Sept ligues régionales à travers le Royaume.",
+    "contact": "Contact de la ligue",
+    "clubs": "Clubs affiliés",
+    "news": "Actualités de la ligue"
+  },
+  "tournaments": {
+    "title": "Compétitions",
+    "regional": "Championnat régional",
+    "national": "Championnat national",
+    "throneCup": "Coupe du Trône",
+    "international": "International",
+    "register": "S'inscrire",
+    "bracket": "Tableau",
+    "divisions": "Catégories",
+    "upcoming": "À venir",
+    "past": "Passées",
+    "noEvents": "Aucune compétition pour le moment."
+  },
+  "news": {
+    "title": "Actualités",
+    "empty": "Aucune actualité publiée pour le moment.",
+    "published": "Publié le"
+  },
+  "disciplines": {
+    "title": "Disciplines",
+    "intro": "La Fédération encadre l'ensemble des disciplines reconnues par la Ju-Jitsu International Federation (JJIF), de la compétition de combat à la démonstration technique, pour toutes les catégories d'âge.",
+    "sinceLabel": "Introduite en",
+    "ageTitle": "Catégories d'âge",
+    "ageText": "Les compétitions sont organisées par catégorie d'âge et de poids.",
+    "affiliationsTitle": "Affiliations"
+  },
+  "about": {
+    "title": "La Fédération",
+    "missionTitle": "Notre mission",
+    "mission": "Promouvoir, organiser et développer la pratique du Ju-Jitsu au Maroc, de l'initiation à la haute performance, dans le respect des valeurs de l'art martial et des standards internationaux.",
+    "historyTitle": "Historique",
+    "history": "Affiliée à la Ju-Jitsu International Federation (JJIF) et à l'Union Africaine de Ju-Jitsu, la FRMJJ structure la discipline au niveau national à travers ses ligues régionales et son réseau de clubs, et accompagne les athlètes vers les compétitions africaines et mondiales.",
+    "presidentLabel": "Président",
+    "valuesTitle": "Nos valeurs",
+    "values": "Respect · Discipline · Excellence · Esprit d'équipe"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Siège de la Fédération",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "president": "Président"
+  },
+  "athlete": {
+    "profile": "Profil de l'athlète",
+    "belt": "Grade",
+    "club": "Club",
+    "idCard": "Carte d'identité numérique",
+    "verify": "Vérifier le statut"
+  },
+  "auth": {
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "signIn": "Se connecter",
+    "adminPortal": "Espace administration",
+    "clubPortal": "Espace club"
+  },
+  "footer": {
+    "rights": "Tous droits réservés",
+    "partners": "Partenaires & affiliations",
+    "president": "Président"
+  },
+  "licenseCheck": {
+    "title": "Vérification de licence",
+    "name": "Nom",
+    "licenseNo": "N° de licence",
+    "status": "Statut",
+    "season": "Saison",
+    "noSeason": "Aucune saison active",
+    "qrHint": "Code QR de vérification de cet athlète.",
+    "ACTIVE": "Actif",
+    "INACTIVE": "Inactif",
+    "SUSPENDED": "Suspendu",
+    "invalid": "Code QR invalide ou athlète sans numéro de licence."
+  }
+}

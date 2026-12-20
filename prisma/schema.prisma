@@ -1,0 +1,877 @@
+// =============================================================================
+// FRMJJ — Royal Moroccan Federation of Ju-Jitsu
+// Prisma schema (PostgreSQL). Modular monolith: one schema, sectioned by module.
+//
+//   0. RBAC & Identity          (User, League, Club, ClubManager, Season)
+//   1. CMS & Portals            (Post, Page, ContentBlock, *Translation, Media)
+//   2. Athlete & Grading Core   (Athlete, ClubAffiliation, BeltPromotion,
+//                                DanExam, IdCard)
+//   3. Insurance & Licensing    (Insurance ledger)
+//   3b. Affiliation & Licensing (ClubSeasonAffiliation, AthleteLicense,
+//                                AthleteSuspension, TransferRequest, Counter)
+//   4. Tournament Engine       (Tournament, Division, Registration, Bracket,
+//                                Match, Referee, Tatami, Official, MatchScore)
+//   5. System                   (Notification, AuditLog)
+//
+// i18n strategy: long-form editorial content (posts/pages/leagues) uses explicit
+// *Translation child rows keyed by Locale, so each language is independently
+// queryable and indexable. Short enum-like fields use Prisma enums.
+// =============================================================================
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ============================== ENUMS ========================================
+
+enum Locale {
+  FR
+  AR
+  EN
+}
+
+/// Platform-wide roles. Scope (which league/club) is carried by the relations
+/// on User, not by the role itself.
+enum UserRole {
+  SUPER_ADMIN // full CRUD over all federation data
+  FEDERATION_ADMIN // federation staff, no destructive global ops
+  LEAGUE_ADMIN // manages one regional league's content & clubs
+  CLUB_ADMIN // club/dojo president: own athletes, renewals, lower-belt grades
+  REFEREE // credentialed official for tournament scoring
+}
+
+enum Gender {
+  MALE
+  FEMALE
+}
+
+/// Two grading tracks are supported (see GradingSystem). Shared/colored belts
+/// are reused across both; BLACK_n_DAN doubles as traditional Dan grades and
+/// BJJ black-belt degrees, while CORAL/RED_WHITE/RED are BJJ-only.
+enum Belt {
+  WHITE
+  YELLOW
+  ORANGE
+  GREEN
+  BLUE
+  PURPLE
+  BROWN
+  BLACK // plain black (BJJ fresh black belt)
+  BLACK_1_DAN
+  BLACK_2_DAN
+  BLACK_3_DAN
+  BLACK_4_DAN
+  BLACK_5_DAN
+  BLACK_6_DAN
+  BLACK_7_DAN
+  BLACK_8_DAN
+  CORAL // BJJ 7th degree (red & black)
+  RED_WHITE // BJJ 8th degree (red & white)
+  RED // BJJ 9th/10th degree
+}
+
+/// Grading tradition an athlete is ranked under.
+enum GradingSystem {
+  TRADITIONAL // Japanese Ju-Jitsu / Judo (kyu–dan)
+  BJJ // Brazilian Jiu-Jitsu
+}
+
+enum ContentStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum PromotionStatus {
+  PENDING // submitted by club, awaiting federation validation
+  APPROVED
+  REJECTED
+}
+
+enum ExamStatus {
+  SCHEDULED
+  PASSED
+  FAILED
+  CANCELLED
+}
+
+enum InsuranceStatus {
+  PENDING // declared, not yet paid/approved
+  ACTIVE // paid & valid for the season
+  EXPIRED // season ended
+  CANCELLED
+}
+
+enum TournamentLevel {
+  REGIONAL
+  NATIONAL
+  THRONE_CUP // Coupe du Trône — flagship national event
+  INTERNATIONAL
+}
+
+enum TournamentStatus {
+  DRAFT
+  REGISTRATION_OPEN
+  REGISTRATION_CLOSED
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum BracketType {
+  SINGLE_ELIMINATION
+  DOUBLE_ELIMINATION
+  ROUND_ROBIN
+}
+
+enum RegistrationStatus {
+  PENDING
+  CONFIRMED
+  WITHDRAWN
+  DISQUALIFIED
+}
+
+enum MatchStatus {
+  SCHEDULED
+  IN_PROGRESS
+  COMPLETED
+  WALKOVER
+  CANCELLED
+}
+
+/// A club's affiliation for one season. EXPIRED is not stored: a club with no
+/// row for the active season is expired (so every club expires automatically
+/// when a new season becomes active).
+enum ClubAffiliationStatus {
+  APPROVED // federation received the season fee and approved the club
+  SUSPENDED
+}
+
+/// An athlete's licence row for one season. The displayed athlete status is
+/// derived: SUSPENDED (an AthleteSuspension covers today) > ACTIVE (licence
+/// ACTIVE for the active season) > INACTIVE (anything else).
+enum LicenseStatus {
+  REQUESTED // club asked for this season's licence; awaiting federation
+  ACTIVE // approved by the federation
+}
+
+enum TransferStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum NotificationType {
+  INSURANCE_EXPIRING
+  INSURANCE_EXPIRED
+  PROMOTION_SUBMITTED
+  PROMOTION_REVIEWED
+  REGISTRATION_CONFIRMED
+  GENERAL
+}
+
+// ====================== 0. RBAC & IDENTITY ===================================
+
+model User {
+  id                String    @id @default(cuid())
+  email             String    @unique
+  passwordHash      String?   // null until first login (invited accounts)
+  name              String
+  role              UserRole  @default(CLUB_ADMIN)
+  isActive          Boolean   @default(true)
+  phone             String?
+  // Scope: a LEAGUE_ADMIN points at one league; a CLUB_ADMIN/REFEREE at a club.
+  leagueId          String?
+  clubId            String?
+  temporaryPassword String?
+  lastLoginAt       DateTime?
+  passwordResetAt   DateTime?
+  // Brute-force protection: 5 failed logins lock the account for 15 minutes.
+  failedLoginCount  Int       @default(0)
+  lockedUntil       DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  league          League?           @relation(fields: [leagueId], references: [id], onDelete: SetNull)
+  club            Club?             @relation(fields: [clubId], references: [id], onDelete: SetNull)
+  refereeProfile  Referee?
+  auditLogs       AuditLog[]
+  reviewedGrades  BeltPromotion[]   @relation("PromotionReviewer")
+  authoredPosts   Post[]            @relation("PostAuthor")
+  notifications   Notification[]
+
+  @@index([role])
+  @@index([leagueId])
+  @@index([clubId])
+  @@map("users")
+}
+
+/// Regional league (Ligue régionale). Owns its own clubs, content and contacts.
+model League {
+  id        String   @id @default(cuid())
+  slug      String   @unique // URL segment, e.g. "casablanca-settat"
+  name      String   // canonical/display name
+  region    String?  // administrative region
+  logoUrl   String?
+  email     String?
+  phone     String?
+  address   String?
+  latitude  Float?
+  longitude Float?
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  translations LeagueTranslation[]
+  clubs        Club[]
+  users        User[]
+  posts        Post[]
+  tournaments  Tournament[]
+
+  @@map("leagues")
+}
+
+model LeagueTranslation {
+  id          String  @id @default(cuid())
+  leagueId    String
+  locale      Locale
+  displayName String
+  description String? @db.Text
+  history     String? @db.Text
+
+  league League @relation(fields: [leagueId], references: [id], onDelete: Cascade)
+
+  @@unique([leagueId, locale])
+  @@map("league_translations")
+}
+
+model Club {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  name      String
+  leagueId  String
+  address   String?
+  city      String?
+  phone     String?
+  email     String?
+  logoUrl   String?
+  president String?
+  coach     String?
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  league             League              @relation(fields: [leagueId], references: [id], onDelete: Restrict)
+  users              User[]
+  athletes           Athlete[]
+  affiliations       ClubAffiliation[]
+  tournamentRegs     Registration[]
+  seasonAffiliations ClubSeasonAffiliation[]
+  licenses           AthleteLicense[]
+  transfersOut       TransferRequest[]   @relation("TransferFrom")
+  transfersIn        TransferRequest[]   @relation("TransferTo")
+
+  @@index([leagueId])
+  @@map("clubs")
+}
+
+/// Annual sporting season, e.g. "2025-2026". Anchors insurance & tournaments.
+model Season {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  startDate DateTime
+  endDate   DateTime
+  isActive  Boolean  @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  insurances         Insurance[]
+  tournaments        Tournament[]
+  clubAffiliations   ClubSeasonAffiliation[]
+  licenses           AthleteLicense[]
+
+  @@map("seasons")
+}
+
+// ====================== 1. CMS & PORTALS =====================================
+
+model Media {
+  id          String   @id @default(cuid())
+  url         String
+  type        String   @default("image") // image | document | video
+  alt         String?
+  width       Int?
+  height      Int?
+  uploadedBy  String?
+  createdAt   DateTime @default(now())
+
+  postBlocks ContentBlock[]
+
+  @@map("media")
+}
+
+/// News / articles. `leagueId` null => federation-global; set => league portal.
+model Post {
+  id          String        @id @default(cuid())
+  slug        String        @unique
+  status      ContentStatus @default(DRAFT)
+  coverUrl    String?
+  authorId    String?
+  leagueId    String?
+  publishedAt DateTime?
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  author       User?             @relation("PostAuthor", fields: [authorId], references: [id], onDelete: SetNull)
+  league       League?           @relation(fields: [leagueId], references: [id], onDelete: Cascade)
+  translations PostTranslation[]
+  categories   CategoryOnPost[]
+
+  @@index([status, publishedAt])
+  @@index([leagueId])
+  @@map("posts")
+}
+
+model PostTranslation {
+  id        String @id @default(cuid())
+  postId    String
+  locale    Locale
+  title     String
+  excerpt   String? @db.Text
+  body      String  @db.Text // markdown / rich text
+
+  post Post @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  @@unique([postId, locale])
+  @@map("post_translations")
+}
+
+/// Static editorial pages (history, about, statutes...) composed of blocks.
+model Page {
+  id        String        @id @default(cuid())
+  slug      String        @unique
+  status    ContentStatus @default(DRAFT)
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+
+  translations PageTranslation[]
+  blocks       ContentBlock[]
+
+  @@map("pages")
+}
+
+model PageTranslation {
+  id     String @id @default(cuid())
+  pageId String
+  locale Locale
+  title  String
+
+  page Page @relation(fields: [pageId], references: [id], onDelete: Cascade)
+
+  @@unique([pageId, locale])
+  @@map("page_translations")
+}
+
+/// Ordered, typed content block within a Page (hero, text, gallery, cta...).
+model ContentBlock {
+  id      String @id @default(cuid())
+  pageId  String
+  type    String // "hero" | "richtext" | "image" | "cta" | "stats" | ...
+  order   Int    @default(0)
+  /// Localized payload: { "FR": {...}, "AR": {...}, "EN": {...} }
+  content Json   @default("{}")
+  mediaId String?
+
+  page  Page   @relation(fields: [pageId], references: [id], onDelete: Cascade)
+  media Media? @relation(fields: [mediaId], references: [id], onDelete: SetNull)
+
+  @@index([pageId, order])
+  @@map("content_blocks")
+}
+
+model Category {
+  id    String @id @default(cuid())
+  slug  String @unique
+  /// { "FR": "...", "AR": "...", "EN": "..." }
+  name  Json   @default("{}")
+
+  posts CategoryOnPost[]
+
+  @@map("categories")
+}
+
+model CategoryOnPost {
+  postId     String
+  categoryId String
+
+  post     Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  category Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@id([postId, categoryId])
+  @@map("category_on_post")
+}
+
+// ====================== 2. ATHLETE & GRADING CORE ============================
+
+model Athlete {
+  id           String   @id @default(cuid())
+  licenseNo    String?  @unique // federation license number
+  firstName    String
+  lastName     String
+  firstNameAr  String?
+  lastNameAr   String?
+  dateOfBirth  DateTime
+  gender       Gender
+  nationalId   String?  @unique
+  passportNo   String?  @unique
+  phone        String?
+  email        String?
+  address      String?
+  photoUrl       String?
+  gradingSystem  GradingSystem @default(TRADITIONAL)
+  currentBelt    Belt          @default(WHITE) // denormalized from latest approved promotion
+  weight         Float?        // kg, latest recorded
+  clubId       String
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  club          Club              @relation(fields: [clubId], references: [id], onDelete: Restrict)
+  affiliations  ClubAffiliation[] // full club history timeline
+  promotions    BeltPromotion[]
+  danExams      DanExam[]
+  insurances    Insurance[]
+  idCards       IdCard[]
+  registrations Registration[]
+  licenses      AthleteLicense[]
+  suspensions   AthleteSuspension[]
+  transfers     TransferRequest[]
+
+  @@index([clubId])
+  @@index([lastName, firstName])
+  @@map("athletes")
+}
+
+/// Immutable timeline of an athlete's club affiliations (transfers, history).
+model ClubAffiliation {
+  id        String    @id @default(cuid())
+  athleteId String
+  clubId    String
+  startDate DateTime  @default(now())
+  endDate   DateTime? // null => current
+  note      String?
+  createdAt DateTime  @default(now())
+
+  athlete Athlete @relation(fields: [athleteId], references: [id], onDelete: Cascade)
+  club    Club    @relation(fields: [clubId], references: [id], onDelete: Restrict)
+
+  @@index([athleteId])
+  @@map("club_affiliations")
+}
+
+/// A belt promotion record. Lower belts can be submitted by clubs and validated
+/// by the federation; black-belt grades are linked to a DanExam.
+model BeltPromotion {
+  id          String          @id @default(cuid())
+  athleteId   String
+  fromBelt    Belt?
+  toBelt      Belt
+  status      PromotionStatus @default(PENDING)
+  examId      String?         @unique // present for Dan grades
+  documentUrl String?         // scanned diploma / supporting docs
+  promotedAt  DateTime?       // effective date once approved
+  submittedBy String?         // club user id
+  reviewedById String?
+  reviewedAt  DateTime?
+  reviewNote  String?
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+
+  athlete    Athlete  @relation(fields: [athleteId], references: [id], onDelete: Cascade)
+  exam       DanExam? @relation(fields: [examId], references: [id], onDelete: SetNull)
+  reviewedBy User?    @relation("PromotionReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
+
+  @@index([athleteId])
+  @@index([status])
+  @@map("belt_promotions")
+}
+
+/// Black-belt (Dan) examination — rigorous documentation + jury.
+model DanExam {
+  id           String     @id @default(cuid())
+  athleteId    String
+  targetBelt   Belt       // BLACK_1_DAN .. BLACK_8_DAN
+  status       ExamStatus @default(SCHEDULED)
+  scheduledAt  DateTime
+  location     String?
+  juryPresident String?
+  juryMembers  Json       @default("[]") // [{ name, role }]
+  technicalScore Float?
+  theoreticalScore Float?
+  resultNote   String?
+  dossierUrl   String?    // consolidated documentation dossier (PDF)
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+
+  athlete   Athlete        @relation(fields: [athleteId], references: [id], onDelete: Cascade)
+  promotion BeltPromotion?
+
+  @@index([athleteId])
+  @@map("dan_exams")
+}
+
+/// Digital ID card. `qrToken` is a signed value embedded in the QR code and
+/// resolved by the public verification endpoint.
+model IdCard {
+  id        String   @id @default(cuid())
+  athleteId String
+  cardNo    String   @unique
+  qrToken   String   @unique
+  belt      Belt     // snapshot at issuance
+  clubName  String   // snapshot
+  issuedAt  DateTime @default(now())
+  expiresAt DateTime
+  revoked   Boolean  @default(false)
+  pdfUrl    String?  // cached generated PDF
+  createdAt DateTime @default(now())
+
+  athlete Athlete @relation(fields: [athleteId], references: [id], onDelete: Cascade)
+
+  @@index([athleteId])
+  @@map("id_cards")
+}
+
+// ====================== 3. INSURANCE & LICENSING =============================
+
+/// Annual insurance per athlete per season. Past rows form an immutable ledger
+/// (never deleted; status transitions to EXPIRED at season end).
+model Insurance {
+  id               String          @id @default(cuid())
+  athleteId        String
+  seasonId         String
+  status           InsuranceStatus @default(PENDING)
+  amount           Float
+  currency         String          @default("MAD")
+  policyNo         String?
+  paidAt           DateTime?
+  startDate        DateTime
+  expiresAt        DateTime
+  expiryAlertSentAt DateTime?      // set by the 30-day cron to avoid double-send
+  submittedBy      String?         // club user id
+  approvedBy       String?
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+
+  athlete Athlete @relation(fields: [athleteId], references: [id], onDelete: Cascade)
+  season  Season  @relation(fields: [seasonId], references: [id], onDelete: Restrict)
+
+  @@unique([athleteId, seasonId])
+  @@index([status, expiresAt])
+  @@map("insurances")
+}
+
+// ====================== 3b. AFFILIATION & LICENSING ==========================
+// Actor ids (approvedById, requestedById...) are plain user ids, following the
+// existing Insurance.submittedBy/approvedBy convention.
+
+/// A club's affiliation for one season (federation-approved after payment).
+model ClubSeasonAffiliation {
+  id           String                @id @default(cuid())
+  clubId       String
+  seasonId     String
+  status       ClubAffiliationStatus @default(APPROVED)
+  approvedById String?
+  approvedAt   DateTime?
+  note         String?
+  createdAt    DateTime              @default(now())
+  updatedAt    DateTime              @updatedAt
+
+  club   Club   @relation(fields: [clubId], references: [id], onDelete: Cascade)
+  season Season @relation(fields: [seasonId], references: [id], onDelete: Restrict)
+
+  @@unique([clubId, seasonId])
+  @@index([seasonId, status])
+  @@map("club_season_affiliations")
+}
+
+/// An athlete's licence for one season. Requested by the club, approved by
+/// the federation. `clubId` follows the athlete on an approved transfer.
+model AthleteLicense {
+  id            String        @id @default(cuid())
+  athleteId     String
+  seasonId      String
+  clubId        String
+  status        LicenseStatus @default(REQUESTED)
+  requestedById String?
+  requestedAt   DateTime      @default(now())
+  approvedById  String?
+  approvedAt    DateTime?
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  athlete Athlete @relation(fields: [athleteId], references: [id], onDelete: Cascade)
+  season  Season  @relation(fields: [seasonId], references: [id], onDelete: Restrict)
+  club    Club    @relation(fields: [clubId], references: [id], onDelete: Restrict)
+
+  @@unique([athleteId, seasonId])
+  @@index([seasonId, status])
+  @@index([clubId])
+  @@map("athlete_licenses")
+}
+
+/// Federation-imposed suspension. The athlete is SUSPENDED while
+/// startDate <= today <= endDate, and returns automatically afterwards.
+model AthleteSuspension {
+  id          String   @id @default(cuid())
+  athleteId   String
+  startDate   DateTime
+  endDate     DateTime
+  reason      String?
+  createdById String?
+  createdAt   DateTime @default(now())
+
+  athlete Athlete @relation(fields: [athleteId], references: [id], onDelete: Cascade)
+
+  @@index([athleteId, endDate])
+  @@map("athlete_suspensions")
+}
+
+/// Club-initiated request to move an athlete from another club; the
+/// federation approves or rejects it.
+model TransferRequest {
+  id            String         @id @default(cuid())
+  athleteId     String
+  fromClubId    String
+  toClubId      String
+  status        TransferStatus @default(PENDING)
+  requestedById String?
+  reviewedById  String?
+  reviewedAt    DateTime?
+  note          String?
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+
+  athlete  Athlete @relation(fields: [athleteId], references: [id], onDelete: Cascade)
+  fromClub Club    @relation("TransferFrom", fields: [fromClubId], references: [id], onDelete: Restrict)
+  toClub   Club    @relation("TransferTo", fields: [toClubId], references: [id], onDelete: Restrict)
+
+  @@index([status])
+  @@index([athleteId])
+  @@map("transfer_requests")
+}
+
+/// Named counters (e.g. "licenseNo" for sequential FRMJJ-0001 numbers).
+model Counter {
+  key   String @id
+  value Int    @default(0)
+
+  @@map("counters")
+}
+
+// ====================== 4. TOURNAMENT ENGINE =================================
+
+model Tournament {
+  id           String           @id @default(cuid())
+  slug         String           @unique
+  name         String
+  level        TournamentLevel
+  status       TournamentStatus @default(DRAFT)
+  seasonId     String
+  leagueId     String?          // set for REGIONAL events
+  startDate    DateTime
+  endDate      DateTime
+  location     String?
+  city         String?
+  entryFee     Float            @default(0)
+  registrationDeadline DateTime?
+  description  String?          @db.Text
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+
+  season        Season         @relation(fields: [seasonId], references: [id], onDelete: Restrict)
+  league        League?        @relation(fields: [leagueId], references: [id], onDelete: SetNull)
+  divisions     Division[]
+  tatamis       Tatami[]
+  officials     OfficialAssignment[]
+
+  @@index([level, status])
+  @@map("tournaments")
+}
+
+/// A competition category: weight class × belt division × gender × age group.
+model Division {
+  id           String      @id @default(cuid())
+  tournamentId String
+  name         String      // e.g. "Men -77kg Brown/Black"
+  gender       Gender
+  beltMin      Belt
+  beltMax      Belt
+  weightMin    Float?      // kg, inclusive lower bound (null = open)
+  weightMax    Float?      // kg, inclusive upper bound (null = open)
+  ageMin       Int?
+  ageMax       Int?
+  bracketType  BracketType @default(SINGLE_ELIMINATION)
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+
+  tournament    Tournament     @relation(fields: [tournamentId], references: [id], onDelete: Cascade)
+  registrations Registration[]
+  matches       Match[]
+
+  @@index([tournamentId])
+  @@map("divisions")
+}
+
+model Registration {
+  id         String             @id @default(cuid())
+  divisionId String
+  athleteId  String
+  clubId     String
+  status     RegistrationStatus @default(PENDING)
+  seed       Int?               // seeding for bracket generation
+  weighInKg  Float?             // recorded weight at weigh-in
+  createdAt  DateTime           @default(now())
+  updatedAt  DateTime           @updatedAt
+
+  division Division @relation(fields: [divisionId], references: [id], onDelete: Cascade)
+  athlete  Athlete  @relation(fields: [athleteId], references: [id], onDelete: Cascade)
+  club     Club     @relation(fields: [clubId], references: [id], onDelete: Restrict)
+
+  @@unique([divisionId, athleteId])
+  @@index([athleteId])
+  @@map("registrations")
+}
+
+/// Physical mat. Matches are assigned to a tatami for scheduling.
+model Tatami {
+  id           String @id @default(cuid())
+  tournamentId String
+  number       Int
+  name         String?
+
+  tournament Tournament @relation(fields: [tournamentId], references: [id], onDelete: Cascade)
+  matches    Match[]
+
+  @@unique([tournamentId, number])
+  @@map("tatamis")
+}
+
+/// A single bout. Bracket position encoded by (round, matchNumber). Winner
+/// advances to `nextMatchId`.
+model Match {
+  id            String      @id @default(cuid())
+  divisionId    String
+  tatamiId      String?
+  round         Int         // 1 = first round; higher = later rounds
+  matchNumber   Int         // position within the round
+  status        MatchStatus @default(SCHEDULED)
+  athleteAId    String?
+  athleteBId    String?
+  winnerAthleteId String?
+  nextMatchId   String?     // bracket progression (single/double elim)
+  scheduledAt   DateTime?
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+
+  division   Division @relation(fields: [divisionId], references: [id], onDelete: Cascade)
+  tatami     Tatami?  @relation(fields: [tatamiId], references: [id], onDelete: SetNull)
+  nextMatch  Match?   @relation("BracketProgression", fields: [nextMatchId], references: [id], onDelete: SetNull)
+  feederMatches Match[] @relation("BracketProgression")
+  score      MatchScore?
+
+  @@unique([divisionId, round, matchNumber])
+  @@index([divisionId])
+  @@map("matches")
+}
+
+/// Digital scoring log for a match (JJIF fighting-system style points).
+model MatchScore {
+  id         String   @id @default(cuid())
+  matchId    String   @unique
+  pointsA    Int      @default(0)
+  pointsB    Int      @default(0)
+  penaltiesA Int      @default(0)
+  penaltiesB Int      @default(0)
+  /// Append-only event log: [{ t, athlete, action, value, refereeId }]
+  events     Json     @default("[]")
+  recordedBy String?  // referee user id
+  finalizedAt DateTime?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  match Match @relation(fields: [matchId], references: [id], onDelete: Cascade)
+
+  @@map("match_scores")
+}
+
+model Referee {
+  id          String  @id @default(cuid())
+  userId      String  @unique
+  level       String  // "Regional" | "National" | "Continental" | "International"
+  licenseNo   String? @unique
+  isActive    Boolean @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  user        User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+  assignments OfficialAssignment[]
+
+  @@map("referees")
+}
+
+/// Assigns a referee/official to a tournament (optionally a specific tatami).
+model OfficialAssignment {
+  id           String   @id @default(cuid())
+  tournamentId String
+  refereeId    String
+  tatamiNumber Int?     // null => floating / general official
+  role         String   @default("REFEREE") // REFEREE | JUDGE | TABLE | HEAD
+  createdAt    DateTime @default(now())
+
+  tournament Tournament @relation(fields: [tournamentId], references: [id], onDelete: Cascade)
+  referee    Referee    @relation(fields: [refereeId], references: [id], onDelete: Cascade)
+
+  @@unique([tournamentId, refereeId, tatamiNumber, role])
+  @@map("official_assignments")
+}
+
+// ====================== 5. SYSTEM ============================================
+
+model Notification {
+  id        String           @id @default(cuid())
+  type      NotificationType
+  title     String
+  message   String
+  metadata  Json             @default("{}")
+  userId    String?          // recipient (null => broadcast)
+  isRead    Boolean          @default(false)
+  createdAt DateTime         @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, isRead])
+  @@map("notifications")
+}
+
+/// Append-only audit trail for sensitive RBAC actions.
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?
+  action     String   // e.g. "athlete.create", "promotion.approve"
+  entityType String
+  entityId   String?
+  metadata   Json     @default("{}")
+  ip         String?
+  createdAt  DateTime @default(now())
+
+  actor User? @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([entityType, entityId])
+  @@index([actorId])
+  @@map("audit_logs")
+}

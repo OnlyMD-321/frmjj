@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* ============================================================================
+   FRMJJ design system — Moroccan identity
+   Warm sand canvas, deep-green + flag-red, ceremonial gold, zellige geometry.
+   ========================================================================== */
+@theme {
+  /* Brand */
+  --color-frmjj-red: #c1272d;
+  --color-frmjj-green: #00623b;
+  --color-frmjj-green-dark: #00402612;
+  --color-frmjj-greenink: #003d25;
+  --color-frmjj-gold: #c8a24a;
+  --color-frmjj-gold-soft: #e7d29a;
+
+  /* Surfaces */
+  --color-sand: #f7f2e8;
+  --color-cream: #fffdf8;
+  --color-ink: #211c15;
+
+  /* Fonts (wired via next/font in layout.tsx) */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-amiri), Georgia, "Times New Roman", serif;
+  --font-arabic: var(--font-cairo), "Segoe UI", sans-serif;
+}
+
+:root {
+  --background: #f7f2e8;
+  --foreground: #211c15;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+}
+
+/* RTL (Arabic): switch body + headings to the Arabic stack. */
+[dir="rtl"] body,
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3 {
+  font-family: var(--font-arabic);
+}
+
+/* ---- Zellige decorative utilities --------------------------------------- */
+
+/* Tiling 8-pointed-star pattern; pair with a bg colour + opacity wrapper. */
+.zellige-bg {
+  background-image: url("/patterns/zellige.svg");
+  background-size: 76px 76px;
+}
+
+/* Thin Moroccan ribbon used as a section/header divider. */
+.zellige-band {
+  height: 14px;
+  background-image: url("/patterns/zellige-band.svg");
+  background-repeat: repeat-x;
+  background-size: auto 14px;
+}
+
+/* Short centered gold rule for section headings. */
+.gold-rule::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin: 0.75rem auto 0;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, transparent, var(--color-frmjj-gold), transparent);
+}
+
+/* Card surface used across the site. */
+.surface {
+  background: var(--color-cream);
+  border: 1px solid color-mix(in srgb, var(--color-frmjj-gold) 28%, transparent);
+  border-radius: 0.75rem;
+}
+
+/* Subtle lift on interactive cards. */
+.lift {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -12px color-mix(in srgb, var(--color-frmjj-greenink) 45%, transparent);
+}

@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>FRMJJ — Spécification et procédure de tests</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 16mm 20mm 16mm;
+    @bottom-left { content: "FRMJJ — Plateforme numérique · Spécification et procédure de tests · v1.0"; font: 8pt "Segoe UI", Arial, sans-serif; color: #777; }
+    @bottom-right { content: "Page " counter(page) " / " counter(pages); font: 8pt "Segoe UI", Arial, sans-serif; color: #777; }
+  }
+  @page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+  :root { --green: #006233; --red: #C1272D; --ink: #1d2a24; --muted: #5d6b64; --line: #d9e0dc; --soft: #f3f6f4; }
+  * { box-sizing: border-box; }
+  body { font: 10pt/1.5 "Segoe UI", Arial, sans-serif; color: var(--ink); margin: 0; }
+  h1, h2, h3 { color: var(--green); line-height: 1.25; }
+  h2 { font-size: 15pt; border-bottom: 2px solid var(--green); padding-bottom: 4px; margin: 0 0 10px; break-after: avoid; }
+  h3 { font-size: 11.5pt; margin: 16px 0 6px; break-after: avoid; }
+  p { margin: 0 0 8px; }
+  ul { margin: 0 0 8px; padding-left: 18px; }
+  li { margin: 2px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9pt; }
+  th, td { border: 1px solid var(--line); padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { background: var(--green); color: #fff; font-weight: 600; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: var(--soft); }
+  code { font: 8.5pt Consolas, monospace; background: var(--soft); padding: 0 3px; border-radius: 3px; }
+  .section { break-before: page; }
+  .note { border-left: 4px solid var(--red); background: #fdf3f3; padding: 7px 10px; margin: 8px 0 12px; }
+  .info { border-left: 4px solid var(--green); background: var(--soft); padding: 7px 10px; margin: 8px 0 12px; }
+  .ok { color: var(--green); font-weight: 600; white-space: nowrap; }
+  .todo { color: var(--red); font-weight: 600; white-space: nowrap; }
+  .id { white-space: nowrap; font-weight: 600; }
+
+  /* Cover */
+  .cover { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .band { height: 10px; background: linear-gradient(90deg, var(--red) 0 50%, var(--green) 50% 100%); border-radius: 2px; }
+  .cover h1 { font-size: 26pt; margin: 40mm 0 6px; }
+  .cover .sub { font-size: 13pt; color: var(--muted); margin-bottom: 18mm; }
+  .meta td { border: none; padding: 3px 0; font-size: 10pt; background: none !important; }
+  .meta td:first-child { width: 45mm; color: var(--muted); }
+  .toc { margin-top: 10mm; }
+  .toc ol { padding-left: 18px; }
+  .toc li { margin: 3px 0; }
+</style>
+</head>
+<body>
+
+<!-- ============================ COUVERTURE ============================ -->
+<div class="cover">
+  <div>
+    <div class="band"></div>
+    <h1>Plateforme numérique de la FRMJJ</h1>
+    <div class="sub">Spécification fonctionnelle et technique · Procédure de tests</div>
+    <table class="meta">
+      <tr><td>Client</td><td>Fédération Royale Marocaine de Ju-Jitsu (FRMJJ)</td></tr>
+      <tr><td>Document</td><td>Spécification et procédure de tests</td></tr>
+      <tr><td>Version</td><td>1.0</td></tr>
+      <tr><td>Date</td><td>20 décembre 2026</td></tr>
+      <tr><td>Périmètre</td><td>Phases 0 à 4 livrées · sécurité · préparation Vercel<br>Phase 5 (refonte de l'interface) : hors périmètre livré</td></tr>
+    </table>
+    <div class="toc">
+      <h3>Sommaire</h3>
+      <ol>
+        <li>Objet et périmètre</li>
+        <li>Acteurs et rôles</li>
+        <li>Règles de gestion</li>
+        <li>Spécification fonctionnelle par module</li>
+        <li>Spécification technique</li>
+        <li>Sécurité</li>
+        <li>Hébergement et déploiement</li>
+        <li>Procédure de tests</li>
+        <li>Limites connues et évolutions</li>
+        <li>Procès-verbal de recette</li>
+      </ol>
+    </div>
+  </div>
+  <div class="band"></div>
+</div>
+
+<!-- ============================ 1. OBJET ============================ -->
+<div class="section">
+<h2>1. Objet et périmètre</h2>
+<p>Ce document décrit la plateforme numérique de la Fédération Royale Marocaine de Ju-Jitsu : ce qu'elle fait (spécification fonctionnelle), comment elle est construite (spécification technique), et comment vérifier son bon fonctionnement (procédure de tests). Il sert de référence pour la recette par la fédération et pour toute évolution future.</p>
+
+<h3>1.1 Objectifs</h3>
+<ul>
+  <li>Présenter la fédération au public en trois langues (français, arabe, anglais).</li>
+  <li>Gérer l'affiliation annuelle des clubs et les licences des athlètes, saison par saison.</li>
+  <li>Donner à chaque club un espace pour inscrire ses athlètes et demander leurs licences.</li>
+  <li>Permettre à chaque ligue régionale de consulter la situation de ses clubs et athlètes.</li>
+  <li>Permettre à quiconque de vérifier le statut d'un athlète en scannant son code QR.</li>
+</ul>
+
+<h3>1.2 Périmètre livré</h3>
+<table>
+  <thead><tr><th style="width:22%">Phase</th><th>Contenu</th></tr></thead>
+  <tbody>
+    <tr><td>Phase 0 — Fondations</td><td>Session sécurisée (cookie HttpOnly), contrôle des droits par rôle sur toutes les opérations, corrections des tableaux de compétition, 7 ligues régionales.</td></tr>
+    <tr><td>Phase 1 — Données</td><td>Migrations de base de données versionnées, stockage des photos hors du dossier public, compteur de numéros de licence.</td></tr>
+    <tr><td>Phase 2 — Fédération</td><td>Affiliations des clubs, licences, suspensions et transferts, avec journal d'audit.</td></tr>
+    <tr><td>Phase 3 — Clubs</td><td>Espace club : athlètes, import en masse, détection des transferts, demandes de licence.</td></tr>
+    <tr><td>Phase 4 — Ligues et athlètes</td><td>Portail ligue en lecture seule, statut des athlètes, vérification publique par QR, cartes d'identité réservées aux athlètes actifs.</td></tr>
+    <tr><td>Sécurité et hébergement</td><td>Audit de sécurité et corrections, mise à jour des dépendances, préparation de l'hébergement Vercel.</td></tr>
+  </tbody>
+</table>
+<div class="note"><b>Hors périmètre livré :</b> Phase 5 — refonte de l'interface (identité visuelle marocaine, inspirée des fonctionnalités de ftjj.tn). Elle fera l'objet d'une livraison séparée, après réception des captures d'écran et des photos officielles.</div>
+</div>
+
+<!-- ============================ 2. ACTEURS ============================ -->
+<div class="section">
+<h2>2. Acteurs et rôles</h2>
+<p>Chaque compte possède un rôle unique. Les droits sont vérifiés sur le serveur à chaque opération ; masquer un bouton dans l'interface n'est jamais la seule protection.</p>
+<table>
+  <thead><tr><th style="width:20%">Rôle</th><th style="width:22%">Espace</th><th>Droits</th></tr></thead>
+  <tbody>
+    <tr><td>Super administrateur</td><td>Back-office fédération <code>/admin</code></td><td>Tous les droits, y compris la gestion des saisons.</td></tr>
+    <tr><td>Administrateur fédération</td><td>Back-office fédération <code>/admin</code></td><td>Contenus, ligues, clubs, athlètes, assurances, grades, compétitions ; approbation des affiliations, licences, suspensions et transferts.</td></tr>
+    <tr><td>Administrateur de ligue</td><td>Portail ligue <code>/league</code></td><td><b>Lecture seule</b>, limitée aux clubs et athlètes de sa ligue. Aucune création ni modification.</td></tr>
+    <tr><td>Administrateur de club</td><td>Espace club <code>/club</code></td><td>Athlètes de son club uniquement : ajout, import, demandes de licence et de transfert, cartes d'identité, assurances, propositions de grade.</td></tr>
+    <tr><td>Arbitre</td><td>—</td><td>Saisie des scores de compétition.</td></tr>
+    <tr><td>Public</td><td>Site public</td><td>Consultation du site ; vérification d'un athlète en scannant son QR code.</td></tr>
+  </tbody>
+</table>
+<p>Un administrateur de ligue ou de club qui ouvre une page <code>/admin</code> est redirigé vers son propre espace.</p>
+</div>
+
+<!-- ============================ 3. RÈGLES ============================ -->
+<div class="section">
+<h2>3. Règles de gestion</h2>
+<p>Règles de gestion validées en décembre 2026.</p>
+
+<h3>3.1 Affiliation des clubs</h3>
+<ul>
+  <li>L'affiliation est renouvelée à chaque saison. Statuts : <b>Affilié</b>, <b>Expiré</b>, <b>Suspendu</b>.</li>
+  <li>Tous les clubs passent automatiquement à « Expiré » au début d'une nouvelle saison.</li>
+  <li>Aucun document n'est demandé : la fédération approuve dès réception du paiement. La cotisation existe mais n'est pas gérée dans la plateforme.</li>
+  <li>Seul un club affilié peut ajouter des athlètes, demander des licences ou demander des transferts.</li>
+</ul>
+
+<h3>3.2 Licences et statut des athlètes</h3>
+<ul>
+  <li>Statuts : <b>Actif</b> (licence approuvée pour la saison), <b>Inactif</b>, <b>Suspendu</b> (avec date de fin).</li>
+  <li>Un nouvel athlète est inactif jusqu'à l'approbation de sa licence. Son ajout crée automatiquement une demande de licence pour la saison en cours.</li>
+  <li>Chaque saison, le club demande le renouvellement athlète par athlète ; la fédération approuve depuis la liste des demandes.</li>
+  <li>Numéro de licence au format <b>FRMJJ-0001</b>, séquentiel, attribué à la première approbation et conservé ensuite.</li>
+  <li>Une suspension est décidée par la fédération avec une date de fin ; l'athlète redevient actif automatiquement à son terme.</li>
+  <li>Une carte d'identité n'est délivrée qu'à un athlète <b>actif</b> ; elle n'est valide au contrôle que si l'athlète est actif ce jour-là.</li>
+</ul>
+
+<h3>3.3 Transferts</h3>
+<ul>
+  <li>Quand un club saisit un athlète dont le nom correspond à un athlète d'un autre club, la plateforme affiche les correspondances (nom, club, année de naissance).</li>
+  <li>Le club choisit l'athlète et répond « Transfert ? » ; « Oui » crée une demande soumise à la fédération.</li>
+  <li>À l'approbation, l'athlète change de club et sa licence de la saison le suit, sans nouvelle approbation.</li>
+</ul>
+
+<h3>3.4 Ligues régionales</h3>
+<p>Sept ligues : Rabat-Salé-Kénitra, Casablanca-Settat, Marrakech-Safi, Tanger-Tétouan-Al Hoceïma, Fès-Meknès, Souss-Massa, Ligue de Sahara. Les anciennes ligues sont masquées, non supprimées.</p>
+
+<h3>3.5 Vérification publique</h3>
+<p>La page publique d'un athlète affiche son nom, son numéro de licence, son statut et son code QR. Elle n'est accessible qu'en scannant ce QR code (lien signé) : il n'existe pas de recherche publique.</p>
+</div>
+
+<!-- ============================ 4. FONCTIONNEL ============================ -->
+<div class="section">
+<h2>4. Spécification fonctionnelle par module</h2>
+
+<h3>4.1 Site public (fr / ar / en)</h3>
+<table>
+  <thead><tr><th style="width:26%">Page</th><th>Contenu</th></tr></thead>
+  <tbody>
+    <tr><td>Accueil</td><td>Présentation de la fédération, actualités et compétitions récentes.</td></tr>
+    <tr><td>Disciplines</td><td>Présentation des disciplines du ju-jitsu.</td></tr>
+    <tr><td>Ligues / fiche ligue</td><td>Les 7 ligues régionales et leurs clubs.</td></tr>
+    <tr><td>Compétitions / fiche</td><td>Calendrier et résultats, tableaux d'élimination par catégorie.</td></tr>
+    <tr><td>Actualités / article</td><td>Articles publiés par la fédération.</td></tr>
+    <tr><td>La Fédération, Contact</td><td>Historique et coordonnées.</td></tr>
+    <tr><td>Vérification de licence</td><td><code>/licence/&lt;jeton&gt;</code> — ouverte par le QR code de l'athlète ; non indexée par les moteurs de recherche.</td></tr>
+    <tr><td>Vérification de carte</td><td><code>/verify/&lt;jeton&gt;</code> — ouverte par le QR code de la carte d'identité.</td></tr>
+  </tbody>
+</table>
+<p>L'arabe s'affiche de droite à gauche. Chaque adresse commence par la langue (<code>/fr</code>, <code>/ar</code>, <code>/en</code>).</p>
+
+<h3>4.2 Back-office fédération</h3>
+<table>
+  <thead><tr><th style="width:26%">Écran</th><th>Fonctions</th></tr></thead>
+  <tbody>
+    <tr><td>Tableau de bord</td><td>Indicateurs globaux, demandes en attente.</td></tr>
+    <tr><td>Affiliations</td><td>Liste des clubs avec statut de la saison ; approuver, suspendre, lever une suspension.</td></tr>
+    <tr><td>Licences</td><td>Demandes de licence en attente ; approbation (attribution du numéro FRMJJ à la première).</td></tr>
+    <tr><td>Transferts</td><td>Demandes de transfert ; approbation ou refus.</td></tr>
+    <tr><td>Ligues, clubs, athlètes</td><td>Consultation par ligue et par club ; fiche athlète avec historique, statut, suspension, code QR et carte d'identité.</td></tr>
+    <tr><td>Assurances</td><td>Renouvellements à approuver, renouvellement direct, historique par athlète.</td></tr>
+    <tr><td>Grades</td><td>Validation des propositions de grade ; examens de Dan.</td></tr>
+    <tr><td>Compétitions</td><td>Création, catégories, inscriptions, génération du tableau, officiels.</td></tr>
+    <tr><td>Contenus</td><td>Articles en trois langues (brouillon / publié / archivé).</td></tr>
+  </tbody>
+</table>
+<p>Chaque décision (approbation, suspension, transfert) est enregistrée dans le journal d'audit avec son auteur et sa date.</p>
+
+<h3>4.3 Espace club</h3>
+<ul>
+  <li><b>Vue d'ensemble</b> : statut d'affiliation du club, bandeau d'alerte si le club n'est pas affilié.</li>
+  <li><b>Athlètes et licences</b> : liste avec statut ; demande de licence par athlète ou pour tous ; code QR ; carte d'identité (athlètes actifs).</li>
+  <li><b>Ajout d'un athlète</b> : formulaire avec détection des homonymes dans les autres clubs et proposition de transfert.</li>
+  <li><b>Import en masse</b> : vérification des noms, choix pour chaque correspondance, puis import et demandes de transfert.</li>
+  <li><b>Assurances</b> et <b>propositions de grade</b>.</li>
+</ul>
+
+<h3>4.4 Portail ligue (lecture seule)</h3>
+<ul>
+  <li>Vue des clubs de la ligue avec leur statut d'affiliation et le nombre d'athlètes par statut.</li>
+  <li>Fiche club : athlètes et statuts. Aucune action de modification.</li>
+  <li>Accès refusé à tout club d'une autre ligue.</li>
+</ul>
+
+<h3>4.5 Codes QR et cartes d'identité</h3>
+<ul>
+  <li><b>QR de licence</b> : disponible dès qu'un athlète a un numéro de licence ; téléchargeable en PNG par le club et la fédération. Il ouvre la page publique de vérification.</li>
+  <li><b>Carte d'identité PDF</b> : photo, grade, club, date d'expiration, logo et QR signé. Délivrée uniquement aux athlètes actifs.</li>
+  <li>Les deux QR contiennent une signature cryptographique : un lien modifié est déclaré invalide.</li>
+</ul>
+
+<h3>4.6 Automatisation</h3>
+<p>Une tâche quotidienne envoie les alertes d'expiration d'assurance (30 jours avant l'échéance) à l'athlète et au club, une seule fois par assurance.</p>
+</div>
+
+<!-- ============================ 5. TECHNIQUE ============================ -->
+<div class="section">
+<h2>5. Spécification technique</h2>
+
+<h3>5.1 Technologies</h3>
+<table>
+  <thead><tr><th style="width:26%">Couche</th><th>Choix</th></tr></thead>
+  <tbody>
+    <tr><td>Application web</td><td>Next.js 15.5 (App Router), React 19.1, TypeScript</td></tr>
+    <tr><td>API</td><td>tRPC 11 (appels typés), validation des entrées avec Zod</td></tr>
+    <tr><td>Base de données</td><td>PostgreSQL, accès via Prisma 6 ; migrations versionnées</td></tr>
+    <tr><td>Langues</td><td>next-intl (fr, ar, en ; arabe de droite à gauche)</td></tr>
+    <tr><td>Interface</td><td>Tailwind CSS 4, composants Radix UI</td></tr>
+    <tr><td>Documents</td><td>@react-pdf (cartes d'identité), qrcode</td></tr>
+    <tr><td>Courriel</td><td>Nodemailer 10 (SMTP)</td></tr>
+    <tr><td>Fichiers</td><td>Vercel Blob en production ; dossier serveur en local</td></tr>
+  </tbody>
+</table>
+
+<h3>5.2 Modèle de données (principales entités)</h3>
+<table>
+  <thead><tr><th style="width:26%">Domaine</th><th>Entités</th></tr></thead>
+  <tbody>
+    <tr><td>Comptes et audit</td><td>User, AuditLog, Notification</td></tr>
+    <tr><td>Organisation</td><td>League, LeagueTranslation, Club, Season</td></tr>
+    <tr><td>Affiliation et licences</td><td>ClubSeasonAffiliation, AthleteLicense, AthleteSuspension, TransferRequest, Counter</td></tr>
+    <tr><td>Athlètes</td><td>Athlete, ClubAffiliation (historique des clubs), IdCard, Insurance</td></tr>
+    <tr><td>Grades</td><td>BeltPromotion, DanExam</td></tr>
+    <tr><td>Compétitions</td><td>Tournament, Division, Registration, Tatami, Match, MatchScore, Referee, OfficialAssignment</td></tr>
+    <tr><td>Contenus</td><td>Post, PostTranslation, Page, PageTranslation, ContentBlock, Category, Media</td></tr>
+  </tbody>
+</table>
+<p>Le statut d'un athlète n'est pas stocké : il est calculé à partir de sa licence de la saison active et de ses suspensions en cours, ce qui garantit qu'il est toujours à jour (fin de suspension automatique, expiration en début de saison).</p>
+
+<h3>5.3 Organisation du code</h3>
+<table>
+  <thead><tr><th style="width:34%">Emplacement</th><th>Rôle</th></tr></thead>
+  <tbody>
+    <tr><td><code>src/app/[locale]/…</code></td><td>Pages (site public, <code>admin</code>, <code>club</code>, <code>league</code>)</td></tr>
+    <tr><td><code>src/server/routers/</code></td><td>Opérations de l'API, une par domaine (affiliation, athletes, club, league, …)</td></tr>
+    <tr><td><code>src/lib/rbac.ts</code></td><td>Droits par rôle et périmètre (ligue, club)</td></tr>
+    <tr><td><code>src/lib/status.ts</code></td><td>Calcul des statuts club et athlète</td></tr>
+    <tr><td><code>src/lib/qr.ts</code>, <code>uploads.ts</code></td><td>QR signés ; stockage des photos</td></tr>
+    <tr><td><code>prisma/</code></td><td>Schéma, migrations, données de référence</td></tr>
+    <tr><td><code>scripts/</code></td><td>Création de l'administrateur, migration des photos, alertes</td></tr>
+  </tbody>
+</table>
+</div>
+
+<!-- ============================ 6. SÉCURITÉ ============================ -->
+<div class="section">
+<h2>6. Sécurité</h2>
+<table>
+  <thead><tr><th style="width:28%">Mesure</th><th>Description</th></tr></thead>
+  <tbody>
+    <tr><td>Session</td><td>Jeton signé (HS256, 7 jours) dans un cookie HttpOnly, SameSite=Lax, Secure en production ; illisible par le JavaScript de la page. Le compte est revérifié en base à chaque requête (un compte désactivé perd l'accès immédiatement).</td></tr>
+    <tr><td>Mots de passe</td><td>Hachage bcrypt (coût 12).</td></tr>
+    <tr><td>Force brute</td><td>5 échecs de connexion verrouillent le compte 15 minutes (état en base). Temps de réponse identique pour un courriel inconnu.</td></tr>
+    <tr><td>Droits</td><td>Contrôle par rôle et par périmètre (ligue, club) sur chaque opération serveur.</td></tr>
+    <tr><td>Secrets</td><td>En production, le serveur refuse de fonctionner sans secrets de 32 caractères minimum (aucune valeur par défaut).</td></tr>
+    <tr><td>QR codes</td><td>Signature HMAC-SHA256, comparaison en temps constant.</td></tr>
+    <tr><td>Envoi de photos</td><td>4 Mo maximum ; type vérifié sur le contenu réel du fichier (JPG, PNG, WebP).</td></tr>
+    <tr><td>Fichiers</td><td>Chemins contrôlés (aucun accès hors du dossier de stockage).</td></tr>
+    <tr><td>En-têtes HTTP</td><td>Anti-intégration (clickjacking), HTTPS forcé (HSTS), nosniff, politique de référent, permissions restreintes.</td></tr>
+    <tr><td>Décisions</td><td>Protection contre les doubles approbations ; journal d'audit.</td></tr>
+    <tr><td>Données de démonstration</td><td>Ne peuvent pas être chargées en production ; l'administrateur réel est créé par script avec un mot de passe robuste.</td></tr>
+    <tr><td>Dépendances</td><td>Next.js 15.5.31 et React 19.1.10 (faille critique d'exécution de code corrigée). Aucune alerte critique restante.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<!-- ============================ 7. HÉBERGEMENT ============================ -->
+<div class="section">
+<h2>7. Hébergement et déploiement</h2>
+<table>
+  <thead><tr><th style="width:28%">Élément</th><th>Production</th></tr></thead>
+  <tbody>
+    <tr><td>Application</td><td>Vercel, région Paris (cdg1), la plus proche du Maroc</td></tr>
+    <tr><td>Base de données</td><td>Prisma Postgres, région Paris</td></tr>
+    <tr><td>Photos</td><td>Vercel Blob</td></tr>
+    <tr><td>Tâche quotidienne</td><td>Vercel Cron, 07:00 UTC (alertes d'assurance)</td></tr>
+    <tr><td>Migrations</td><td>Appliquées automatiquement à chaque déploiement</td></tr>
+  </tbody>
+</table>
+<h3>7.1 Étapes de mise en ligne</h3>
+<ol>
+  <li>Importer le dépôt Git dans Vercel.</li>
+  <li>Connecter Prisma Postgres et un espace Blob au projet.</li>
+  <li>Renseigner les variables : <code>JWT_SECRET</code>, <code>QR_SIGNING_SECRET</code>, <code>CRON_SECRET</code>, <code>NEXT_PUBLIC_APP_URL</code>, paramètres SMTP.</li>
+  <li>Déployer, puis charger les données de référence (<code>npm run db:seed</code>) et créer l'administrateur (<code>npm run admin:create</code>).</li>
+  <li>Associer le nom de domaine.</li>
+</ol>
+<p>Le détail de chaque étape figure dans <code>docs/DEPLOYMENT.md</code>.</p>
+<div class="note">L'offre gratuite de Vercel (Hobby) est réservée à un usage non commercial ; pour la plateforme officielle de la fédération, prévoir l'offre <b>Pro</b>.</div>
+</div>
+
+<!-- ============================ 8. TESTS ============================ -->
+<div class="section">
+<h2>8. Procédure de tests</h2>
+
+<h3>8.1 Environnement de test</h3>
+<ul>
+  <li>Base locale : <code>docker compose up -d db</code>, puis <code>npm run db:migrate</code> et <code>npm run db:seed:demo</code>.</li>
+  <li>Application : <code>npm run dev</code> (ou <code>npm run build</code> puis <code>npm start</code>), adresse <code>http://localhost:3000</code>.</li>
+  <li>Contrôles automatiques : <code>npm run typecheck</code> et <code>npm run lint</code> doivent réussir sans erreur.</li>
+</ul>
+<table>
+  <thead><tr><th>Compte de démonstration</th><th>Rôle</th><th>Mot de passe</th></tr></thead>
+  <tbody>
+    <tr><td><code>admin@frmjj.ma</code></td><td>Super administrateur</td><td rowspan="3"><code>ChangeMe!2026</code><br>(local uniquement)</td></tr>
+    <tr><td><code>league@demo.ma</code></td><td>Administrateur de ligue (Casablanca-Settat)</td></tr>
+    <tr><td><code>president@demo.ma</code></td><td>Administrateur de club</td></tr>
+  </tbody>
+</table>
+
+<div class="info"><b>Colonne « Résultat »</b> : <span class="ok">Vérifié</span> = test exécuté avec succès le 20/12/2026 sur l'environnement local (scripts automatisés contre l'application en marche, données de test supprimées ensuite). <span class="todo">À faire</span> = test manuel à réaliser lors de la recette.</div>
+
+<h3>8.2 Connexion et droits</h3>
+<table>
+  <thead><tr><th style="width:7%">ID</th><th style="width:33%">Étapes</th><th>Résultat attendu</th><th style="width:11%">Résultat</th></tr></thead>
+  <tbody>
+    <tr><td class="id">T-01</td><td>Se connecter avec chaque compte.</td><td>Connexion réussie ; cookie de session HttpOnly (illisible par la page).</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-02</td><td>Se déconnecter.</td><td>Cookie supprimé ; les pages protégées renvoient vers la connexion.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-03</td><td>Saisir 5 fois un mauvais mot de passe, puis le bon.</td><td>5ᵉ échec : « Trop de tentatives… 15 minutes » ; le bon mot de passe est refusé pendant le verrouillage, accepté après.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-04</td><td>Se connecter avec un courriel inconnu.</td><td>« Identifiants invalides », sans indiquer si le compte existe.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-05</td><td>Ouvrir <code>/fr/admin</code> sans être connecté.</td><td>Redirection vers <code>/fr/login</code>.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-06</td><td>Admin ligue, puis admin club : ouvrir une page <code>/admin/…</code>.</td><td>Redirection vers <code>/league</code>, respectivement <code>/club</code>, dans la même langue.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-07</td><td>Admin club : appeler les statistiques ou la vue des ligues de la fédération.</td><td>Accès refusé (FORBIDDEN).</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-08</td><td>Admin ligue : tenter de créer un club, modifier une ligue, gérer une compétition.</td><td>Accès refusé.</td><td class="ok">Vérifié</td></tr>
+  </tbody>
+</table>
+
+<h3>8.3 Affiliations, licences, suspensions, transferts (fédération)</h3>
+<table>
+  <thead><tr><th style="width:7%">ID</th><th style="width:33%">Étapes</th><th>Résultat attendu</th><th style="width:11%">Résultat</th></tr></thead>
+  <tbody>
+    <tr><td class="id">T-10</td><td>Affiliations : approuver un club expiré.</td><td>Statut « Affilié » pour la saison ; entrée dans le journal d'audit.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-11</td><td>Suspendre ce club, puis lever la suspension.</td><td>« Suspendu », puis « Affilié ».</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-12</td><td>Tenter de suspendre un club expiré.</td><td>Refusé (seul un club affilié peut être suspendu).</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-13</td><td>Licences : approuver une demande d'un athlète sans numéro.</td><td>Athlète « Actif » ; numéro suivant attribué (ex. FRMJJ-0007).</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-14</td><td>Approuver la même demande une seconde fois.</td><td>Refusé ; le compteur n'avance pas.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-15</td><td>Suspendre un athlète avec une date de fin.</td><td>« Suspendu » jusqu'à la date ; retour automatique à « Actif » une fois la date passée.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-16</td><td>Transferts : approuver une demande.</td><td>L'athlète change de club ; sa licence de la saison le suit ; historique des clubs mis à jour.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-17</td><td>Valider une proposition de grade déjà traitée.</td><td>Refusé (« déjà traitée »).</td><td class="ok">Vérifié</td></tr>
+  </tbody>
+</table>
+
+<h3>8.4 Espace club</h3>
+<table>
+  <thead><tr><th style="width:7%">ID</th><th style="width:33%">Étapes</th><th>Résultat attendu</th><th style="width:11%">Résultat</th></tr></thead>
+  <tbody>
+    <tr><td class="id">T-20</td><td>Club expiré : ajouter un athlète, demander une licence, demander un transfert.</td><td>Les trois actions sont refusées ; bandeau « club non affilié ».</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-21</td><td>Club affilié : ajouter un athlète.</td><td>Athlète « Inactif » avec demande de licence en attente.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-22</td><td>Saisir le nom d'un athlète d'un autre club.</td><td>Correspondances affichées (nom, club, année) ; les athlètes du club lui-même ne sont pas proposés.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-23</td><td>Choisir une correspondance et répondre « Oui » au transfert ; recommencer.</td><td>Demande créée ; une seconde demande identique est refusée.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-24</td><td>Import en masse : vérifier les noms puis importer.</td><td>Athlètes créés, chacun avec sa demande de licence.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-25</td><td>« Demander toutes les licences ».</td><td>Demandes créées pour les athlètes sans demande ; un second clic n'en crée aucune.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-26</td><td>Envoyer une photo : un fichier texte renommé en .png, puis une vraie image, puis un fichier de plus de 4 Mo.</td><td>Faux fichier refusé (415) ; vraie image acceptée et affichée ; gros fichier refusé (413).</td><td class="ok">Vérifié</td></tr>
+  </tbody>
+</table>
+
+<h3>8.5 Portail ligue, statuts, QR et cartes</h3>
+<table>
+  <thead><tr><th style="width:7%">ID</th><th style="width:33%">Étapes</th><th>Résultat attendu</th><th style="width:11%">Résultat</th></tr></thead>
+  <tbody>
+    <tr><td class="id">T-30</td><td>Admin ligue : ouvrir le portail puis un club de sa ligue.</td><td>Clubs et athlètes de la ligue avec statuts ; aucune opération de modification autorisée.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-31</td><td>Admin ligue : ouvrir un club d'une autre ligue.</td><td>Accès refusé.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-32</td><td>Délivrer une carte à un athlète inactif, puis suspendu, puis actif.</td><td>Refus pour inactif et suspendu ; carte délivrée pour l'actif.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-33</td><td>Télécharger la carte PDF.</td><td>PDF généré (contrôle visuel en T-42).</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-34</td><td>Bouton « QR » d'un athlète avec numéro de licence ; ouvrir le lien.</td><td>Image PNG ; la page affiche nom, numéro, statut et saison.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-35</td><td>Modifier un caractère du lien de vérification.</td><td>Page « lien invalide », aucune donnée affichée.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-36</td><td>Ancienne recherche <code>/fr/licence?no=FRMJJ-0006</code>.</td><td>Page introuvable (404).</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-37</td><td>Club : QR d'un athlète d'un autre club ; QR d'un athlète sans numéro.</td><td>Refusé ; message « approuver d'abord une licence ».</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-38</td><td>Scanner le QR de licence et celui d'une carte avec un téléphone.</td><td>La bonne page s'ouvre sur le téléphone.</td><td class="todo">À faire</td></tr>
+  </tbody>
+</table>
+
+<h3>8.6 Site public et interface</h3>
+<table>
+  <thead><tr><th style="width:7%">ID</th><th style="width:33%">Étapes</th><th>Résultat attendu</th><th style="width:11%">Résultat</th></tr></thead>
+  <tbody>
+    <tr><td class="id">T-40</td><td>Ouvrir toutes les pages publiques en fr, ar, en.</td><td>Réponse 200 pour chaque page.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-41</td><td>Page Ligues.</td><td>7 ligues, dont « Ligue de Sahara ».</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-42</td><td>Parcourir les écrans dans un navigateur, en arabe compris, sur ordinateur et téléphone ; se connecter avec chaque compte.</td><td>Mise en page correcte, arabe de droite à gauche ; après connexion : fédération → <code>/admin</code>, ligue → <code>/league</code>, club → <code>/club</code> ; carte PDF lisible (photo, logo, QR).</td><td class="todo">À faire</td></tr>
+    <tr><td class="id">T-43</td><td>Compétition : saisir des scores jusqu'à la finale, avec un forfait au premier tour.</td><td>Le vainqueur avance dans la bonne case ; le forfait est résolu automatiquement.</td><td class="todo">À faire</td></tr>
+  </tbody>
+</table>
+
+<h3>8.7 Sécurité et exploitation</h3>
+<table>
+  <thead><tr><th style="width:7%">ID</th><th style="width:33%">Étapes</th><th>Résultat attendu</th><th style="width:11%">Résultat</th></tr></thead>
+  <tbody>
+    <tr><td class="id">T-50</td><td>Lire les en-têtes HTTP d'une page.</td><td>X-Frame-Options, CSP frame-ancestors, nosniff, HSTS, Referrer-Policy, Permissions-Policy présents ; pas de X-Powered-By.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-51</td><td>Demander un fichier avec <code>../</code> dans le chemin, ou un fichier non image.</td><td>404.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-52</td><td>Appeler la tâche d'alertes sans secret, avec un mauvais secret, puis avec le bon (en-tête ou Bearer).</td><td>401, 401, puis 200.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-53</td><td>Lancer le seed de démonstration en production.</td><td>Refus : « Refusing to seed demo data in production ».</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-54</td><td>Créer l'administrateur avec un mot de passe faible, puis avec le mot de passe de démonstration.</td><td>Les deux refusés ; aucun compte créé.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-55</td><td>Démarrer en production sans secret, ou avec un secret trop court.</td><td>Signature refusée avec un message explicite.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-56</td><td>Compilation de production (<code>next build</code>), contrôle de types, lint.</td><td>Succès, 0 erreur.</td><td class="ok">Vérifié</td></tr>
+    <tr><td class="id">T-57</td><td>Envoi réel d'une alerte d'assurance par courriel (SMTP configuré).</td><td>Courriel reçu par l'athlète et le club, une seule fois.</td><td class="todo">À faire</td></tr>
+  </tbody>
+</table>
+
+<h3>8.8 Tests après mise en ligne (Vercel)</h3>
+<table>
+  <thead><tr><th style="width:7%">ID</th><th style="width:33%">Étapes</th><th>Résultat attendu</th><th style="width:11%">Résultat</th></tr></thead>
+  <tbody>
+    <tr><td class="id">T-60</td><td>Ouvrir le site en fr, ar, en ; ouvrir <code>/fr/admin</code>.</td><td>Pages affichées ; connexion demandée.</td><td class="todo">À faire</td></tr>
+    <tr><td class="id">T-61</td><td>Se connecter avec l'administrateur créé par script.</td><td>Accès au back-office.</td><td class="todo">À faire</td></tr>
+    <tr><td class="id">T-62</td><td>Envoyer une photo d'athlète.</td><td>L'adresse enregistrée commence par <code>https://…blob.vercel-storage.com</code>.</td><td class="todo">À faire</td></tr>
+    <tr><td class="id">T-63</td><td>Télécharger une carte PDF et scanner son QR.</td><td>Photo et logo visibles ; le QR ouvre le domaine de production.</td><td class="todo">À faire</td></tr>
+    <tr><td class="id">T-64</td><td>Vercel → Cron Jobs : exécuter la tâche d'alertes.</td><td>Réponse 200.</td><td class="todo">À faire</td></tr>
+  </tbody>
+</table>
+</div>
+
+<!-- ============================ 9. LIMITES ============================ -->
+<div class="section">
+<h2>9. Limites connues et évolutions</h2>
+<h3>9.1 Limites connues</h3>
+<ul>
+  <li><b>Interface</b> : la refonte visuelle (Phase 5) n'est pas livrée.</li>
+  <li><b>Dépendances</b> : 6 alertes restantes, toutes dans des outils de compilation et de ligne de commande (chaîne de l'outil Prisma, PostCSS intégré à Next.js), sans exposition sur le site en ligne. Leur correction demande des mises à jour majeures (Prisma 7, Next.js 16).</li>
+  <li><b>Arbitres</b> : pas d'espace dédié ; un compte arbitre peut ouvrir le back-office, mais toutes ses actions y sont refusées.</li>
+  <li><b>Photos</b> : accessibles à toute personne disposant de leur adresse (non devinable).</li>
+  <li><b>Contenus</b> : le Championnat d'Afrique 2023 reste en brouillon tant que ses dates ne sont pas confirmées ; les coordonnées des ligues ne sont pas encore renseignées.</li>
+  <li><b>Hors plateforme</b> : la cotisation des clubs n'est pas suivie ; la fédération ne peut ni refuser une demande de licence ni lever une suspension avant son terme (non demandé).</li>
+</ul>
+<h3>9.2 Évolutions prévues</h3>
+<ul>
+  <li>Phase 5 : refonte de l'interface.</li>
+  <li>Mises à jour majeures Prisma 7 et Next.js 16.</li>
+</ul>
+</div>
+
+<!-- ============================ 10. PV ============================ -->
+<div class="section">
+<h2>10. Procès-verbal de recette</h2>
+<p>La recette consiste à exécuter les tests de la section 8, en priorité ceux marqués « À faire », et à consigner les réserves éventuelles.</p>
+<table>
+  <thead><tr><th style="width:40%">Rubrique</th><th>Constat</th></tr></thead>
+  <tbody>
+    <tr><td>Tests exécutés (ID)</td><td style="height:16mm"></td></tr>
+    <tr><td>Réserves</td><td style="height:34mm"></td></tr>
+    <tr><td>Décision</td><td>☐ Recette prononcée &nbsp;&nbsp; ☐ Recette avec réserves &nbsp;&nbsp; ☐ Recette refusée</td></tr>
+  </tbody>
+</table>
+<table>
+  <thead><tr><th style="width:50%">Pour la FRMJJ</th><th>Pour le prestataire</th></tr></thead>
+  <tbody>
+    <tr><td style="height:38mm">Nom :<br><br>Fonction :<br><br>Date et signature :</td><td>Nom :<br><br>Fonction :<br><br>Date et signature :</td></tr>
+  </tbody>
+</table>
+</div>
+
+</body>
+</html>

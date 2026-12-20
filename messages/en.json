@@ -1,0 +1,123 @@
+{
+  "common": {
+    "federationName": "Royal Moroccan Federation of Ju-Jitsu",
+    "federationShort": "FRMJJ",
+    "loading": "Loading…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "search": "Search",
+    "submit": "Submit",
+    "back": "Back",
+    "readMore": "Read more",
+    "viewAll": "View all"
+  },
+  "nav": {
+    "home": "Home",
+    "news": "News",
+    "leagues": "Leagues",
+    "athletes": "Athletes",
+    "tournaments": "Tournaments",
+    "disciplines": "Disciplines",
+    "history": "The Federation",
+    "contact": "Contact",
+    "login": "Sign in"
+  },
+  "home": {
+    "heroTitle": "The home of Moroccan Ju-Jitsu",
+    "heroSubtitle": "One united federation: regional leagues, clubs, athletes and national competitions.",
+    "latestNews": "Latest news",
+    "ourLeagues": "Our regional leagues",
+    "upcomingEvents": "Upcoming competitions",
+    "aboutTitle": "About the Federation",
+    "aboutText": "The Royal Moroccan Federation of Ju-Jitsu (FRMJJ) is the governing body of Ju-Jitsu in Morocco. It oversees the development of the sport through its regional leagues, affiliated clubs and athletes, and represents the Kingdom in continental and international competition.",
+    "disciplinesTitle": "Our disciplines",
+    "disciplinesText": "Competition under the systems recognised by the Ju-Jitsu International Federation (JJIF).",
+    "disciplinesMore": "Explore all disciplines",
+    "statClubs": "Affiliated clubs",
+    "statLeagues": "Regional leagues",
+    "statAthletes": "Licensed athletes"
+  },
+  "leagues": {
+    "title": "Regional leagues",
+    "subtitle": "Seven regional leagues across the Kingdom.",
+    "contact": "League contact",
+    "clubs": "Affiliated clubs",
+    "news": "League news"
+  },
+  "tournaments": {
+    "title": "Competitions",
+    "regional": "Regional Championship",
+    "national": "National Championship",
+    "throneCup": "Throne Cup",
+    "international": "International",
+    "register": "Register",
+    "bracket": "Bracket",
+    "divisions": "Divisions",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "noEvents": "No competitions at the moment."
+  },
+  "news": {
+    "title": "News",
+    "empty": "No news published yet.",
+    "published": "Published on"
+  },
+  "disciplines": {
+    "title": "Disciplines",
+    "intro": "The federation oversees all disciplines recognised by the Ju-Jitsu International Federation (JJIF), from combat competition to technical demonstration, across every age category.",
+    "sinceLabel": "Introduced in",
+    "ageTitle": "Age categories",
+    "ageText": "Competitions are organised by age and weight category.",
+    "affiliationsTitle": "Affiliations"
+  },
+  "about": {
+    "title": "The Federation",
+    "missionTitle": "Our mission",
+    "mission": "To promote, organise and develop the practice of Ju-Jitsu in Morocco, from beginners to high performance, upholding the values of the martial art and international standards.",
+    "historyTitle": "Background",
+    "history": "Affiliated with the Ju-Jitsu International Federation (JJIF) and the African Ju-Jitsu Union, the FRMJJ structures the sport nationally through its regional leagues and club network, and guides athletes toward African and world competition.",
+    "presidentLabel": "President",
+    "valuesTitle": "Our values",
+    "values": "Respect · Discipline · Excellence · Team spirit"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Federation headquarters",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "president": "President"
+  },
+  "athlete": {
+    "profile": "Athlete profile",
+    "belt": "Belt / Grade",
+    "club": "Club",
+    "idCard": "Digital ID card",
+    "verify": "Verify status"
+  },
+  "auth": {
+    "email": "Email address",
+    "password": "Password",
+    "signIn": "Sign in",
+    "adminPortal": "Admin portal",
+    "clubPortal": "Club portal"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "partners": "Partners & affiliations",
+    "president": "President"
+  },
+  "licenseCheck": {
+    "title": "Licence check",
+    "name": "Name",
+    "licenseNo": "Licence no.",
+    "status": "Status",
+    "season": "Season",
+    "noSeason": "No active season",
+    "qrHint": "This athlete's verification QR code.",
+    "ACTIVE": "Active",
+    "INACTIVE": "Inactive",
+    "SUSPENDED": "Suspended",
+    "invalid": "Invalid QR code, or athlete without a licence number."
+  }
+}

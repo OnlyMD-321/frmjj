@@ -1,0 +1,56 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: frmjj
+      POSTGRES_PASSWORD: frmjj
+      POSTGRES_DB: frmjj
+    ports:
+      # Host 5433 to avoid clashing with a local Postgres install on 5432.
+      - "5433:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U frmjj"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  web:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://frmjj:frmjj@db:5432/frmjj?schema=public
+      JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me-please-make-it-long-enough-64chars}
+      QR_SIGNING_SECRET: ${QR_SIGNING_SECRET:-dev-qr-secret}
+      CRON_SECRET: ${CRON_SECRET:-dev-cron-secret}
+      NEXT_PUBLIC_APP_URL: ${NEXT_PUBLIC_APP_URL:-http://localhost:3000}
+      NODE_ENV: production
+      UPLOAD_DIR: /app/storage/uploads
+    ports:
+      - "3000:3000"
+    volumes:
+      # Athlete photos and other uploads (served by /api/files/...).
+      - uploads-data:/app/storage/uploads
+
+  # Optional automation runner. Point its webhooks at web:/api/cron/*.
+  n8n:
+    image: n8nio/n8n:latest
+    restart: unless-stopped
+    profiles: ["automation"]
+    ports:
+      - "5678:5678"
+    environment:
+      N8N_HOST: localhost
+      WEBHOOK_URL: http://localhost:5678/
+    volumes:
+      - n8n-data:/home/node/.n8n
+
+volumes:
+  db-data:
+  n8n-data:
+  uploads-data:
