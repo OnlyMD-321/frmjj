@@ -1,0 +1,3751 @@
+{
+ "source": "Sportdata — JJIF Ranking, public competitor profiles, country MAR (https://setopen.sportdata.org/jjifranking/ranking_main_competitor.php)",
+ "fetchedOn": "2026-12-20",
+ "profiles": [
+  {
+   "sportdataId": "MAR000517",
+   "listName": "AARIF WAIL",
+   "cardName": "WAIL AARIF",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -69 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21777",
+   "listName": "ABANA ABDELMOULA",
+   "cardName": "ABDELMOULA ABANA",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 9,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00115",
+   "listName": "ABDELALI ACHALHI",
+   "cardName": "ACHALHI ABDELALI",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE +94 KG",
+     "rank": 9,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000313",
+   "listName": "ABDELHAMID EL HALOUI",
+   "cardName": "EL HALOUI ABDELHAMID",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000330",
+   "listName": "ABDELLAH MOGHANDEZ",
+   "cardName": "MOGHANDEZ ABDELLAH",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR69589ED67BE38",
+   "listName": "ABDELLAH EL ABDELLAOUI WALID MOUAAD",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR619D072BD1B57",
+   "listName": "ABDELMOUNAIM AMEHDI AHMED NNASSER",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR676624C2595B1",
+   "listName": "ABDESSADEK BOUTANNOURA ACHBANI IMAD",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR000317",
+   "listName": "ABDESSAMAD OUCHATER",
+   "cardName": "OUCHATER ABDESSAMAD",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21767",
+   "listName": "ABOULMAKARIM HICHAM",
+   "cardName": "HICHAM ABOULMAKARIM",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 5,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000676",
+   "listName": "ABOUNAIT MARIAM",
+   "cardName": "MARIAM ABOUNAIT",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JU-JITSU FIGHTING FEMALE -57 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR637A2E5D63FD7",
+   "listName": "ABOUTAIEB SALIM CHEDMI SAID",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "SD21752",
+   "listName": "ACHTOUK RACHID",
+   "cardName": "RACHID ACHTOUK",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 7,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR619E2BE042A79",
+   "listName": "ADAM BELLAKRIM MEHDI BOUIMGARE",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "SD21803",
+   "listName": "AILLLAM FARIS",
+   "cardName": "FARIS AILLLAM",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000472",
+   "listName": "AIT MOHAMED YAKOUB",
+   "cardName": "YAKOUB AIT MOHAMED",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -56 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00038",
+   "listName": "ALIANI AHMED",
+   "cardName": "AHMED ALIANI",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 17,
+     "wins": 1
+    },
+    {
+     "date": "2018-11-23",
+     "hostCountry": "SWE",
+     "event": "Seniors World Championships 2018",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 25,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21798",
+   "listName": "ALLAOUI CHERIFI MOHAMMED",
+   "cardName": "MOHAMMED ALLAOUI CHERIFI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 5,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21790",
+   "listName": "AMAHDI ABDEL MOUNAIM",
+   "cardName": "ABDEL MOUNAIM AMAHDI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000573",
+   "listName": "AMRI HAMZA",
+   "cardName": "HAMZA AMRI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 3,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000314",
+   "listName": "ANAS GUEMRISS",
+   "cardName": "GUEMRISS ANAS",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -85 KG",
+     "rank": 2,
+     "wins": 2
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -94 KG",
+     "rank": 5,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000674",
+   "listName": "ANBI OUSSAMA",
+   "cardName": "OUSSAMA ANBI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JU-JITSU FIGHTING MALE -94 KG",
+     "rank": 1,
+     "wins": 0
+    },
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JU-JITSU FIGHTING MALE -85 KG",
+     "rank": null,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR676624C261904",
+   "listName": "ANNOUKA NADA IDMBAREK ZINEB",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR676624C25C1FE",
+   "listName": "ANNOUKA NADA YOUSSEF ELHADI",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR000522",
+   "listName": "ARBIB YASSMINE",
+   "cardName": "YASSMINE ARBIB",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE +70 KG",
+     "rank": 1,
+     "wins": 2
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE +70 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000345",
+   "listName": "ATOUEL OMAR",
+   "cardName": "OMAR ATOUEL",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 4,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00050",
+   "listName": "AZDAD BILAL",
+   "cardName": "BILAL AZDAD",
+   "results": [
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -56 KG",
+     "rank": 13,
+     "wins": 2
+    },
+    {
+     "date": "2019-10-06",
+     "hostCountry": "GER",
+     "event": "German Open 2019",
+     "eventType": "A Class Tournament",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 3,
+     "wins": 2
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 1,
+     "wins": 3
+    },
+    {
+     "date": "2018-11-23",
+     "hostCountry": "SWE",
+     "event": "Seniors World Championships 2018",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 25,
+     "wins": 0
+    },
+    {
+     "date": "2018-10-06",
+     "hostCountry": "GER",
+     "event": "German Open 2018",
+     "eventType": "A Class Tournament",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 2,
+     "wins": 1
+    },
+    {
+     "date": "2018-04-28",
+     "hostCountry": "FRA",
+     "event": "Grand Slam Paris Open 2018",
+     "eventType": "A Class Tournament",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 7,
+     "wins": 2
+    },
+    {
+     "date": "2017-11-24",
+     "hostCountry": "COL",
+     "event": "Senior World Championship 2017",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 9,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000516",
+   "listName": "AZLHAD ISSAM",
+   "cardName": "ISSAM AZLHAD",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -85 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00198",
+   "listName": "BADER LKAHIA",
+   "cardName": "LKAHIA BADER",
+   "results": [
+    {
+     "date": "2022-10-26",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2022",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 17,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00104",
+   "listName": "BADR EL KAHIA",
+   "cardName": "EL KAHIA BADR",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 17,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000586",
+   "listName": "BAKIR HAJAR",
+   "cardName": "HAJAR BAKIR",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JU-JITSU FIGHTING FEMALE +70 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000572",
+   "listName": "BAKKALI HATIM",
+   "cardName": "HATIM BAKKALI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -77 KG",
+     "rank": 3,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00098",
+   "listName": "BALABAL FATIMA EZZAHRA",
+   "cardName": "FATIMA EZZAHRA BALABAL",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG",
+     "rank": 1,
+     "wins": 0
+    },
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG",
+     "rank": 7,
+     "wins": 0
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG",
+     "rank": 1,
+     "wins": 3
+    },
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000510",
+   "listName": "BANDEIRA DJIBRIL",
+   "cardName": "DJIBRIL BANDEIRA",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JIU-JITSU MALE -69 KG",
+     "rank": 1,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000521",
+   "listName": "BAYOUSSEF AHMED LOTFI",
+   "cardName": "AHMED LOTFI BAYOUSSEF",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE +94 KG",
+     "rank": 3,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR5D630C68204AD",
+   "listName": "BELLAKRIM ADAM IJMAA HATIM",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "SD21796",
+   "listName": "BELMOU ABDELLAH",
+   "cardName": "ABDELLAH BELMOU",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 5,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000687",
+   "listName": "BELQAIDA YOUSSEF",
+   "cardName": "YOUSSEF BELQAIDA",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000529",
+   "listName": "BEN AYAD ACHRAF",
+   "cardName": "ACHRAF BEN AYAD",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 3,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21732",
+   "listName": "BEN BRAHIM IMED",
+   "cardName": "IMED BEN BRAHIM",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 9,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD157",
+   "listName": "BENADDOU SAID",
+   "cardName": "SAID BENADDOU",
+   "results": [
+    {
+     "date": "2018-11-23",
+     "hostCountry": "SWE",
+     "event": "Seniors World Championships 2018",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 25,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00041",
+   "listName": "BENLAMKADEM FARIS DEAN",
+   "cardName": "FARIS DEAN BENLAMKADEM",
+   "results": [
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 7,
+     "wins": 5
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 1,
+     "wins": 4
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000571",
+   "listName": "BENRAHMA OUMAIMA",
+   "cardName": "OUMAIMA BENRAHMA",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG",
+     "rank": 3,
+     "wins": 0
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG",
+     "rank": 3,
+     "wins": 1
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -70 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR99997",
+   "listName": "BENRAHMA YOUSSEF",
+   "cardName": "YOUSSEF BENRAHMA",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD20922",
+   "listName": "BETACH AMINE MAROINE",
+   "cardName": "AMINE MAROINE BETACH",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000576",
+   "listName": "BEYCH ANWAR",
+   "cardName": "ANWAR BEYCH",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JIU-JITSU MALE -85 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000458",
+   "listName": "BIOUH AHLAM",
+   "cardName": "AHLAM BIOUH",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG",
+     "rank": 2,
+     "wins": 1
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -63 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000574",
+   "listName": "BOUALI HICHAM",
+   "cardName": "HICHAM BOUALI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 3,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000481",
+   "listName": "BOUFJOUA BADR",
+   "cardName": "BADR BOUFJOUA",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JIU-JITSU MALE -48 KG",
+     "rank": 1,
+     "wins": 2
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JU-JITSU FIGHTING MALE -48 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00111",
+   "listName": "BOUIMGARE MEHDI",
+   "cardName": "MEHDI BOUIMGARE",
+   "results": [
+    {
+     "date": "2022-10-26",
+     "hostCountry": "UAE",
+     "event": "U16/U18/U21 World Championships 2022",
+     "eventType": "World Championship",
+     "category": "U21 JU-JITSU FIGHTING MALE -85 KG",
+     "rank": 13,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR676624C2C934E",
+   "listName": "BOUNOUHI HAMZA EL OUAFI MOHAMED",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR000491",
+   "listName": "BOUTANNOURA ILIAS",
+   "cardName": "ILIAS BOUTANNOURA",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -94 KG",
+     "rank": 5,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00107",
+   "listName": "BOUTISSENTE KARIMA",
+   "cardName": "KARIMA BOUTISSENTE",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG",
+     "rank": 13,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21770",
+   "listName": "BOUTISSINTE KARIMA",
+   "cardName": "KARIMA BOUTISSINTE",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG",
+     "rank": 5,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR619D072BE119A",
+   "listName": "BOUTISSINTE KARIMA SALAMI SAID",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR619E2BE04F15D",
+   "listName": "CHADIA EZITOUNI OUMAIMA OUFAKIR",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "SD15814",
+   "listName": "CHADIL HAMZA",
+   "cardName": "HAMZA CHADIL",
+   "results": [
+    {
+     "date": "2018-11-23",
+     "hostCountry": "SWE",
+     "event": "Seniors World Championships 2018",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 17,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00095",
+   "listName": "CHAFIK FATH_EDDINE",
+   "cardName": "FATH_EDDINE CHAFIK",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 33,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00047",
+   "listName": "CHAFIK GHITA",
+   "cardName": "GHITA CHAFIK",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG",
+     "rank": 2,
+     "wins": 3
+    },
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG",
+     "rank": 9,
+     "wins": 0
+    },
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -63 KG",
+     "rank": 9,
+     "wins": 0
+    },
+    {
+     "date": "2019-11-15",
+     "hostCountry": "UAE",
+     "event": "U18/U21 World Championships 2019",
+     "eventType": "World Championship",
+     "category": "U21 JU-JITSU FIGHTING FEMALE -63 KG",
+     "rank": 5,
+     "wins": 0
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG",
+     "rank": 1,
+     "wins": 3
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG",
+     "rank": 3,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000495",
+   "listName": "CHAKIR AYA",
+   "cardName": "AYA CHAKIR",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE +70 KG",
+     "rank": 4,
+     "wins": 1
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE +70 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00039",
+   "listName": "CHARIFI HIND",
+   "cardName": "HIND CHARIFI",
+   "results": [
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -63 KG",
+     "rank": 13,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000673",
+   "listName": "CHERKAOUI DEKKAKI ISMAIL",
+   "cardName": "ISMAIL CHERKAOUI DEKKAKI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000679",
+   "listName": "CHETTABI AIDA",
+   "cardName": "AIDA CHETTABI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -63 KG",
+     "rank": 5,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000519",
+   "listName": "CHOUKI KHAWLA",
+   "cardName": "KHAWLA CHOUKI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -57 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000684",
+   "listName": "DAKIR ABDELKHALEK",
+   "cardName": "ABDELKHALEK DAKIR",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 2,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000477",
+   "listName": "DAROUICH ISAAC",
+   "cardName": "ISAAC DAROUICH",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JIU-JITSU MALE -62 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000595",
+   "listName": "DARRAZ AYMANE",
+   "cardName": "AYMANE DARRAZ",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000677",
+   "listName": "EL AFFANE ALBARAE",
+   "cardName": "ALBARAE EL AFFANE",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000530",
+   "listName": "EL AFIA SOHAIB",
+   "cardName": "SOHAIB EL AFIA",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 1,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00114",
+   "listName": "EL AMRANI ABDESSALAM",
+   "cardName": "ABDESSALAM EL AMRANI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -94 KG",
+     "rank": 5,
+     "wins": 0
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -94 KG",
+     "rank": 3,
+     "wins": 1
+    },
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -94 KG",
+     "rank": 13,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR637A2E5D60AA8",
+   "listName": "EL AMRANI ABDESSALAM NNASSER AHMED",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR000457",
+   "listName": "EL ANSARI HANAA",
+   "cardName": "HANAA EL ANSARI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -57 KG",
+     "rank": 2,
+     "wins": 0
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -57 KG",
+     "rank": 3,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000683",
+   "listName": "EL BAAKILI OMAR",
+   "cardName": "OMAR EL BAAKILI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JIU-JITSU MALE -77 KG",
+     "rank": 3,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR676624C2CBDCA",
+   "listName": "EL BOUBKIRI AMER MOSAMEH MOHAMMED",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR00205",
+   "listName": "EL BOUZAIDI CHEIKH SALIM",
+   "cardName": "SALIM EL BOUZAIDI CHEIKH",
+   "results": [
+    {
+     "date": "2022-10-26",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2022",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 13,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00051",
+   "listName": "EL BOUZAIDI CHEKHI SALIM",
+   "cardName": "SALIM EL BOUZAIDI CHEKHI",
+   "results": [
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 9,
+     "wins": 3
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 2,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21797",
+   "listName": "EL FATIH YOUSSEF",
+   "cardName": "YOUSSEF EL FATIH",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 9,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000350",
+   "listName": "EL FATIMI YOUSSEF",
+   "cardName": "YOUSSEF EL FATIMI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -56 KG",
+     "rank": 2,
+     "wins": 1
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -56 KG",
+     "rank": 2,
+     "wins": 1
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000469",
+   "listName": "EL GHAMRAOUI HAITAM",
+   "cardName": "HAITAM EL GHAMRAOUI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -69 KG",
+     "rank": 5,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00035",
+   "listName": "EL HAJJAJY ANISS",
+   "cardName": "ANISS EL HAJJAJY",
+   "results": [
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 17,
+     "wins": 1
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 3,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00036",
+   "listName": "EL HAJJAJY MAROUANE",
+   "cardName": "MAROUANE EL HAJJAJY",
+   "results": [
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 17,
+     "wins": 0
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 3,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD12420",
+   "listName": "EL HAZIME ACHRAF",
+   "cardName": "ACHRAF EL HAZIME",
+   "results": [
+    {
+     "date": "2018-11-23",
+     "hostCountry": "SWE",
+     "event": "Seniors World Championships 2018",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 13,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00096",
+   "listName": "EL JOUAHRI YOUNESS",
+   "cardName": "YOUNESS EL JOUAHRI",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 17,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "123456",
+   "listName": "EL KADIRI HANANE",
+   "cardName": "HANANE EL KADIRI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -57 KG",
+     "rank": 1,
+     "wins": 4
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000482",
+   "listName": "EL KALKHA YASSINE",
+   "cardName": "YASSINE EL KALKHA",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000459",
+   "listName": "EL MAJDAOUI MERIEM",
+   "cardName": "MERIEM EL MAJDAOUI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG",
+     "rank": 3,
+     "wins": 0
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -70 KG",
+     "rank": 1,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21749",
+   "listName": "EL MALIJI ZAKARIA",
+   "cardName": "ZAKARIA EL MALIJI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -56 KG",
+     "rank": 5,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21789",
+   "listName": "EL MCADEM OMAR",
+   "cardName": "OMAR EL MCADEM",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 2,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000316",
+   "listName": "EL MEHDI DOUNIA",
+   "cardName": "DOUNIA EL MEHDI",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 2,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000512",
+   "listName": "EL OMARY KHALIL",
+   "cardName": "KHALIL EL OMARY",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JIU-JITSU MALE -85 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000490",
+   "listName": "EL OUAFI MOHAMED",
+   "cardName": "MOHAMED EL OUAFI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 5,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000570",
+   "listName": "ELALAMI IDRISSI MAROUA",
+   "cardName": "MAROUA ELALAMI IDRISSI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -52 KG",
+     "rank": 1,
+     "wins": 2
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -52 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21794",
+   "listName": "ELAMRANI ABDESALAM",
+   "cardName": "ABDESALAM ELAMRANI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 9,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21772",
+   "listName": "ELASADY ACHRAF",
+   "cardName": "ACHRAF ELASADY",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 2,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000471",
+   "listName": "ELBAZ JAMAL",
+   "cardName": "JAMAL ELBAZ",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -94 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000461",
+   "listName": "ELHADI SAAD",
+   "cardName": "SAAD ELHADI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR-98",
+   "listName": "ELIBRAHIMI SABRINA",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR000515",
+   "listName": "ELMLIH AFAF",
+   "cardName": "AFAF ELMLIH",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE +70 KG",
+     "rank": 3,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21779",
+   "listName": "ENNAJMI YOUSSEF",
+   "cardName": "YOUSSEF ENNAJMI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 5,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000322",
+   "listName": "EZZAHI ZINEB",
+   "cardName": "ZINEB EZZAHI",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE +70 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000672",
+   "listName": "FALH BILAL",
+   "cardName": "BILAL FALH",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21792",
+   "listName": "FARAHAT MOUSSA",
+   "cardName": "MOUSSA FARAHAT",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 7,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00103",
+   "listName": "FARIS AILAM",
+   "cardName": "AILAM FARIS",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 17,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21795",
+   "listName": "GUENINE YOUNESS",
+   "cardName": "YOUNESS GUENINE",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000688",
+   "listName": "HADDADI ABDELRAHMAN",
+   "cardName": "ABDELRAHMAN HADDADI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JIU-JITSU MALE -85 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00092",
+   "listName": "HAKINE TAOUFIK",
+   "cardName": "TAOUFIK HAKINE",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 17,
+     "wins": 0
+    },
+    {
+     "date": "2018-11-23",
+     "hostCountry": "SWE",
+     "event": "Seniors World Championships 2018",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 17,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000333",
+   "listName": "HAMARAS SAMIRA",
+   "cardName": "SAMIRA HAMARAS",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -52 KG",
+     "rank": 3,
+     "wins": 0
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -52 KG",
+     "rank": 2,
+     "wins": 0
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -52 KG",
+     "rank": 2,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000320",
+   "listName": "HAMZA EL GARWAOUI",
+   "cardName": "EL GARWAOUI HAMZA",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 1,
+     "wins": 3
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 2,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000346",
+   "listName": "HAMZA ELFARIS",
+   "cardName": "ELFARIS HAMZA",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 3,
+     "wins": 0
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 1,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00037",
+   "listName": "HAMZAOUI REDA",
+   "cardName": "REDA HAMZAOUI",
+   "results": [
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 5,
+     "wins": 5
+    },
+    {
+     "date": "2017-11-24",
+     "hostCountry": "COL",
+     "event": "Senior World Championship 2017",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 3,
+     "wins": 0
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 1,
+     "wins": 4
+    },
+    {
+     "date": "2018-11-23",
+     "hostCountry": "SWE",
+     "event": "Seniors World Championships 2018",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 9,
+     "wins": 3
+    },
+    {
+     "date": "2018-10-06",
+     "hostCountry": "GER",
+     "event": "German Open 2018",
+     "eventType": "A Class Tournament",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 1,
+     "wins": 4
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000597",
+   "listName": "HARRAK ADAM",
+   "cardName": "ADAM HARRAK",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JU-JITSU FIGHTING MALE -85 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21793",
+   "listName": "HASSOUN ISSAM",
+   "cardName": "ISSAM HASSOUN",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 5,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21768",
+   "listName": "HIMMI ILHAM",
+   "cardName": "ILHAM HIMMI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -57 KG",
+     "rank": 5,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00094",
+   "listName": "HIMMI MOURAD",
+   "cardName": "MOURAD HIMMI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 1,
+     "wins": 3
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 2,
+     "wins": 3
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 2,
+     "wins": 2
+    },
+    {
+     "date": "2022-10-26",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2022",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 17,
+     "wins": 0
+    },
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 13,
+     "wins": 2
+    },
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -77 KG",
+     "rank": 1,
+     "wins": 4
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -77 KG",
+     "rank": 1,
+     "wins": 2
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00044",
+   "listName": "HLALA MOUNSEF",
+   "cardName": "MOUNSEF HLALA",
+   "results": [
+    {
+     "date": "2022-10-26",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2022",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 9,
+     "wins": 2
+    },
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 17,
+     "wins": 1
+    },
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": null,
+     "wins": 0
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 7,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00001",
+   "listName": "HOUMINE SEIFEDDINE",
+   "cardName": "SEIFEDDINE HOUMINE",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 1,
+     "wins": 5
+    },
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 1,
+     "wins": 4
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 1,
+     "wins": 4
+    },
+    {
+     "date": "2018-11-23",
+     "hostCountry": "SWE",
+     "event": "Seniors World Championships 2018",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 2,
+     "wins": 4
+    },
+    {
+     "date": "2018-10-06",
+     "hostCountry": "GER",
+     "event": "German Open 2018",
+     "eventType": "A Class Tournament",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 1,
+     "wins": 2
+    },
+    {
+     "date": "2018-09-21",
+     "hostCountry": "GRE",
+     "event": "Balkan Open 2018",
+     "eventType": "A Class Tournament",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 1,
+     "wins": 3
+    },
+    {
+     "date": "2017-11-24",
+     "hostCountry": "COL",
+     "event": "Senior World Championship 2017",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 1,
+     "wins": 0
+    },
+    {
+     "date": "2017-07-28",
+     "hostCountry": "POL",
+     "event": "World Games 2017",
+     "eventType": "World Games / Combat Games",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 1,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00085",
+   "listName": "IDBIHI ABDELHAKIM",
+   "cardName": "ABDELHAKIM IDBIHI",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 17,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21773",
+   "listName": "IJMAA HATIM",
+   "cardName": "HATIM IJMAA",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 2,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000351",
+   "listName": "ILHAM HIMI",
+   "cardName": "HIMI ILHAM",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -52 KG",
+     "rank": 5,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000354",
+   "listName": "ILYAS AASLI",
+   "cardName": "AASLI ILYAS",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 2,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000319",
+   "listName": "ILYAS KHATIBI",
+   "cardName": "KHATIBI ILYAS",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 1,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000312",
+   "listName": "ISMAEL EL RHAZOUI",
+   "cardName": "EL RHAZOUI ISMAEL",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000318",
+   "listName": "ISSMAIL LAZMANI",
+   "cardName": "LAZMANI ISSMAIL",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -69 KG",
+     "rank": 2,
+     "wins": 3
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -69 KG",
+     "rank": 1,
+     "wins": 4
+    },
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 3,
+     "wins": 2
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 2,
+     "wins": 2
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 5,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00043",
+   "listName": "ISTIBCHAR MOHAMMED",
+   "cardName": "MOHAMMED ISTIBCHAR",
+   "results": [
+    {
+     "date": "2022-10-26",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2022",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 13,
+     "wins": 2
+    },
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 25,
+     "wins": 0
+    },
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 13,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000324",
+   "listName": "ITOUNI SARA",
+   "cardName": "SARA ITOUNI",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE +70 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00093",
+   "listName": "JABBAR MOHAMMED",
+   "cardName": "MOHAMMED JABBAR",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -85 KG",
+     "rank": 17,
+     "wins": 0
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -85 KG",
+     "rank": 5,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00201",
+   "listName": "JABBARI MONCEF",
+   "cardName": "MONCEF JABBARI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 3,
+     "wins": 1
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 1,
+     "wins": 2
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 2,
+     "wins": 2
+    },
+    {
+     "date": "2022-10-26",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2022",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 9,
+     "wins": 0
+    },
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU NO-GI MALE +94 KG",
+     "rank": 1,
+     "wins": 4
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000675",
+   "listName": "KABDANI FAWZAN",
+   "cardName": "FAWZAN KABDANI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JIU-JITSU MALE -62 KG",
+     "rank": 3,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000323",
+   "listName": "KANINE KHADIJA",
+   "cardName": "KHADIJA KANINE",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG",
+     "rank": 2,
+     "wins": 0
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG",
+     "rank": 2,
+     "wins": 1
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -57 KG",
+     "rank": 1,
+     "wins": 0
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -48 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21036",
+   "listName": "KARBAL JAOUAD",
+   "cardName": "JAOUAD KARBAL",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 2,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000462",
+   "listName": "KARMOUNE MOHAMED",
+   "cardName": "MOHAMED KARMOUNE",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -56 KG",
+     "rank": 3,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000357",
+   "listName": "KHALID BAKIR",
+   "cardName": "BAKIR KHALID",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -62 KG",
+     "rank": 1,
+     "wins": 0
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000524",
+   "listName": "KHALIL SAMYA",
+   "cardName": "SAMYA KHALIL",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JU-JITSU FIGHTING FEMALE +70 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR1526767029448",
+   "listName": "KHAYAT MEHDI",
+   "cardName": "MEHDI KHAYAT",
+   "results": [
+    {
+     "date": "2017-11-24",
+     "hostCountry": "COL",
+     "event": "Senior World Championship 2017",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21814",
+   "listName": "LAAOUAOUCHI MOHAMMED",
+   "cardName": "MOHAMMED LAAOUAOUCHI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -56 KG",
+     "rank": 5,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00088",
+   "listName": "LABRASSI MOHAMMED",
+   "cardName": "MOHAMMED LABRASSI",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 4,
+     "wins": 1
+    },
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "U16/U18/U21 World Championships 2021",
+     "eventType": "World Championship",
+     "category": "U21 JIU-JITSU MALE -69 KG",
+     "rank": 13,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000584",
+   "listName": "LABTAH YOUSSEF",
+   "cardName": "YOUSSEF LABTAH",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JU-JITSU FIGHTING MALE +94 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21799",
+   "listName": "LAGSSIR ZAKARIA",
+   "cardName": "ZAKARIA LAGSSIR",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -56 KG",
+     "rank": 3,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000504",
+   "listName": "LAHBAB ABDELLAH",
+   "cardName": "ABDELLAH LAHBAB",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JIU-JITSU MALE -48 KG",
+     "rank": 2,
+     "wins": 0
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JU-JITSU FIGHTING MALE -48 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000499",
+   "listName": "LAHBAB ROKAYA",
+   "cardName": "ROKAYA LAHBAB",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JIU-JITSU FEMALE -57 KG",
+     "rank": 2,
+     "wins": 0
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JU-JITSU FIGHTING FEMALE -57 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000344",
+   "listName": "LAHBI OUMYMA",
+   "cardName": "OUMYMA LAHBI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -70 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000358",
+   "listName": "LAHCEN BOUSKIF",
+   "cardName": "BOUSKIF LAHCEN",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 2,
+     "wins": 0
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 3,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000468",
+   "listName": "LAKSSOUR MOAD",
+   "cardName": "MOAD LAKSSOUR",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -56 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21787",
+   "listName": "LATIF GHIZLANE",
+   "cardName": "GHIZLANE LATIF",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -57 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21801",
+   "listName": "MAKHOUKH FARAH",
+   "cardName": "FARAH MAKHOUKH",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -57 KG",
+     "rank": 4,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21766",
+   "listName": "MERBOUHI OMAR",
+   "cardName": "OMAR MERBOUHI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -94 KG",
+     "rank": 5,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000583",
+   "listName": "MERKIZ MOHAMED",
+   "cardName": "MOHAMED MERKIZ",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000364",
+   "listName": "MERYEM BENZEKRI",
+   "cardName": "BENZEKRI MERYEM",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -63 KG",
+     "rank": 2,
+     "wins": 1
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG",
+     "rank": 3,
+     "wins": 0
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -70 KG",
+     "rank": 1,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000356",
+   "listName": "MOHAMED EL OUAFI",
+   "cardName": "EL OUAFI MOHAMED",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00040",
+   "listName": "MOJAHED NAIM",
+   "cardName": "NAIM MOJAHED",
+   "results": [
+    {
+     "date": "2019-11-19",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2019",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 9,
+     "wins": 3
+    },
+    {
+     "date": "2019-04-28",
+     "hostCountry": "FRA",
+     "event": "Grand Slam Paris Open 2019",
+     "eventType": "A Class Tournament",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 3,
+     "wins": 3
+    },
+    {
+     "date": "2019-11-15",
+     "hostCountry": "UAE",
+     "event": "U18/U21 World Championships 2019",
+     "eventType": "World Championship",
+     "category": "U21 JIU-JITSU MALE -77 KG",
+     "rank": 2,
+     "wins": 4
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 1,
+     "wins": 4
+    },
+    {
+     "date": "2018-11-23",
+     "hostCountry": "SWE",
+     "event": "Seniors World Championships 2018",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 9,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000306",
+   "listName": "MOUHSSIN ZENGHER",
+   "cardName": "ZENGHER MOUHSSIN",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 3,
+     "wins": 2
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR69589ED67E8B8",
+   "listName": "MOUHSSIN ZENGHER YOUSSEF ELHADI",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "SD21748",
+   "listName": "MOUNIR RACHID",
+   "cardName": "RACHID MOUNIR",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE +94 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00100",
+   "listName": "MOURAD_ RIZKI",
+   "cardName": "RIZKI MOURAD_",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 33,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21771",
+   "listName": "MSAKSI NAJIB",
+   "cardName": "NAJIB MSAKSI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 2,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21762",
+   "listName": "NADIF YASSINE",
+   "cardName": "YASSINE NADIF",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -77 KG",
+     "rank": 7,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00113",
+   "listName": "NAJBAH ANAS",
+   "cardName": "ANAS NAJBAH",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE +94 KG",
+     "rank": 3,
+     "wins": 2
+    },
+    {
+     "date": "2022-10-26",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2022",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE +94 KG",
+     "rank": 5,
+     "wins": 2
+    },
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "U16/U18/U21 World Championships 2021",
+     "eventType": "World Championship",
+     "category": "U21 JU-JITSU FIGHTING MALE +94 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21807",
+   "listName": "NAJBAH ANAS",
+   "cardName": "ANAS NAJBAH",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE +94 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00102",
+   "listName": "NASRAALLAH BEL_MAHJOUB",
+   "cardName": "BEL_MAHJOUB NASRAALLAH",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 33,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21791",
+   "listName": "NNASSER AHMED",
+   "cardName": "AHMED NNASSER",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -62 KG",
+     "rank": 7,
+     "wins": 0
+    },
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -62 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000348",
+   "listName": "OMAR EL MAMOUN",
+   "cardName": "EL MAMOUN OMAR",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 2,
+     "wins": 3
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000347",
+   "listName": "OMAR EL MKADEM",
+   "cardName": "EL MKADEM OMAR",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -85 KG",
+     "rank": 4,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21802",
+   "listName": "OUADID HIND",
+   "cardName": "HIND OUADID",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE +70 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21774",
+   "listName": "OUARANI KHADIJA",
+   "cardName": "KHADIJA OUARANI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG",
+     "rank": 2,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000315",
+   "listName": "OUASMI OUSSAMA",
+   "cardName": "OUSSAMA OUASMI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -85 KG",
+     "rank": 1,
+     "wins": 3
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -85 KG",
+     "rank": 2,
+     "wins": 2
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -85 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21805",
+   "listName": "OUDGHOUGH RHASSAN",
+   "cardName": "RHASSAN OUDGHOUGH",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -85 KG",
+     "rank": 7,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21751",
+   "listName": "OUKSIR LAMIAA",
+   "cardName": "LAMIAA OUKSIR",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -48 KG",
+     "rank": 1,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00116",
+   "listName": "OURANI KHADIJA",
+   "cardName": "KHADIJA OURANI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE +70 KG",
+     "rank": 1,
+     "wins": 2
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE +70 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000518",
+   "listName": "RABEH NOUR EL HOUDA",
+   "cardName": "NOUR EL HOUDA RABEH",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JIU-JITSU FEMALE -63 KG",
+     "rank": 2,
+     "wins": 2
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -63 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR00084",
+   "listName": "RACHDY SOUFIANE",
+   "cardName": "SOUFIANE RACHDY",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -69 KG",
+     "rank": 25,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000359",
+   "listName": "RANIA BENMAD",
+   "cardName": "BENMAD RANIA",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -63 KG",
+     "rank": 3,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000520",
+   "listName": "RZAYK KAWTAR",
+   "cardName": "KAWTAR RZAYK",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF FEMALE -57 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000331",
+   "listName": "SAAD CHKLITI",
+   "cardName": "CHKLITI SAAD",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 2,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000509",
+   "listName": "SAADI ILYASS",
+   "cardName": "ILYASS SAADI",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JIU-JITSU MALE -62 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000334",
+   "listName": "SAID GHOUDOUOU",
+   "cardName": "GHOUDOUOU SAID",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE -94 KG",
+     "rank": 3,
+     "wins": 0
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE +94 KG",
+     "rank": 4,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR619D072BCD2A0",
+   "listName": "SAID CHEDMI SALIM ABOUTAIEB",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR00106",
+   "listName": "SALAMI SAID",
+   "cardName": "SAID SALAMI",
+   "results": [
+    {
+     "date": "2021-11-03",
+     "hostCountry": "UAE",
+     "event": "Adults World Championships 2021",
+     "eventType": "World Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 13,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD15689",
+   "listName": "SALMI YUSEF",
+   "cardName": "YUSEF SALMI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 9,
+     "wins": 0
+    },
+    {
+     "date": "2018-11-23",
+     "hostCountry": "SWE",
+     "event": "Seniors World Championships 2018",
+     "eventType": "World Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 25,
+     "wins": 0
+    },
+    {
+     "date": "2018-10-06",
+     "hostCountry": "GER",
+     "event": "German Open 2018",
+     "eventType": "A Class Tournament",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 1,
+     "wins": 4
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21775",
+   "listName": "TABOUCHTAT SOUMIA",
+   "cardName": "SOUMIA TABOUCHTAT",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -52 KG",
+     "rank": 4,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000680",
+   "listName": "TAIBI ADAM",
+   "cardName": "ADAM TAIBI",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JU-JITSU FIGHTING MALE -69 KG",
+     "rank": 1,
+     "wins": 1
+    },
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U21 JIU-JITSU MALE -69 KG",
+     "rank": 1,
+     "wins": 4
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000596",
+   "listName": "TAJJIOU RIHAME",
+   "cardName": "RIHAME TAJJIOU",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "U18 JIU-JITSU FEMALE -57 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000494",
+   "listName": "TAYF ADIL",
+   "cardName": "ADIL TAYF",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU CONTACT HIF MALE +94 KG",
+     "rank": 2,
+     "wins": 1
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD21806",
+   "listName": "TIGHAZOUI ABDELALI",
+   "cardName": "ABDELALI TIGHAZOUI",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 5,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000332",
+   "listName": "YOUSRA SABRI",
+   "cardName": "SABRI YOUSRA",
+   "results": [
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING FEMALE -63 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000305",
+   "listName": "YOUSSEF ELHADI",
+   "cardName": "ELHADI YOUSSEF",
+   "results": [
+    {
+     "date": "2025-12-17",
+     "hostCountry": "TUN",
+     "event": "2025 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 3,
+     "wins": 0
+    },
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE -56 KG",
+     "rank": 1,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR000349",
+   "listName": "YOUSSEF LAHLALI",
+   "cardName": "LAHLALI YOUSSEF",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 1,
+     "wins": 3
+    },
+    {
+     "date": "2023-11-17",
+     "hostCountry": "MAR",
+     "event": "Adults African Championship 2023",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU MALE -77 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  },
+  {
+   "sportdataId": "MAR658104592EA18",
+   "listName": "YOUSSEF ELHADI MOUHSSIN ZENGHER",
+   "cardName": null,
+   "results": []
+  },
+  {
+   "sportdataId": "MAR000569",
+   "listName": "ZIANE WISSAL",
+   "cardName": "WISSAL ZIANE",
+   "results": [
+    {
+     "date": "2024-12-14",
+     "hostCountry": "MAR",
+     "event": "2024 Adults African Championship",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JIU-JITSU FEMALE -63 KG",
+     "rank": 3,
+     "wins": 0
+    }
+   ]
+  },
+  {
+   "sportdataId": "SD12669",
+   "listName": "ZOUHAIR CHAFIK",
+   "cardName": "CHAFIK ZOUHAIR",
+   "results": [
+    {
+     "date": "2019-04-04",
+     "hostCountry": "MAR",
+     "event": "AFRICAN CHAMPIONSHIP",
+     "eventType": "Continental Championship",
+     "category": "ADULTS JU-JITSU FIGHTING MALE +94 KG",
+     "rank": 3,
+     "wins": 2
+    }
+   ]
+  }
+ ]
+}

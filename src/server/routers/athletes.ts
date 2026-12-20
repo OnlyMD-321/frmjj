@@ -100,17 +100,20 @@ export const athletesRouter = router({
         phone: z.string().optional(),
         email: z.string().email().optional(),
         weight: z.number().positive().optional(),
+        /** Added from the Sportdata register: links that entry to the new athlete. */
+        sportdataProfileId: z.string().optional(),
       }),
     )
     .mutation(async ({ ctx, input }) => {
       if (!canAccessClub(ctx.user, input.clubId)) {
         throw new TRPCError({ code: "FORBIDDEN", message: "Cannot add athletes to this club" });
       }
+      const { sportdataProfileId, ...fields } = input;
       return ctx.prisma.$transaction(async (tx) => {
         const seasonId = await seasonForNewAthletes(tx, ctx.user, input.clubId);
-        return tx.athlete.create({
+        const athlete = await tx.athlete.create({
           data: {
-            ...input,
+            ...fields,
             affiliations: { create: { clubId: input.clubId } }, // open current affiliation
             // New athletes are INACTIVE until the federation approves this
             // season's licence, which is requested on creation.
@@ -121,6 +124,20 @@ export const athletesRouter = router({
             }),
           },
         });
+        if (sportdataProfileId) {
+          // Claim the register entry only if no club has it yet (atomic).
+          const claimed = await tx.sportdataProfile.updateMany({
+            where: { id: sportdataProfileId, athleteId: null },
+            data: { athleteId: athlete.id },
+          });
+          if (claimed.count === 0) {
+            throw new TRPCError({
+              code: "CONFLICT",
+              message: "This Sportdata athlete has already been added to a club. Search again to request a transfer.",
+            });
+          }
+        }
+        return athlete;
       });
     }),
 

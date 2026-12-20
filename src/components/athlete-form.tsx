@@ -24,11 +24,16 @@ export function AthleteForm({
   onCreated,
   onCancel,
   checkTransfers = false,
+  sportdataProfileId,
+  initial,
 }: {
   clubId: string;
   onCreated: () => void;
   onCancel?: () => void;
   checkTransfers?: boolean;
+  /** Adding an athlete found in the Sportdata register: links the entry. */
+  sportdataProfileId?: string;
+  initial?: { firstName?: string; lastName?: string; gender?: "MALE" | "FEMALE" };
 }) {
   const utils = trpc.useUtils();
   const [matches, setMatches] = useState<NameMatch[] | null>(null);
@@ -42,12 +47,12 @@ export function AthleteForm({
     onError: (e) => toast.error(e.message),
   });
   const [form, setForm] = useState({
-    firstName: "",
-    lastName: "",
+    firstName: initial?.firstName ?? "",
+    lastName: initial?.lastName ?? "",
     firstNameAr: "",
     lastNameAr: "",
     dateOfBirth: "",
-    gender: "MALE" as "MALE" | "FEMALE",
+    gender: (initial?.gender ?? "MALE") as "MALE" | "FEMALE",
     gradingSystem: "TRADITIONAL" as GradingSystem,
     currentBelt: "WHITE" as Belt,
     nationalId: "",
@@ -78,6 +83,7 @@ export function AthleteForm({
           currentBelt: form.currentBelt,
           nationalId: form.nationalId || undefined,
           weight: form.weight ? Number(form.weight) : undefined,
+          sportdataProfileId,
         });
   }
 

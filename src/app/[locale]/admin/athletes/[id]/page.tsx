@@ -29,6 +29,7 @@ import { CoverageBadge } from "@/components/coverage";
 import { AthleteStatusBadge } from "@/components/status-badges";
 import { PhotoUploader } from "@/components/photo-uploader";
 import { LicenceQrButton } from "@/components/licence-qr";
+import { AthleteSportdataResults } from "@/components/sportdata-results";
 
 const KIND_ICON: Record<string, LucideIcon> = {
   affiliation: Users,
@@ -258,6 +259,8 @@ export default function AthleteTimelinePage() {
           )}
         </div>
       </div>
+
+      <AthleteSportdataResults athleteId={id} />
 
       {/* Timeline */}
       <div>

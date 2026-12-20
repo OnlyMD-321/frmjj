@@ -31,6 +31,7 @@ export const clubRouter = router({
           include: {
             licenses: { where: { seasonId }, select: { status: true } },
             suspensions: { where: activeSuspensionWhere(), select: { startDate: true, endDate: true } },
+            sportdataProfile: { select: { id: true } },
           },
         },
       },
@@ -60,6 +61,7 @@ export const clubRouter = router({
         status: athleteStatusOf(a.licenses[0], a.suspensions),
         licenseRequested: a.licenses[0]?.status === "REQUESTED",
         hasSeasonLicense: !!a.licenses[0],
+        fromSportdata: !!a.sportdataProfile,
       })),
       transfers: transfers.map((t) => ({
         id: t.id,

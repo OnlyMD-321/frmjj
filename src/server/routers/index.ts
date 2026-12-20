@@ -14,6 +14,7 @@ import { orgRouter } from "./org";
 import { affiliationRouter } from "./affiliation";
 import { clubRouter } from "./club";
 import { leagueRouter } from "./league";
+import { sportdataRouter } from "./sportdata";
 
 /** Root tRPC router — one sub-router per domain module. */
 export const appRouter = router({
@@ -32,6 +33,7 @@ export const appRouter = router({
   affiliation: affiliationRouter,
   club: clubRouter,
   league: leagueRouter,
+  sportdata: sportdataRouter,
 });
 
 export type AppRouter = typeof appRouter;

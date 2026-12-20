@@ -22,7 +22,9 @@
     "cron:insurance-alerts": "tsx scripts/cron/insurance-expiry-alerts.ts",
     "admin:create": "tsx scripts/create-admin.ts",
     "photos:to-blob": "tsx scripts/migrate-photos-to-blob.ts",
-    "accounts:test": "tsx scripts/create-test-accounts.ts"
+    "accounts:test": "tsx scripts/create-test-accounts.ts",
+    "sportdata:fetch": "tsx scripts/fetch-sportdata.ts",
+    "sportdata:import": "tsx scripts/import-sportdata.ts"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts --demo"
