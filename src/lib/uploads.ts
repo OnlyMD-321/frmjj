@@ -1,21 +1,27 @@
 import { mkdir, readFile, writeFile } from "fs/promises";
 import path from "path";
-import { put } from "@vercel/blob";
+import { get, put } from "@vercel/blob";
 
 /**
- * Storage for user uploads (athlete photos).
+ * Storage for user uploads (athlete photos). Photos are PRIVATE: they are
+ * never served straight from storage, only through /api/files/[...path],
+ * which checks that the signed-in user may see that athlete.
  *
  * - On Vercel (a Blob store is connected: BLOB_READ_WRITE_TOKEN or
- *   BLOB_STORE_ID is set) files go to Vercel Blob — Vercel's own disk is
- *   temporary, so a server folder would lose them.
- * - Otherwise (local development, Docker) they go to a server folder OUTSIDE
- *   /public — Next.js only serves /public files that existed at build time —
- *   under UPLOAD_DIR (default <project>/storage/uploads) and are served by
- *   /api/files/[...path].
+ *   BLOB_STORE_ID is set) files go to a PRIVATE Vercel Blob store — Vercel's
+ *   own disk is temporary. Stored as photoUrl "/api/files/b/<blob pathname>".
+ * - Otherwise (local development, Docker) they go to a server folder outside
+ *   /public, under UPLOAD_DIR (default <project>/storage/uploads). Stored as
+ *   photoUrl "/api/files/<folder>/<file>".
  */
 export function blobStorageEnabled(): boolean {
   return !!(process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID);
 }
+
+/** URL prefix served by src/app/api/files/[...path]/route.ts. */
+export const FILES_URL_PREFIX = "/api/files";
+/** First path segment marking a photo kept in the private Blob store. */
+const BLOB_SEGMENT = "b";
 
 export type ImageExt = "jpg" | "png" | "webp";
 
@@ -36,11 +42,11 @@ export function detectImageType(buf: Buffer): ImageExt | null {
 export async function saveAthletePhoto(athleteId: string, buf: Buffer, ext: ImageExt): Promise<string> {
   if (blobStorageEnabled()) {
     const blob = await put(`athletes/${athleteId}.${ext}`, buf, {
-      access: "public",
-      addRandomSuffix: true, // unguessable, never-overwritten URL per upload
+      access: "private",
+      addRandomSuffix: true, // never overwritten: one object per upload
       contentType: CONTENT_TYPE[ext],
     });
-    return blob.url;
+    return `${FILES_URL_PREFIX}/${BLOB_SEGMENT}/${blob.pathname}`;
   }
   const dir = path.join(uploadRoot(), "athletes");
   await mkdir(dir, { recursive: true });
@@ -49,48 +55,54 @@ export async function saveAthletePhoto(athleteId: string, buf: Buffer, ext: Imag
   return `${FILES_URL_PREFIX}/athletes/${filename}`;
 }
 
-/** True for an https URL in a Vercel Blob public store. */
-export function isBlobUrl(url: string): boolean {
-  try {
-    const u = new URL(url);
-    return u.protocol === "https:" && u.hostname.endsWith(".public.blob.vercel-storage.com");
-  } catch {
-    return false;
-  }
+const SAFE_SEGMENT = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
+const safeSegments = (segments: string[]) =>
+  segments.length > 0 && segments.every((s) => SAFE_SEGMENT.test(s) && !s.includes(".."));
+
+/** Path segments of a stored photo URL ("/api/files/…"), or null if unsafe. */
+function segmentsOf(url: string): string[] | null {
+  if (!url.startsWith(`${FILES_URL_PREFIX}/`)) return null;
+  const segments = url.slice(FILES_URL_PREFIX.length + 1).split("/");
+  return safeSegments(segments) ? segments : null;
 }
 
 /**
- * Read a stored photo (for embedding in the ID-card PDF) as a data URL. Only
- * our own storage is read — Blob URLs or /api/files paths — never arbitrary
- * URLs (no server-side requests to addresses an attacker could choose).
+ * Read a stored photo — private Blob or server folder — given its photoUrl.
+ * Only our own storage is read, never an arbitrary address. The caller is
+ * responsible for checking that the user may see it.
  */
-export async function storedPhotoDataUrl(photoUrl: string | null): Promise<string | null> {
-  if (!photoUrl) return null;
+export async function readStoredPhoto(photoUrl: string): Promise<{ buf: Buffer; contentType: string } | null> {
+  const segments = segmentsOf(photoUrl);
+  if (!segments) return null;
   try {
-    if (isBlobUrl(photoUrl)) {
-      const res = await fetch(photoUrl, { signal: AbortSignal.timeout(8000) });
-      if (!res.ok) return null;
-      const buf = Buffer.from(await res.arrayBuffer());
-      const ext = detectImageType(buf);
-      return ext ? `data:${CONTENT_TYPE[ext]};base64,${buf.toString("base64")}` : null;
+    let buf: Buffer;
+    if (segments[0] === BLOB_SEGMENT) {
+      if (segments.length < 2) return null;
+      const res = await get(segments.slice(1).join("/"), { access: "private" });
+      if (!res || res.statusCode !== 200) return null;
+      buf = Buffer.from(await new Response(res.stream).arrayBuffer());
+    } else {
+      const file = resolveUploadPath(segments);
+      if (!file) return null;
+      buf = await readFile(file);
     }
-    const file = filePathForUrl(photoUrl);
-    const mime = file ? MIME_BY_EXT[path.extname(file).toLowerCase()] : undefined;
-    if (!file || !mime) return null;
-    return `data:${mime};base64,${(await readFile(file)).toString("base64")}`;
+    const ext = detectImageType(buf);
+    return ext ? { buf, contentType: CONTENT_TYPE[ext] } : null;
   } catch {
     return null;
   }
 }
 
+/** A stored photo as a data URL (for embedding in the ID-card PDF). */
+export async function storedPhotoDataUrl(photoUrl: string | null): Promise<string | null> {
+  if (!photoUrl) return null;
+  const photo = await readStoredPhoto(photoUrl);
+  return photo ? `data:${photo.contentType};base64,${photo.buf.toString("base64")}` : null;
+}
+
 export function uploadRoot(): string {
   return process.env.UPLOAD_DIR || path.join(process.cwd(), "storage", "uploads");
 }
-
-/** Public URL prefix served by src/app/api/files/[...path]/route.ts. */
-export const FILES_URL_PREFIX = "/api/files";
-
-const SAFE_SEGMENT = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
 
 /**
  * Resolve URL path segments (e.g. ["athletes", "x.png"]) to an absolute file
@@ -98,23 +110,14 @@ const SAFE_SEGMENT = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
  * no slashes, no hidden files).
  */
 export function resolveUploadPath(segments: string[]): string | null {
-  if (segments.length === 0 || !segments.every((s) => SAFE_SEGMENT.test(s) && !s.includes(".."))) {
-    return null;
-  }
+  if (!safeSegments(segments)) return null;
   const root = path.resolve(uploadRoot());
   const full = path.resolve(root, ...segments);
   return full.startsWith(root + path.sep) ? full : null;
 }
 
-/** Map a stored photo URL ("/api/files/athletes/x.png") to its file on disk. */
+/** Map a server-folder photo URL ("/api/files/athletes/x.png") to its file on disk. */
 export function filePathForUrl(url: string): string | null {
-  if (!url.startsWith(`${FILES_URL_PREFIX}/`)) return null;
-  return resolveUploadPath(url.slice(FILES_URL_PREFIX.length + 1).split("/"));
+  const segments = segmentsOf(url);
+  return segments && segments[0] !== BLOB_SEGMENT ? resolveUploadPath(segments) : null;
 }
-
-export const MIME_BY_EXT: Record<string, string> = {
-  ".jpg": "image/jpeg",
-  ".jpeg": "image/jpeg",
-  ".png": "image/png",
-  ".webp": "image/webp",
-};

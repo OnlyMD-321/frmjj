@@ -28,8 +28,6 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "res.cloudinary.com" },
-      // Athlete photos stored in Vercel Blob (see src/lib/uploads.ts).
-      { protocol: "https", hostname: "*.public.blob.vercel-storage.com" },
     ],
   },
   // Static assets in /public (including /public/logos/federation) are served

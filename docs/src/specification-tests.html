@@ -242,7 +242,7 @@
     <tr><td>Interface</td><td>Tailwind CSS 4, composants Radix UI</td></tr>
     <tr><td>Documents</td><td>@react-pdf (cartes d'identité), qrcode</td></tr>
     <tr><td>Courriel</td><td>Nodemailer 10 (SMTP)</td></tr>
-    <tr><td>Fichiers</td><td>Vercel Blob en production ; dossier serveur en local</td></tr>
+    <tr><td>Fichiers</td><td>Vercel Blob (espace privé) en production ; dossier serveur en local</td></tr>
   </tbody>
 </table>
 
@@ -289,7 +289,7 @@
     <tr><td>Secrets</td><td>En production, le serveur refuse de fonctionner sans secrets de 32 caractères minimum (aucune valeur par défaut).</td></tr>
     <tr><td>QR codes</td><td>Signature HMAC-SHA256, comparaison en temps constant.</td></tr>
     <tr><td>Envoi de photos</td><td>4 Mo maximum ; type vérifié sur le contenu réel du fichier (JPG, PNG, WebP).</td></tr>
-    <tr><td>Fichiers</td><td>Chemins contrôlés (aucun accès hors du dossier de stockage).</td></tr>
+    <tr><td>Photos</td><td>Privées : servies uniquement à un utilisateur connecté autorisé à voir l'athlète (fédération, sa ligue, son club) ; chemins contrôlés, aucun accès hors du stockage.</td></tr>
     <tr><td>En-têtes HTTP</td><td>Anti-intégration (clickjacking), HTTPS forcé (HSTS), nosniff, politique de référent, permissions restreintes.</td></tr>
     <tr><td>Décisions</td><td>Protection contre les doubles approbations ; journal d'audit.</td></tr>
     <tr><td>Données de démonstration</td><td>Ne peuvent pas être chargées en production ; l'administrateur réel est créé par script avec un mot de passe robuste.</td></tr>
@@ -306,7 +306,7 @@
   <tbody>
     <tr><td>Application</td><td>Vercel, région Paris (cdg1), la plus proche du Maroc</td></tr>
     <tr><td>Base de données</td><td>Prisma Postgres, région Paris</td></tr>
-    <tr><td>Photos</td><td>Vercel Blob</td></tr>
+    <tr><td>Photos</td><td>Vercel Blob, espace privé</td></tr>
     <tr><td>Tâche quotidienne</td><td>Vercel Cron, 07:00 UTC (alertes d'assurance)</td></tr>
     <tr><td>Migrations</td><td>Appliquées automatiquement à chaque déploiement</td></tr>
   </tbody>
@@ -438,7 +438,7 @@
   <tbody>
     <tr><td class="id">T-60</td><td>Ouvrir le site en fr, ar, en ; ouvrir <code>/fr/admin</code>.</td><td>Pages affichées ; connexion demandée.</td><td class="todo">À faire</td></tr>
     <tr><td class="id">T-61</td><td>Se connecter avec l'administrateur créé par script.</td><td>Accès au back-office.</td><td class="todo">À faire</td></tr>
-    <tr><td class="id">T-62</td><td>Envoyer une photo d'athlète.</td><td>L'adresse enregistrée commence par <code>https://…blob.vercel-storage.com</code>.</td><td class="todo">À faire</td></tr>
+    <tr><td class="id">T-62</td><td>Envoyer une photo d'athlète.</td><td>La photo s'affiche sur la fiche ; son adresse (<code>/api/files/b/…</code>) renvoie 404 hors connexion ou depuis un autre club.</td><td class="todo">À faire</td></tr>
     <tr><td class="id">T-63</td><td>Télécharger une carte PDF et scanner son QR.</td><td>Photo et logo visibles ; le QR ouvre le domaine de production.</td><td class="todo">À faire</td></tr>
     <tr><td class="id">T-64</td><td>Vercel → Cron Jobs : exécuter la tâche d'alertes.</td><td>Réponse 200.</td><td class="todo">À faire</td></tr>
   </tbody>
@@ -453,7 +453,6 @@
   <li><b>Interface</b> : la refonte visuelle (Phase 5) n'est pas livrée.</li>
   <li><b>Dépendances</b> : 6 alertes restantes, toutes dans des outils de compilation et de ligne de commande (chaîne de l'outil Prisma, PostCSS intégré à Next.js), sans exposition sur le site en ligne. Leur correction demande des mises à jour majeures (Prisma 7, Next.js 16).</li>
   <li><b>Arbitres</b> : pas d'espace dédié ; un compte arbitre peut ouvrir le back-office, mais toutes ses actions y sont refusées.</li>
-  <li><b>Photos</b> : accessibles à toute personne disposant de leur adresse (non devinable).</li>
   <li><b>Contenus</b> : le Championnat d'Afrique 2023 reste en brouillon tant que ses dates ne sont pas confirmées ; les coordonnées des ligues ne sont pas encore renseignées.</li>
   <li><b>Hors plateforme</b> : la cotisation des clubs n'est pas suivie ; la fédération ne peut ni refuser une demande de licence ni lever une suspension avant son terme (non demandé).</li>
 </ul>

@@ -1,6 +1,6 @@
 /**
  * One-time move of athlete photos from the server folder (/api/files/...) to
- * Vercel Blob, updating athlete.photoUrl. Safe to re-run: only rows still
+ * the private Vercel Blob store, updating athlete.photoUrl. Safe to re-run: only rows still
  * pointing at /api/files are processed; a missing file is reported, not fatal.
  *
  *   BLOB_READ_WRITE_TOKEN=... DATABASE_URL=... npm run photos:to-blob
@@ -26,7 +26,8 @@ async function main() {
     process.exit(1);
   }
   const rows = await prisma.athlete.findMany({
-    where: { photoUrl: { startsWith: `${FILES_URL_PREFIX}/` } },
+    // Server-folder photos only (private-Blob ones are "/api/files/b/…").
+    where: { photoUrl: { startsWith: `${FILES_URL_PREFIX}/`, not: { startsWith: `${FILES_URL_PREFIX}/b/` } } },
     select: { id: true, photoUrl: true },
   });
   console.info(`${rows.length} photo(s) to move`);

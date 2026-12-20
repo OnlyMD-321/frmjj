@@ -9,7 +9,7 @@ keep working as before (see README).
 |---|---|---|
 | App (Next.js 15.5) | Vercel, region `cdg1` (Paris, closest to Morocco) | `npm run dev` / Docker |
 | Database (PostgreSQL) | Prisma Postgres, region Paris (`eu-west-3`) | `docker compose up -d db` |
-| Athlete photos | Vercel Blob (public, unguessable URLs) | `storage/uploads` folder |
+| Athlete photos | Vercel Blob, **private** store (served only to authorised users) | `storage/uploads` folder |
 | Insurance expiry alerts | Vercel Cron, daily 07:00 UTC (`vercel.json`) | `npm run cron:insurance-alerts` |
 
 ## 1. Create the project
@@ -28,8 +28,10 @@ keep working as before (see README).
    `DATABASE_URL` must contain the **direct** connection string
    (`postgres://…@db.prisma.io:5432/…`). If the integration names it
    differently, copy that value into a variable named `DATABASE_URL`.
-2. **Blob** → create a store, connect it to the project. This sets
-   `BLOB_READ_WRITE_TOKEN`; photo uploads then go to Blob automatically.
+2. **Blob** → create a store with **Private** access, connect it to the
+   project. This sets `BLOB_READ_WRITE_TOKEN`; photo uploads then go to Blob
+   automatically and are only shown to signed-in users allowed to see the
+   athlete (no code to add).
 
 ## 3. Environment variables (Settings → Environment Variables, Production)
 
@@ -73,7 +75,8 @@ Do **not** set `UPLOAD_DIR` on Vercel.
 
 - Home page opens in fr / ar / en; `/fr/admin` asks for sign-in.
 - Sign in with the admin account; five wrong passwords lock an account for 15 minutes.
-- Upload an athlete photo: the stored URL starts with `https://…blob.vercel-storage.com`.
+- Upload an athlete photo: it shows in the athlete page; its address
+  (`/api/files/b/…`) returns 404 when opened signed out or from another club.
 - Download an ID card PDF (photo and logo visible) and scan its QR code with a phone.
 - Vercel → project → **Cron Jobs**: run `/api/cron/insurance-alerts` once; it returns 200.
 
@@ -82,4 +85,3 @@ Do **not** set `UPLOAD_DIR` on Vercel.
 - Remaining `npm audit` advisories are in build/CLI tools only (Prisma CLI
   chain; PostCSS bundled inside Next.js). They need major upgrades
   (Prisma 7, Next.js 16), planned separately.
-- Photos are public to anyone holding their (unguessable) URL, as before.
