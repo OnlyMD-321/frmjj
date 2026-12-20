@@ -26,16 +26,26 @@ async function main() {
     throw new Error("Refusing to seed demo data in production. Run without --demo.");
   }
 
-  // ---- Active season --------------------------------------------------------
-  const season = await prisma.season.upsert({
+  // ---- Seasons (1 September → 31 August) -----------------------------------
+  // 2025-2026 is kept as history; 2026-2027 is the active season (calendrier
+  // national FRMJJ 2026-2027). Exactly one season is active.
+  await prisma.season.upsert({
     where: { name: "2025-2026" },
-    update: { isActive: true },
-    create: {
-      name: "2025-2026",
-      startDate: new Date("2025-09-01"),
-      endDate: new Date("2026-08-31"),
-      isActive: true,
-    },
+    update: {},
+    create: { name: "2025-2026", startDate: new Date("2025-09-01"), endDate: new Date("2026-08-31") },
+  });
+  const season = await prisma.$transaction(async (tx) => {
+    await tx.season.updateMany({ where: { isActive: true, name: { not: "2026-2027" } }, data: { isActive: false } });
+    return tx.season.upsert({
+      where: { name: "2026-2027" },
+      update: { isActive: true },
+      create: {
+        name: "2026-2027",
+        startDate: new Date("2026-09-01"),
+        endDate: new Date("2027-08-31"),
+        isActive: true,
+      },
+    });
   });
 
   // ---- Regional leagues (the 7 confirmed by the federation side) -----------
