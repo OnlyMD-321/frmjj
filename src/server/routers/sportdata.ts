@@ -19,6 +19,8 @@ export interface SportdataResult {
   category: string;
   rank: number | null;
   wins: number | null;
+  partner?: string; // Duo / Show only: the other member of the pair
+  eventId?: number; // Duo / Show only: Sportdata event id
 }
 
 const asResults = (json: unknown) =>

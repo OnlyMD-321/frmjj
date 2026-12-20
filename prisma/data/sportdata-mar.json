@@ -3747,5 +3747,197 @@
     }
    ]
   }
+ ],
+ "duos": [
+  {
+   "eventId": 19,
+   "date": "2019-04-04",
+   "event": "AFRICAN CHAMPIONSHIP",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 4,
+   "partnerA": "BELLAKRIM ADAM",
+   "partnerB": "IJMAA HATIM",
+   "pairId": "MAR5d630c68204ad"
+  },
+  {
+   "eventId": 39,
+   "date": "2021-11-03",
+   "event": "Adults World Championships 2021",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 9,
+   "partnerA": "SAID CHEDMI",
+   "partnerB": "SALIM ABOUTAIEB",
+   "pairId": "MAR619d072bcd2a0"
+  },
+  {
+   "eventId": 39,
+   "date": "2021-11-03",
+   "event": "Adults World Championships 2021",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 9,
+   "partnerA": "ABDELMOUNAIM AMEHDI",
+   "partnerB": "AHMED NNASSER",
+   "pairId": "MAR619d072bd1b57"
+  },
+  {
+   "eventId": 39,
+   "date": "2021-11-03",
+   "event": "Adults World Championships 2021",
+   "category": "ADULTS JU-JITSU DUO MIXED",
+   "rank": 9,
+   "partnerA": "BOUTISSINTE KARIMA",
+   "partnerB": "SALAMI SAID",
+   "pairId": "MAR619d072be119a"
+  },
+  {
+   "eventId": 40,
+   "date": "2021-11-03",
+   "event": "U16/U18/U21 World Championships 2021",
+   "category": "U21 JU-JITSU DUO MEN",
+   "rank": 4,
+   "partnerA": "ADAM BELLAKRIM",
+   "partnerB": "MEHDI BOUIMGARE",
+   "pairId": "MAR619e2be042a79"
+  },
+  {
+   "eventId": 40,
+   "date": "2021-11-03",
+   "event": "U16/U18/U21 World Championships 2021",
+   "category": "U21 JU-JITSU DUO WOMEN",
+   "rank": 3,
+   "partnerA": "CHADIA EZITOUNI",
+   "partnerB": "OUMAIMA OUFAKIR",
+   "pairId": "MAR619e2be04f15d"
+  },
+  {
+   "eventId": 62,
+   "date": "2022-10-26",
+   "event": "Adults World Championships 2022",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 7,
+   "partnerA": "EL AMRANI ABDESSALAM",
+   "partnerB": "NNASSER AHMED",
+   "pairId": "MAR637a2e5d60aa8"
+  },
+  {
+   "eventId": 62,
+   "date": "2022-10-26",
+   "event": "Adults World Championships 2022",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 9,
+   "partnerA": "ABOUTAIEB SALIM",
+   "partnerB": "CHEDMI SAID",
+   "pairId": "MAR637a2e5d63fd7"
+  },
+  {
+   "eventId": 79,
+   "date": "2023-11-17",
+   "event": "Adults African Championship 2023",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 1,
+   "partnerA": "YOUSSEF ELHADI",
+   "partnerB": "MOUHSSIN ZENGHER",
+   "pairId": "MAR658104592ea18"
+  },
+  {
+   "eventId": 79,
+   "date": "2023-11-17",
+   "event": "Adults African Championship 2023",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 2,
+   "partnerA": "ABDELLAH EL ABDELLAOUI",
+   "partnerB": "WALID MOUAAD",
+   "pairId": "MAR69589ed67be38"
+  },
+  {
+   "eventId": 104,
+   "date": "2024-12-14",
+   "event": "2024 Adults African Championship",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 1,
+   "partnerA": "ABDELLAH EL ABDELLAOUI",
+   "partnerB": "WALID MOUAAD",
+   "pairId": "MAR69589ed67be38"
+  },
+  {
+   "eventId": 104,
+   "date": "2024-12-14",
+   "event": "2024 Adults African Championship",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 2,
+   "partnerA": "ABDESSADEK BOUTANNOURA",
+   "partnerB": "ACHBANI IMAD",
+   "pairId": "MAR676624c2595b1"
+  },
+  {
+   "eventId": 104,
+   "date": "2024-12-14",
+   "event": "2024 Adults African Championship",
+   "category": "ADULTS JU-JITSU DUO MIXED",
+   "rank": 1,
+   "partnerA": "ANNOUKA NADA",
+   "partnerB": "YOUSSEF ELHADI",
+   "pairId": "MAR676624c25c1fe"
+  },
+  {
+   "eventId": 104,
+   "date": "2024-12-14",
+   "event": "2024 Adults African Championship",
+   "category": "ADULTS JU-JITSU DUO WOMEN",
+   "rank": 2,
+   "partnerA": "ANNOUKA NADA",
+   "partnerB": "IDMBAREK ZINEB",
+   "pairId": "MAR676624c261904"
+  },
+  {
+   "eventId": 104,
+   "date": "2024-12-14",
+   "event": "2024 Adults African Championship",
+   "category": "ADULTS JU-JITSU SHOW MEN",
+   "rank": 1,
+   "partnerA": "BOUNOUHI HAMZA",
+   "partnerB": "EL OUAFI MOHAMED",
+   "pairId": "MAR676624c2c934e"
+  },
+  {
+   "eventId": 104,
+   "date": "2024-12-14",
+   "event": "2024 Adults African Championship",
+   "category": "ADULTS JU-JITSU SHOW MEN",
+   "rank": 2,
+   "partnerA": "EL BOUBKIRI AMER",
+   "partnerB": "MOSAMEH MOHAMMED",
+   "pairId": "MAR676624c2cbdca"
+  },
+  {
+   "eventId": 132,
+   "date": "2025-12-17",
+   "event": "2025 Adults African Championship",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 2,
+   "partnerA": "ABDELLAH EL ABDELLAOUI",
+   "partnerB": "WALID MOUAAD",
+   "pairId": "MAR69589ed67be38"
+  },
+  {
+   "eventId": 132,
+   "date": "2025-12-17",
+   "event": "2025 Adults African Championship",
+   "category": "ADULTS JU-JITSU DUO MEN",
+   "rank": 3,
+   "partnerA": "MOUHSSIN ZENGHER",
+   "partnerB": "YOUSSEF ELHADI",
+   "pairId": "MAR69589ed67e8b8"
+  },
+  {
+   "eventId": 132,
+   "date": "2025-12-17",
+   "event": "2025 Adults African Championship",
+   "category": "ADULTS JU-JITSU SHOW MEN",
+   "rank": 2,
+   "partnerA": "ABDELLAH EL ABDELLAOUI",
+   "partnerB": "WALID MOUAAD",
+   "pairId": "MAR69589ed67be38"
+  }
  ]
 }

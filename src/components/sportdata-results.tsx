@@ -6,6 +6,8 @@ import type { SportdataResult } from "@/server/routers/sportdata";
 
 const PROFILE_URL =
   "https://setopen.sportdata.org/jjifranking/ranking_main_competitor.php";
+const EVENT_URL =
+  "https://setopen.sportdata.org/jjifranking/ranking_event_results.php";
 
 const DISCIPLINE: Record<string, string> = {
   "JIU-JITSU NO-GI": "Ne-Waza No-Gi",
@@ -124,6 +126,22 @@ export function SportdataResultsTable({
                   </td>
                   <td className="py-1.5 pe-3 text-neutral-600">
                     {formatCategory(r.category)}
+                    {r.partner && (
+                      <span className="block text-xs text-neutral-400">
+                        with {r.partner}
+                        {r.eventId && (
+                          <a
+                            href={`${EVENT_URL}?eventid=${r.eventId}`}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="ms-1.5 inline-flex items-center text-frmjj-green hover:underline"
+                            aria-label="Event results on Sportdata"
+                          >
+                            <ExternalLink size={11} />
+                          </a>
+                        )}
+                      </span>
+                    )}
                   </td>
                   <td className="py-1.5">
                     <RankBadge rank={r.rank} />
