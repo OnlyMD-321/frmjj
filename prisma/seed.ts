@@ -207,6 +207,145 @@ async function main() {
     });
   }
 
+  // ---- Calendrier national 2026-2027 (document FRMJJ "Calendrier National
+  //      2026-2027 V1") ---------------------------------------------------------
+  // Only events with a full date become competitions; venues "À préciser" stay
+  // empty. Coupe du Trône par équipe: the document says 25/07/2026, corrected
+  // to 25/07/2027 (confirmed 2026-12-20). The full calendar (stages, grades,
+  // international events with month-only dates) is published as one article.
+  const calendarEvents: Array<{ slug: string; name: string; level: "NATIONAL" | "THRONE_CUP"; date: string; description: string }> = [
+    { slug: "championnat-national-senior-fighting-duo-show-2027", name: "Championnat National Senior + Sélection Nationale : Fighting, Duo & Show", level: "NATIONAL", date: "2027-04-11", description: "Calendrier national FRMJJ 2026-2027. Lieu à préciser." },
+    { slug: "championnat-national-senior-newaza-2027", name: "Championnat National Senior + Sélection Nationale : Newaza", level: "NATIONAL", date: "2027-04-25", description: "Calendrier national FRMJJ 2026-2027. Lieu à préciser." },
+    { slug: "championnat-national-u16-u21-2027", name: "Championnat National Fighting, Duo et Newaza : U16 → U21", level: "NATIONAL", date: "2027-05-02", description: "Calendrier national FRMJJ 2026-2027. Lieu à préciser." },
+    { slug: "championnat-national-u8-u14-2027", name: "Championnat National Fighting, Duo et Newaza : U8 → U14", level: "NATIONAL", date: "2027-05-23", description: "Calendrier national FRMJJ 2026-2027. Lieu à préciser." },
+    { slug: "coupe-du-trone-par-equipe-2027", name: "Coupe du Trône par équipe", level: "THRONE_CUP", date: "2027-07-25", description: "Équipes finalistes des qualifications inter-ligues. Calendrier national FRMJJ 2026-2027. Lieu à préciser." },
+  ];
+  for (const e of calendarEvents) {
+    const day = new Date(e.date);
+    const data = { name: e.name, level: e.level, seasonId: season.id, startDate: day, endDate: day, description: e.description };
+    await prisma.tournament.upsert({
+      where: { slug: e.slug },
+      update: data,
+      create: { slug: e.slug, status: "REGISTRATION_OPEN", ...data },
+    });
+  }
+
+  const calendarPost = {
+    slug: "calendrier-national-ju-jitsu-2026-2027",
+    publishedAt: new Date("2026-12-20"),
+    fr: {
+      title: "Calendrier national de Ju-Jitsu — saison 2026-2027",
+      excerpt: "Stages techniques, championnats nationaux, Coupe du Trône, passage de grade et manifestations internationales de la saison 2026-2027.",
+      body: [
+        "STAGES TECHNIQUES",
+        "• 22/11/2026 — Stage technique Fighting et Duo System, débutant et intermédiaire, encadré par les présidents des Comités national technique & arbitrage — Rabat",
+        "• 13/12/2026 — Stage national technique Newaza : GI / NO-GI, encadré par le comité BJJ — Casablanca",
+        "• 03/01/2027 — Stage international d'arbitrage : Fighting et Duo, encadré par l'expert et arbitre mondial M. Amrane — Marrakech",
+        "• 31/01/2027 — Stage national, unification du passage de grade ceinture noire — Casablanca",
+        "• 21/02/2027 — Stage national d'arbitrage : Jiujitsu, encadré par Hicham à distance — Teams",
+        "",
+        "CHAMPIONNATS NATIONAUX",
+        "• 11/04/2027 — Championnat national Senior + sélection nationale : Fighting, Duo & Show — lieu à préciser",
+        "• 25/04/2027 — Championnat national Senior + sélection nationale : Newaza — lieu à préciser",
+        "• 02/05/2027 — Championnat national Fighting, Duo et Newaza : U16 → U21 — lieu à préciser",
+        "• 23/05/2027 — Championnat national Fighting, Duo et Newaza : U8 → U14 — lieu à préciser",
+        "",
+        "COUPE DU TRÔNE",
+        "• Date à préciser — Éliminations de la Coupe du Trône inter-ligues, à la suite du tirage au sort, au niveau régional — lieu à préciser",
+        "• 25/07/2027 — Coupe du Trône par équipe : équipes finalistes des qualifications inter-ligues — lieu à préciser",
+        "",
+        "PASSAGE DE GRADE",
+        "• 13/06/2027 — Passage de grade de Jujitsu : 1er, 2e et 3e Dan — lieu à préciser",
+        "",
+        "MANIFESTATIONS INTERNATIONALES",
+        "• Fin octobre — Championnat des Jeux méditerranéens — Marrakech",
+        "• Fin octobre — Championnat du monde Duo System — Marrakech",
+        "• Novembre — Championnat d'Afrique — Angola",
+        "• Juin — Stage de concentration & préparation de l'équipe nationale — lieu à préciser",
+        "",
+        "NOTE BIEN : ce calendrier doit être affiché dans les clubs pour être consulté par tous les adhérents. Chaque manifestation fera l'objet d'un communiqué confirmant la date et le lieu de déroulement. La Fédération se réserve le droit de modifier ce calendrier en fonction des conditions.",
+      ].join("\n"),
+    },
+    ar: {
+      title: "الجدول الوطني للجوجيتسو — موسم 2026-2027",
+      excerpt: "التداريب التقنية والبطولات الوطنية وكأس العرش واجتياز الدرجات والتظاهرات الدولية لموسم 2026-2027.",
+      body: [
+        "التداريب التقنية",
+        "• 22/11/2026 — تدريب تقني Fighting و Duo System، مستوى مبتدئ ومتوسط، بتأطير من رئيسي اللجنتين الوطنيتين التقنية والتحكيم — الرباط",
+        "• 13/12/2026 — تدريب وطني تقني Newaza : GI / NO-GI، بتأطير من لجنة BJJ — الدار البيضاء",
+        "• 03/01/2027 — تدريب دولي في التحكيم: Fighting و Duo، بتأطير من الخبير والحكم الدولي السيد Amrane — مراكش",
+        "• 31/01/2027 — تدريب وطني لتوحيد اجتياز درجة الحزام الأسود — الدار البيضاء",
+        "• 21/02/2027 — تدريب وطني في التحكيم: Jiujitsu، بتأطير من Hicham عن بعد — Teams",
+        "",
+        "البطولات الوطنية",
+        "• 11/04/2027 — البطولة الوطنية للكبار + الانتقاء الوطني: Fighting و Duo و Show — المكان سيحدد لاحقاً",
+        "• 25/04/2027 — البطولة الوطنية للكبار + الانتقاء الوطني: Newaza — المكان سيحدد لاحقاً",
+        "• 02/05/2027 — البطولة الوطنية Fighting و Duo و Newaza: الفئات U16 → U21 — المكان سيحدد لاحقاً",
+        "• 23/05/2027 — البطولة الوطنية Fighting و Duo و Newaza: الفئات U8 → U14 — المكان سيحدد لاحقاً",
+        "",
+        "كأس العرش",
+        "• التاريخ سيحدد لاحقاً — إقصائيات كأس العرش بين العصب، بعد إجراء القرعة، على المستوى الجهوي — المكان سيحدد لاحقاً",
+        "• 25/07/2027 — كأس العرش للفرق: الفرق المتأهلة من الإقصائيات بين العصب — المكان سيحدد لاحقاً",
+        "",
+        "اجتياز الدرجات",
+        "• 13/06/2027 — اجتياز درجات الجوجيتسو: الدان الأول والثاني والثالث — المكان سيحدد لاحقاً",
+        "",
+        "التظاهرات الدولية",
+        "• نهاية أكتوبر — بطولة ألعاب البحر الأبيض المتوسط — مراكش",
+        "• نهاية أكتوبر — بطولة العالم Duo System — مراكش",
+        "• نونبر — البطولة الإفريقية — أنغولا",
+        "• يونيو — تجمع وإعداد المنتخب الوطني — المكان سيحدد لاحقاً",
+        "",
+        "ملاحظة: يجب تعليق هذا الجدول في الأندية ليطلع عليه جميع المنخرطين. سيكون كل نشاط موضوع بلاغ يؤكد تاريخ ومكان إجرائه. تحتفظ الجامعة بحق تعديل هذا الجدول حسب الظروف.",
+      ].join("\n"),
+    },
+    en: {
+      title: "National Ju-Jitsu calendar — 2026-2027 season",
+      excerpt: "Technical courses, national championships, Throne Cup, grading and international events of the 2026-2027 season.",
+      body: [
+        "TECHNICAL COURSES",
+        "• 22/11/2026 — Fighting and Duo System technical course, beginner and intermediate, led by the presidents of the National Technical & Refereeing Committees — Rabat",
+        "• 13/12/2026 — National Newaza technical course: GI / NO-GI, led by the BJJ committee — Casablanca",
+        "• 03/01/2027 — International refereeing course: Fighting and Duo, led by expert and world referee Mr Amrane — Marrakesh",
+        "• 31/01/2027 — National course: unification of black-belt grading — Casablanca",
+        "• 21/02/2027 — National refereeing course: Jiujitsu, led remotely by Hicham — Teams",
+        "",
+        "NATIONAL CHAMPIONSHIPS",
+        "• 11/04/2027 — National Senior Championship + national selection: Fighting, Duo & Show — venue to be confirmed",
+        "• 25/04/2027 — National Senior Championship + national selection: Newaza — venue to be confirmed",
+        "• 02/05/2027 — National Championship Fighting, Duo and Newaza: U16 → U21 — venue to be confirmed",
+        "• 23/05/2027 — National Championship Fighting, Duo and Newaza: U8 → U14 — venue to be confirmed",
+        "",
+        "THRONE CUP",
+        "• Date to be confirmed — Inter-league Throne Cup eliminations, following the draw, at regional level — venue to be confirmed",
+        "• 25/07/2027 — Team Throne Cup: finalist teams of the inter-league qualifiers — venue to be confirmed",
+        "",
+        "GRADING",
+        "• 13/06/2027 — Jujitsu grading: 1st, 2nd and 3rd Dan — venue to be confirmed",
+        "",
+        "INTERNATIONAL EVENTS",
+        "• End of October — Mediterranean Games Championship — Marrakesh",
+        "• End of October — Duo System World Championship — Marrakesh",
+        "• November — African Championship — Angola",
+        "• June — National team training camp & preparation — venue to be confirmed",
+        "",
+        "PLEASE NOTE: this calendar must be displayed in clubs so that all members can consult it. Each event will be announced by a notice confirming its date and venue. The Federation reserves the right to change this calendar depending on conditions.",
+      ].join("\n"),
+    },
+  };
+  {
+    const translations = [
+      { locale: "FR" as const, ...calendarPost.fr },
+      { locale: "AR" as const, ...calendarPost.ar },
+      { locale: "EN" as const, ...calendarPost.en },
+    ];
+    await prisma.post.upsert({
+      where: { slug: calendarPost.slug },
+      update: { status: "PUBLISHED", publishedAt: calendarPost.publishedAt, translations: { deleteMany: {}, create: translations } },
+      create: { slug: calendarPost.slug, status: "PUBLISHED", publishedAt: calendarPost.publishedAt, translations: { create: translations } },
+    });
+  }
+
   console.info("Seed complete.");
   console.info(`  Federation: ${FEDERATION.acronym} (${FEDERATION.president})`);
   console.info(`  Leagues: ${leagues.length} · Continental events: 2024 published · 2023 kept as DRAFT (dates to confirm)`);
