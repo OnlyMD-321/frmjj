@@ -680,6 +680,7 @@ model SportdataProfile {
   sportdataIds String[] // one or more Sportdata competitor ids
   results      Json // [{ date, event, hostCountry, eventType, category, rank, wins }]
   athleteId    String?  @unique // the club athlete it was added as
+  retiredAs    String? // no longer competes (e.g. "Referee"): results kept, cannot be added to a club
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 

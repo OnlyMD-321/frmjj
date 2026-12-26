@@ -129,6 +129,11 @@ export function SportdataSearch({
                     {adding === p.id ? "Cancel" : "Add to my club"}
                   </Button>
                 )}
+                {p.status === "retired" && (
+                  <span className="rounded-full bg-neutral-100 px-2.5 py-1 text-xs font-medium text-neutral-600">
+                    Now a {p.retiredAs?.toLowerCase()} · no longer competes
+                  </span>
+                )}
                 {p.status === "yourClub" && (
                   <span className="rounded-full bg-frmjj-green/10 px-2.5 py-1 text-xs font-medium text-frmjj-green">
                     Already in your club

@@ -127,7 +127,7 @@ export const athletesRouter = router({
         if (sportdataProfileId) {
           // Claim the register entry only if no club has it yet (atomic).
           const claimed = await tx.sportdataProfile.updateMany({
-            where: { id: sportdataProfileId, athleteId: null },
+            where: { id: sportdataProfileId, athleteId: null, retiredAs: null },
             data: { athleteId: athlete.id },
           });
           if (claimed.count === 0) {

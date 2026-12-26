@@ -11,6 +11,8 @@
  *    partner gets the pair's results, with the other partner's name, on their
  *    own entry. A partner who has an individual profile is merged into it; a
  *    partner who only competes in Duo / Show gets a new entry.
+ *  - NAME_FIXES corrects a spelling to the person's real name; RETIRED marks
+ *    people who no longer compete (results kept, not addable to a club).
  *  - Safe to rerun: results are refreshed, an entry already added to a club
  *    keeps its athlete, and entries no longer produced (not added to any
  *    club) are removed.
@@ -26,6 +28,16 @@ import type {
 } from "./fetch-sportdata";
 
 const prisma = new PrismaClient();
+
+/** Spellings published by Sportdata → the person's real name (confirmed by the federation). */
+const NAME_FIXES: Record<string, string> = {
+  "BOUTISSENTE KARIMA": "BOUTISSINTE KARIMA", // 2026-12-26
+};
+/** No longer competes: results kept, cannot be added to a club. */
+const RETIRED: Record<string, string> = {
+  "BOUTISSINTE KARIMA": "Referee", // 2026-12-26
+};
+const fixName = (name: string) => NAME_FIXES[name] ?? name;
 
 /** Upper-case A–Z words, sorted: the same person whatever the word order. */
 export function sportdataNameKey(name: string): string {
@@ -83,7 +95,8 @@ async function main() {
   // Individual profiles, merged by name.
   const people = new Map<string, Person>();
   let pairs = 0;
-  for (const p of profiles) {
+  for (const raw of profiles) {
+    const p = { ...raw, listName: fixName(raw.listName) };
     if (isPair(p)) {
       pairs++;
       continue;
@@ -109,9 +122,11 @@ async function main() {
   let duoOnly = 0;
   for (const d of duos) {
     const info = eventInfo.get(`${d.date}|${d.event}`);
+    const a = fixName(d.partnerA);
+    const b = fixName(d.partnerB);
     for (const [self, partner] of [
-      [d.partnerA, d.partnerB],
-      [d.partnerB, d.partnerA],
+      [a, b],
+      [b, a],
     ]) {
       const key = sportdataNameKey(self);
       let person = people.get(key);
@@ -134,6 +149,9 @@ async function main() {
     }
   }
 
+  const retired = new Map(
+    Object.entries(RETIRED).map(([name, as]) => [sportdataNameKey(name), as]),
+  );
   let created = 0;
   let updated = 0;
   const keptIds: string[] = [];
@@ -153,6 +171,7 @@ async function main() {
       gender: genderOf(results),
       sportdataIds,
       results: results as unknown as object,
+      retiredAs: retired.get(nameKey) ?? null,
     };
     // Same name, or (after a change of name format) same Sportdata profile.
     const existing =

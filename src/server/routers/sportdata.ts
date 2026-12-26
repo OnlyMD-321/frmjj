@@ -88,8 +88,11 @@ export const sportdataRouter = router({
           events: results.length,
           lastEventDate: results[0]?.date ?? null,
           medals: medalCounts(results),
+          retiredAs: p.retiredAs,
           status: !a
-            ? ("free" as const)
+            ? p.retiredAs
+              ? ("retired" as const)
+              : ("free" as const)
             : a.clubId === ctx.user.clubId
               ? ("yourClub" as const)
               : ("otherClub" as const),
